@@ -1,0 +1,53 @@
+{
+ "id": "road-contexts", "order": 16,
+ "units": [
+  {
+   "id": "rc-residential", "pages": [81],
+   "title": {"en": "Residential zones and courtyards", "ru": "Жилые зоны и дворы", "uz": "Turar-joy hududlari va hovlilar"},
+   "teaching": {
+    "en": "A residential zone is an area whose entrances and exits are marked with signs 5.38 and 5.39. Rule 123: pedestrians may walk both on the pavements and on the carriageway there, and they have priority, although they must not obstruct vehicles without reason. The speed limit in residential zones and adjoining areas is 20 km/h.\n\nRule 124 prohibits driving instruction in motor vehicles inside a residential zone, parking with the engine running, and parking goods vehicles over 3.5 t outside places specially marked for them with signs or markings. Rule 125: drivers must keep pedestrians safe and must not damage buildings, structures or green spaces.\n\nRule 126: when leaving a residential zone, drivers give way to all other road users — leaving it is treated like leaving an adjoining area. Rule 127 extends all of these rules to courtyards, the land between residential buildings, even where no 5.38 sign is posted. Expect children playing, cars reversing out of spaces and people stepping out between parked vehicles.",
+    "ru": "Жилая зона — территория, въезды и выезды которой обозначены знаками 5.38 и 5.39. Пункт 123: пешеходы могут двигаться там и по тротуарам, и по проезжей части и имеют преимущество, но не должны без необходимости мешать транспорту. Ограничение скорости в жилых зонах и на прилегающих территориях — 20 км/ч.\n\nПункт 124 запрещает в жилой зоне учебную езду на механическом транспорте, стоянку с работающим двигателем и стоянку грузовых автомобилей массой более 3,5 т вне специально выделенных знаками или разметкой мест. Пункт 125: водители обязаны обеспечивать безопасность пешеходов и не повреждать здания, сооружения и зелёные насаждения.\n\nПункт 126: выезжая из жилой зоны, водители уступают всем остальным участникам движения — это приравнивается к выезду с прилегающей территории. Пункт 127 распространяет все эти правила на дворовые территории — участки между жилыми домами, даже если знака 5.38 нет. Ожидайте играющих детей, машины, выезжающие задним ходом, и людей, выходящих между припаркованными автомобилями.",
+    "uz": "Turar-joy hududi — kirish va chiqishlari 5.38 va 5.39 belgilari bilan belgilangan hudud. 123-band: piyodalar u yerda yo‘lkalar bo‘ylab ham, qatnov qismi bo‘ylab ham yurishi mumkin va ustunlikka ega, lekin transportga asossiz xalaqit bermasligi kerak. Turar-joy hududlari va tutash hududlarda tezlik cheklovi 20 km/soat.\n\n124-band turar-joy hududida mexanik transportda o‘quv haydashni, dvigateli ishlab turgan holda to‘xtab turishni va 3,5 t dan og‘ir yuk avtomobillarining belgi yoki chiziq bilan maxsus ajratilgan joylardan tashqarida to‘xtab turishini taqiqlaydi. 125-band: haydovchilar piyodalar xavfsizligini ta’minlashi va binolar, inshootlar va yashil daraxtzorlarga zarar yetkazmasligi shart.\n\n126-band: turar-joy hududidan chiqayotganda haydovchilar boshqa barcha qatnashchilarga yo‘l beradi — bu tutash hududdan chiqishga tenglashtiriladi. 127-band bu qoidalarning barchasini hovli hududlariga — turar-joy binolari orasidagi yerlarga, 5.38 belgisi bo‘lmasa ham, tatbiq etadi. O‘ynayotgan bolalarni, orqaga chiqayotgan mashinalarni va to‘xtab turgan avtomobillar orasidan chiqayotgan odamlarni kuting."
+   },
+   "example": {
+    "en": "You drive through a courtyard between apartment blocks to reach a parking space. Children are playing ball on the driveway. You keep below 20 km/h, wait for them to move aside, and when you leave the courtyard onto the street you give way to everyone on it.",
+    "ru": "Вы едете через двор между многоэтажками к месту стоянки. На проезде дети играют в мяч. Вы держите скорость ниже 20 км/ч, ждёте, пока они отойдут, а выезжая со двора на улицу, уступаете всем, кто на ней.",
+    "uz": "Siz to‘xtab turish joyiga borish uchun ko‘p qavatli uylar orasidagi hovlidan o‘tyapsiz. Yo‘lda bolalar to‘p o‘ynamoqda. Siz 20 km/soatdan past yurasiz, ular chetga chiqishini kutasiz, hovlidan ko‘chaga chiqayotganda esa undagi barchaga yo‘l berasiz."
+   },
+   "mistake": {
+    "en": "Sounding the horn at pedestrians walking in the middle of a residential street. In a residential zone they have priority on the carriageway.",
+    "ru": "Сигналить пешеходам, идущим посередине улицы жилой зоны. В жилой зоне у них преимущество и на проезжей части.",
+    "uz": "Turar-joy hududi ko‘chasining o‘rtasida ketayotgan piyodalarga signal berish. Turar-joy hududida qatnov qismida ham ular ustun."
+   },
+   "takeaways": [
+    {"en": "20 km/h in residential zones and courtyards.", "ru": "20 км/ч в жилых зонах и дворах.", "uz": "Turar-joy hudud va hovlilarda 20 km/soat."},
+    {"en": "Pedestrians have priority on the carriageway there.", "ru": "Там пешеходы имеют преимущество на проезжей части.", "uz": "U yerda piyodalar qatnov qismida ustun."},
+    {"en": "Leaving the zone, give way to everyone.", "ru": "Выезжая из зоны, уступите всем.", "uz": "Hududdan chiqishda hammaga yo‘l bering."}
+   ]
+  },
+  {
+   "id": "rc-mountains", "pages": [81, 82],
+   "title": {"en": "Steep descents and climbs", "ru": "Крутые спуски и подъёмы", "uz": "Tik qiyaliklar va ko‘tarilishlar"},
+   "teaching": {
+    "en": "Signs 1.13 \"Steep descent\" and 1.14 \"Steep ascent\" warn of gradients, with the percentage shown on the sign. Rule 128: on such a gradient, when an obstruction makes it hard for vehicles going in opposite directions to pass, the driver going downhill gives way. The driver climbing would find it much harder to stop and restart on the slope, so the downhill driver, who can stop easily, waits.\n\nRule 129: on steep descents, mountain passes and roads marked with sign 1.13, a vehicle whose brakes fail must drive into the emergency escape road marked with sign 5.40 to stop. These escape lanes are filled with deep gravel or sand or climb uphill to absorb speed safely; use them without hesitation.\n\nRule 130: on road sections marked with sign 1.13, driving with the gear in neutral and the clutch disengaged — coasting — is prohibited. Coasting removes engine braking, makes the car run faster and forces you to use the brakes continuously, which overheats them. Choose a low gear before the descent; the steeper it is, the lower the gear, and brake in short firm applications rather than holding the pedal.",
+    "ru": "Знаки 1.13 «Крутой спуск» и 1.14 «Крутой подъём» предупреждают об уклонах; величина уклона указана на знаке в процентах. Пункт 128: на таком уклоне, если препятствие затрудняет встречный разъезд, уступает водитель, движущийся на спуск. Водителю на подъёме гораздо труднее остановиться и снова тронуться на склоне, поэтому ждёт тот, кто едет вниз и может легко остановиться.\n\nПункт 129: на крутых спусках, перевалах и дорогах со знаком 1.13 транспорт при отказе тормозов для остановки обязан въехать на аварийный съезд, обозначенный знаком 5.40. Такие съезды засыпаны глубоким гравием или песком либо идут в гору, чтобы безопасно погасить скорость; пользуйтесь ими без колебаний.\n\nПункт 130: на участках, обозначенных знаком 1.13, запрещено движение с выключенными передачей и сцеплением — накатом. Накат лишает торможения двигателем, разгоняет машину и заставляет постоянно тормозить, отчего тормоза перегреваются. Выберите низкую передачу до спуска: чем круче спуск, тем ниже передача, — и тормозите короткими уверенными нажатиями, а не удерживая педаль.",
+    "uz": "1.13 «Tik qiyalik» va 1.14 «Tik ko‘tarilish» belgilari qiyaliklar haqida ogohlantiradi; qiyalik kattaligi belgida foizda ko‘rsatiladi. 128-band: bunday qiyalikda to‘siq qarama-qarshi yo‘nalishdagi transport o‘tishini qiyinlashtirsa, pastga tushayotgan haydovchi yo‘l beradi. Ko‘tarilayotgan haydovchiga qiyalikda to‘xtash va qayta yurish ancha qiyin, shuning uchun oson to‘xtay oladigan pastga tushayotgan haydovchi kutadi.\n\n129-band: tik qiyaliklar, dovonlar va 1.13 belgili yo‘llarda tormozi ishdan chiqqan transport to‘xtash uchun 5.40 belgisi bilan belgilangan favqulodda chiqish yo‘liga kirishi shart. Bunday yo‘llar tezlikni xavfsiz so‘ndirish uchun chuqur shag‘al yoki qum bilan to‘ldirilgan yoki tepalikka ko‘tariladi; ulardan ikkilanmay foydalaning.\n\n130-band: 1.13 belgili qismlarda uzatma va ilashish o‘chirilgan holda — inersiya bilan harakatlanish taqiqlanadi. Inersiya bilan yurish dvigatel bilan tormozlashni yo‘qotadi, mashinani tezlashtiradi va doimiy tormozlashga majbur qiladi, natijada tormozlar qiziydi. Qiyalikdan oldin past uzatmani tanlang: qiyalik qanchalik tik bo‘lsa, uzatma shunchalik past, — va pedalni bosib turmasdan, qisqa va qat’iy bosib tormozlang."
+   },
+   "example": {
+    "en": "On a 12% mountain road a parked lorry narrows the road. You are going downhill and a loaded bus is climbing towards you. You stop before the lorry and let the bus pass, because the downhill driver gives way.",
+    "ru": "На горной дороге с уклоном 12% припаркованный грузовик сужает проезд. Вы едете вниз, а навстречу поднимается гружёный автобус. Вы останавливаетесь перед грузовиком и пропускаете автобус: уступает едущий на спуск.",
+    "uz": "12% qiyalikli tog‘ yo‘lida to‘xtab turgan yuk mashinasi yo‘lni toraytirib qo‘ygan. Siz pastga tushyapsiz, qarshingizdan esa yuklangan avtobus ko‘tarilmoqda. Yuk mashinasi oldida to‘xtab, avtobusni o‘tkazasiz: pastga tushayotgan yo‘l beradi."
+   },
+   "mistake": {
+    "en": "Shifting to neutral on a long descent to save fuel. Coasting is prohibited under sign 1.13 and overheats the brakes exactly when you need them most.",
+    "ru": "Включить нейтраль на длинном спуске ради экономии топлива. Накат под знаком 1.13 запрещён и перегревает тормоза именно тогда, когда они нужнее всего.",
+    "uz": "Yoqilg‘ini tejash uchun uzun qiyalikda neytral uzatmaga o‘tish. 1.13 belgisi ostida inersiya bilan yurish taqiqlangan va tormozlar eng kerakli paytda qiziydi."
+   },
+   "takeaways": [
+    {"en": "On a narrow slope, the downhill driver waits.", "ru": "На узком склоне ждёт едущий вниз.", "uz": "Tor qiyalikda pastga tushayotgan kutadi."},
+    {"en": "Brake failure: use the escape road (5.40).", "ru": "Отказ тормозов — аварийный съезд (5.40).", "uz": "Tormoz ishlamasa — favqulodda yo‘l (5.40)."},
+    {"en": "Never coast in neutral down a steep hill.", "ru": "Не спускайтесь накатом на нейтрали.", "uz": "Tik qiyalikdan neytralda tushmang."}
+   ]
+  }
+ ]
+}

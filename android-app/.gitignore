@@ -1,0 +1,7 @@
+node_modules/
+www/
+android/
+
+# keystore secrets — never commit
+drive-theory-release.keystore
+keystore.properties

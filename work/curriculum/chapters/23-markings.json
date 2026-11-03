@@ -1,0 +1,143 @@
+{
+ "id": "markings",
+ "order": 23,
+ "units": [
+  {
+   "id": "mk-longitudinal",
+   "pages": [
+    170,
+    171,
+    172,
+    175
+   ],
+   "title": {
+    "en": "Lines along the road",
+    "ru": "Продольная разметка",
+    "uz": "Bo‘ylama chiziqlar"
+   },
+   "teaching": {
+    "en": "Horizontal markings are white, except lines 1.4, 1.10 and 1.17, which are yellow. Solid line 1.1 separates opposing traffic, marks lane boundaries at dangerous places, areas you must not enter and parking bays, and the carriageway edge on ordinary roads. Wide line 1.2 marks the carriageway edge on motorways. Double solid line 1.3 separates opposing flows on roads with four or more lanes. Lines 1.1 and 1.3 must not be crossed, except where 1.1 marks the edge of the carriageway, for example to stop on the shoulder.\n\nBroken line 1.5 separates opposing flows on two- and three-lane roads and marks lanes in the same direction; it may be crossed from either side. Line 1.6, the approach line, has strokes three times longer than the gaps and warns that a solid line 1.1 or 1.11 is coming — finish any overtake before it starts. Line 1.7 marks lanes inside a junction, and wide broken line 1.8 separates acceleration and deceleration lanes from the main lane; both may be crossed.\n\nLine 1.11, solid beside broken, may be crossed from the broken side, and from the solid side only to complete an overtake or a pass around an obstruction. Double broken line 1.9 marks reversible lanes: when the lane-control signals are off, it may not be crossed if it separates opposing flows, and drivers in such a lane move right immediately.",
+    "ru": "Горизонтальная разметка белая, кроме линий 1.4, 1.10 и 1.17 жёлтого цвета. Сплошная 1.1 разделяет встречные потоки, обозначает границы полос в опасных местах, зоны, куда въезжать нельзя, и места стоянки, а также край проезжей части на обычных дорогах. Широкая линия 1.2 обозначает край проезжей части на автомагистралях. Двойная сплошная 1.3 разделяет встречные потоки на дорогах с четырьмя и более полосами. Линии 1.1 и 1.3 пересекать запрещено, кроме случая, когда 1.1 обозначает край проезжей части, например для остановки на обочине.\n\nПрерывистая 1.5 разделяет встречные потоки на дорогах с двумя-тремя полосами и обозначает полосы попутного направления; её можно пересекать с любой стороны. Линия 1.6 — линия приближения, штрихи которой втрое длиннее промежутков, — предупреждает о приближении к сплошной 1.1 или 1.11: завершите обгон до её начала. Линия 1.7 обозначает полосы в пределах перекрёстка, а широкая прерывистая 1.8 отделяет полосы разгона и торможения от основной; обе можно пересекать.\n\nЛинию 1.11 — сплошную рядом с прерывистой — можно пересекать со стороны прерывистой, а со стороны сплошной — только для завершения обгона или объезда препятствия. Двойная прерывистая 1.9 обозначает реверсивные полосы: при выключенных реверсивных светофорах её нельзя пересекать, если она разделяет встречные потоки, а водители на такой полосе должны сразу перестроиться вправо.",
+    "uz": "Gorizontal chiziqlar oq, faqat 1.4, 1.10 va 1.17 chiziqlari sariq. Yaxlit 1.1 chiziq qarama-qarshi oqimlarni ajratadi, xavfli joylarda tasma chegaralarini, kirish mumkin bo‘lmagan hududlarni va to‘xtab turish joylarini hamda oddiy yo‘llarda qatnov qismi chetini belgilaydi. Keng 1.2 chiziq avtomagistrallarda qatnov qismi chetini belgilaydi. Qo‘sh yaxlit 1.3 chiziq to‘rt va undan ortiq tasmali yo‘llarda qarama-qarshi oqimlarni ajratadi. 1.1 va 1.3 chiziqlarini kesib o‘tish taqiqlanadi, 1.1 qatnov qismi chetini belgilagan holatdan tashqari, masalan yo‘l yoqasida to‘xtash uchun.\n\nUzuq 1.5 chiziq ikki-uch tasmali yo‘llarda qarama-qarshi oqimlarni ajratadi va yo‘ldosh yo‘nalish tasmalarini belgilaydi; uni istalgan tomondan kesib o‘tish mumkin. 1.6 chiziq — yaqinlashish chizig‘i, shtrixlari oraliqlardan uch barobar uzun — yaxlit 1.1 yoki 1.11 chiziqqa yaqinlashayotganingizni ogohlantiradi: quvib o‘tishni u boshlanguncha tugating. 1.7 chiziq chorraha ichidagi tasmalarni, keng uzuq 1.8 chiziq esa tezlanish va tormozlash tasmalarini asosiy tasmadan ajratadi; ikkalasini kesib o‘tish mumkin.\n\n1.11 chizig‘ini — uzuq yonidagi yaxlitni — uzuq tomondan, yaxlit tomondan esa faqat quvib o‘tish yoki to‘siqni aylanib o‘tishni tugatish uchun kesib o‘tish mumkin. Qo‘sh uzuq 1.9 chiziq reversiv tasmalarni belgilaydi: reversiv svetoforlar o‘chiq bo‘lsa, u qarama-qarshi oqimlarni ajratganda kesib o‘tib bo‘lmaydi, bunday tasmadagi haydovchilar esa darhol o‘ngga o‘tadi."
+   },
+   "example": {
+    "en": "You are overtaking a lorry across broken line 1.5 when the markings change to 1.11 with the solid line on your side of the oncoming lane. You may complete the overtake and return across it, but you could not have started one from your lane over the solid part.",
+    "ru": "Вы обгоняете грузовик через прерывистую 1.5, и разметка меняется на 1.11 со сплошной со стороны встречной полосы, где вы находитесь. Завершить обгон и вернуться через неё можно, но начать обгон из своей полосы через сплошную часть было бы нельзя.",
+    "uz": "Siz uzuq 1.5 chiziq orqali yuk mashinasini quvib o‘tyapsiz va chiziq siz turgan qarama-qarshi tasma tomonida yaxlit qismi bo‘lgan 1.11 ga almashadi. Quvib o‘tishni tugatib, u orqali qaytish mumkin, lekin o‘z tasmangizdan yaxlit qism orqali quvib o‘tishni boshlab bo‘lmasdi."
+   },
+   "mistake": {
+    "en": "Ignoring approach line 1.6 and starting an overtake just before a solid line. Line 1.6 is your warning that the solid line is close.",
+    "ru": "Не замечать линию приближения 1.6 и начинать обгон прямо перед сплошной. Линия 1.6 и есть предупреждение о близкой сплошной.",
+    "uz": "1.6 yaqinlashish chizig‘iga e’tibor bermay, yaxlit chiziq oldidan quvib o‘tishni boshlash. 1.6 chiziq yaxlit chiziq yaqinligi haqidagi ogohlantirishdir."
+   },
+   "takeaways": [
+    {
+     "en": "Never cross solid lines 1.1 or 1.3.",
+     "ru": "Сплошные 1.1 и 1.3 не пересекать.",
+     "uz": "Yaxlit 1.1 va 1.3 ni kesib o‘tmang."
+    },
+    {
+     "en": "Line 1.6 warns a solid line is coming.",
+     "ru": "Линия 1.6 предупреждает о сплошной.",
+     "uz": "1.6 chiziq yaxlit chiziq haqida ogohlantiradi."
+    },
+    {
+     "en": "Line 1.11: cross only from the broken side.",
+     "ru": "Линия 1.11 — со стороны прерывистой.",
+     "uz": "1.11 chiziq — uzuq tomondan kesib o‘ting."
+    }
+   ]
+  },
+  {
+   "id": "mk-transverse-symbols",
+   "pages": [
+    171,
+    172,
+    173,
+    174,
+    175
+   ],
+   "title": {
+    "en": "Stop lines, crossings and symbols",
+    "ru": "Стоп-линии, переходы и символы",
+    "uz": "To‘xtash chiziqlari, o‘tish joylari va ramzlar"
+   },
+   "teaching": {
+    "en": "Line 1.12, the stop line, shows where to stop at sign 2.5 or at a prohibiting light or controller signal; the inscription STOP, 1.21, warns of it. Line 1.13, a row of triangles, shows where to stop if you must give way to traffic on the crossing road; 1.20 warns of it. Lines 1.14.1–1.14.4 mark pedestrian crossings — white, yellow-and-white, with arrows, and red-and-white near schools and kindergartens — and 1.15 marks a cycle-track crossing.\n\nYellow markings deal with stopping: zigzag 1.17 marks route-vehicle stops and taxi ranks, where other stopping is restricted; line 1.4 at the kerb prohibits stopping and 1.10 prohibits parking. Marking 1.24 is the blue-and-yellow disabled parking symbol. Islands 1.16.1–1.16.3 mark where flows divide or merge and must not be driven on. Arrows 1.18 show the permitted directions for each lane at a junction, used with signs 5.8.1 and 5.8.2; an arrow allowing a left turn from the leftmost lane also allows a U-turn. Arrows 1.19 warn that the road is narrowing or a solid line is coming.\n\nOther markings: 1.22 road number, 1.23 a lane reserved for route vehicles, 1.25 and 1.26 pedestrian and cycle paths, 1.27 and 1.28 warning and prohibitory signs repeated on the surface, 1.29 speed humps and raised or 3D crossings, 1.30 near schools, and 1.32, a yellow grid, which forbids entering a junction if a queue would leave you stopped on it.",
+    "ru": "Линия 1.12 — стоп-линия — показывает место остановки при знаке 2.5 или запрещающем сигнале светофора или регулировщика; надпись STOP (1.21) предупреждает о ней. Линия 1.13 из треугольников показывает, где остановиться, если нужно уступить транспорту на пересекаемой дороге; 1.20 предупреждает о ней. Линии 1.14.1–1.14.4 обозначают пешеходные переходы — белые, жёлто-белые, со стрелками и красно-белые у школ и детских садов, — а 1.15 — пересечение с велодорожкой.\n\nЖёлтая разметка касается остановки: зигзаг 1.17 обозначает остановки маршрутного транспорта и стоянки такси, где иная остановка ограничена; линия 1.4 у бордюра запрещает остановку, 1.10 — стоянку. Разметка 1.24 — сине-жёлтый символ стоянки для инвалидов. Островки 1.16.1–1.16.3 обозначают места разделения или слияния потоков, на них заезжать нельзя. Стрелки 1.18 показывают разрешённые направления по полосам на перекрёстке, вместе со знаками 5.8.1 и 5.8.2; стрелка налево из крайней левой полосы разрешает и разворот. Стрелки 1.19 предупреждают о сужении дороги или приближении сплошной.\n\nДругие: 1.22 — номер дороги, 1.23 — полоса для маршрутного транспорта, 1.25 и 1.26 — пешеходные и велодорожки, 1.27 и 1.28 — предупреждающие и запрещающие знаки, продублированные на покрытии, 1.29 — искусственные неровности и приподнятые или 3D-переходы, 1.30 — у школ, и 1.32 — жёлтая сетка, запрещающая въезд на перекрёсток, если затор заставит остановиться на нём.",
+    "uz": "1.12 chiziq — to‘xtash chizig‘i — 2.5 belgisi yoki svetofor yoxud tartibga soluvchining taqiqlovchi ishorasida to‘xtash joyini ko‘rsatadi; STOP yozuvi (1.21) u haqida ogohlantiradi. Uchburchaklardan iborat 1.13 chiziq kesib o‘tiladigan yo‘ldagi transportga yo‘l berish kerak bo‘lsa, qayerda to‘xtashni ko‘rsatadi; 1.20 u haqida ogohlantiradi. 1.14.1–1.14.4 chiziqlari piyodalar o‘tish joylarini — oq, sariq-oq, strelkali va maktab hamda bog‘chalar oldida qizil-oq — belgilaydi, 1.15 esa velosiped yo‘lkasi bilan kesishishni.\n\nSariq chiziqlar to‘xtashga oid: 1.17 zigzag yo‘nalishli transport bekatlari va taksi to‘xtash joylarini belgilaydi, u yerda boshqa to‘xtash cheklangan; bordyur yonidagi 1.4 chiziq to‘xtashni, 1.10 to‘xtab turishni taqiqlaydi. 1.24 chizig‘i — nogironlar to‘xtash joyining ko‘k-sariq ramzi. 1.16.1–1.16.3 orolchalari oqimlar ajraladigan yoki qo‘shiladigan joylarni belgilaydi, ularga kirish mumkin emas. 1.18 strelkalari chorrahada tasmalar bo‘yicha ruxsat etilgan yo‘nalishlarni 5.8.1 va 5.8.2 belgilari bilan birga ko‘rsatadi; eng chap tasmadan chapga strelka qayrilishga ham ruxsat beradi. 1.19 strelkalari yo‘l torayishi yoki yaxlit chiziq yaqinlashayotgani haqida ogohlantiradi.\n\nBoshqalar: 1.22 — yo‘l raqami, 1.23 — yo‘nalishli transport tasmasi, 1.25 va 1.26 — piyoda va velosiped yo‘lkalari, 1.27 va 1.28 — qoplamada takrorlangan ogohlantiruvchi va taqiqlovchi belgilar, 1.29 — sun’iy notekisliklar va ko‘tarilgan yoki 3D o‘tish joylari, 1.30 — maktablar yonida, 1.32 — tirbandlik sizni chorrahada to‘xtashga majbur qilsa, unga kirishni taqiqlovchi sariq to‘r."
+   },
+   "example": {
+    "en": "You approach a junction with a yellow grid 1.32 and the exit is jammed. Even though your light is green, you wait before the grid, because entering would leave you standing in the junction and blocking cross traffic.",
+    "ru": "Вы подъезжаете к перекрёстку с жёлтой сеткой 1.32, а выезд забит. Хотя у вас зелёный, вы ждёте перед сеткой: въехав, вы остались бы стоять на перекрёстке и помешали поперечному движению.",
+    "uz": "Siz sariq 1.32 to‘rli chorrahaga yaqinlashyapsiz, chiqish esa tiqilib qolgan. Sizda yashil yonib tursa ham, to‘r oldida kutasiz: kirsangiz, chorrahada turib qolib, ko‘ndalang harakatga xalaqit berasiz."
+   },
+   "mistake": {
+    "en": "Stopping in a yellow zigzag 1.17 to pick up a friend. That zone belongs to buses and taxis.",
+    "ru": "Остановиться на жёлтом зигзаге 1.17, чтобы забрать друга. Эта зона отведена автобусам и такси.",
+    "uz": "Do‘stingizni olish uchun sariq 1.17 zigzagda to‘xtash. Bu hudud avtobus va taksilar uchun."
+   },
+   "takeaways": [
+    {
+     "en": "1.12 is the stop line; 1.13 is give-way triangles.",
+     "ru": "1.12 — стоп-линия, 1.13 — треугольники «уступи».",
+     "uz": "1.12 — to‘xtash chizig‘i, 1.13 — yo‘l ber uchburchaklari."
+    },
+    {
+     "en": "Yellow 1.4 no stopping; 1.10 no parking.",
+     "ru": "Жёлтая 1.4 — без остановки, 1.10 — без стоянки.",
+     "uz": "Sariq 1.4 — to‘xtash yo‘q, 1.10 — turish yo‘q."
+    },
+    {
+     "en": "Lane arrows 1.18 set your direction.",
+     "ru": "Стрелки 1.18 задают направление полосы.",
+     "uz": "1.18 strelkalari tasma yo‘nalishini belgilaydi."
+    }
+   ]
+  },
+  {
+   "id": "mk-priority-vertical",
+   "pages": [
+    175,
+    176
+   ],
+   "title": {
+    "en": "Conflicts and vertical markings",
+    "ru": "Противоречия и вертикальная разметка",
+    "uz": "Ziddiyatlar va vertikal chiziqlar"
+   },
+   "teaching": {
+    "en": "Markings and signs sometimes disagree. When road signs, including temporary yellow-background signs, conflict with horizontal markings, or the markings are hard to see under snow or dirt, follow the signs. When temporary markings conflict with permanent ones, follow the temporary markings. Where markings are invisible, signs with the same meaning must be installed, so look for them.\n\nVertical markings are stripes on road structures and roadside equipment — black and white, black and yellow, or red and white — that show their size and guide you, especially at night and in poor visibility. Marking 2.1 is on dangerous parts of structures such as bridge piers, overpass supports and parapet ends. Marking 2.2 shows the lower edge of tunnels, bridges and overpasses, a warning for tall vehicles. Marking 2.3 is on round bollards on dividing strips and refuge islands.\n\nMarkings 2.4 are on guide posts, obstacle posts and barrier supports. Marking 2.5 is on the sides of barriers at sharp bends, steep descents and other dangerous sections, and 2.6 on barriers elsewhere. Marking 2.7 is on kerbs at dangerous sections and on raised refuge islands.",
+    "ru": "Разметка и знаки иногда противоречат друг другу. Если дорожные знаки, в том числе временные на жёлтом фоне, противоречат горизонтальной разметке или она плохо видна под снегом или грязью, руководствуйтесь знаками. Если временная разметка противоречит постоянной, руководствуйтесь временной. Там, где разметки не видно, должны стоять знаки того же значения, — ищите их.\n\nВертикальная разметка — полосы на дорожных сооружениях и оборудовании: чёрно-белые, чёрно-жёлтые или красно-белые, — показывает их габариты и служит ориентиром, особенно ночью и при плохой видимости. Разметка 2.1 наносится на опасные элементы сооружений: опоры мостов и путепроводов, торцы парапетов. Разметка 2.2 обозначает нижний край пролётного строения тоннелей, мостов и путепроводов — предупреждение для высоких машин. Разметка 2.3 наносится на круглые тумбы на разделительных полосах и островках безопасности.\n\nРазметка 2.4 — на направляющих столбиках, надолбах и опорах ограждений. Разметка 2.5 — на боковых поверхностях ограждений на крутых поворотах, спусках и других опасных участках, 2.6 — на ограждениях на остальных участках. Разметка 2.7 — на бордюрах опасных участков и приподнятых островках безопасности.",
+    "uz": "Chiziqlar va belgilar ba’zan bir-biriga zid keladi. Yo‘l belgilari, jumladan sariq fondagi vaqtinchalik belgilar gorizontal chiziqlarga zid bo‘lsa yoki chiziqlar qor yoki loy ostida yaxshi ko‘rinmasa, belgilarga amal qiling. Vaqtinchalik chiziqlar doimiylariga zid bo‘lsa, vaqtinchaliklarga amal qiling. Chiziqlar ko‘rinmaydigan joyda shu ma’nodagi belgilar o‘rnatilishi kerak — ularni qidiring.\n\nVertikal chiziqlar — yo‘l inshootlari va jihozlaridagi qora-oq, qora-sariq yoki qizil-oq yo‘llar — ularning o‘lchamini ko‘rsatadi va ayniqsa kechasi va yomon ko‘rinishda mo‘ljal bo‘ladi. 2.1 chiziq inshootlarning xavfli qismlariga: ko‘prik va yo‘l o‘tkazgich tayanchlari, parapet uchlariga chiziladi. 2.2 chiziq tunnel, ko‘prik va yo‘l o‘tkazgichlar oraliq qurilmasining pastki chetini bildiradi — baland mashinalar uchun ogohlantirish. 2.3 chiziq ajratuvchi tasma va xavfsizlik orolchalaridagi dumaloq tumbalarga chiziladi.\n\n2.4 chiziq — yo‘naltiruvchi ustunchalar, to‘siq ustunlari va to‘siq tayanchlarida. 2.5 chiziq — tik burilishlar, qiyaliklar va boshqa xavfli qismlardagi to‘siqlarning yon yuzalarida, 2.6 — boshqa qismlardagi to‘siqlarda. 2.7 chiziq — xavfli qismlardagi bordyurlar va ko‘tarilgan xavfsizlik orolchalarida."
+   },
+   "example": {
+    "en": "At roadworks the permanent white lines lead into a closed lane, while new yellow lines and a temporary sign on a yellow background shift traffic to the left. You follow the temporary markings and the sign, not the old white lines.",
+    "ru": "На участке дорожных работ постоянные белые линии ведут в закрытую полосу, а новые жёлтые линии и временный знак на жёлтом фоне смещают движение влево. Вы следуете временной разметке и знаку, а не старым белым линиям.",
+    "uz": "Yo‘l ishlari qismida doimiy oq chiziqlar yopiq tasmaga olib boradi, yangi sariq chiziqlar va sariq fondagi vaqtinchalik belgi esa harakatni chapga suradi. Siz eski oq chiziqlarga emas, vaqtinchalik chiziqlar va belgiga amal qilasiz."
+   },
+   "mistake": {
+    "en": "Following a solid line on the road when a sign says otherwise. When signs and markings conflict, the sign takes precedence.",
+    "ru": "Следовать сплошной линии на дороге, когда знак требует иного. При противоречии знаков и разметки действует знак.",
+    "uz": "Belgi boshqacha talab qilganda yo‘ldagi yaxlit chiziqqa amal qilish. Belgilar va chiziqlar zid kelsa, belgi amal qiladi."
+   },
+   "takeaways": [
+    {
+     "en": "Signs override markings.",
+     "ru": "Знаки главнее разметки.",
+     "uz": "Belgilar chiziqlardan ustun."
+    },
+    {
+     "en": "Temporary markings override permanent ones.",
+     "ru": "Временная разметка главнее постоянной.",
+     "uz": "Vaqtinchalik chiziqlar doimiydan ustun."
+    },
+    {
+     "en": "Marking 2.2 shows the low edge of bridges and tunnels.",
+     "ru": "Разметка 2.2 — нижний край мостов и тоннелей.",
+     "uz": "2.2 chizig‘i ko‘prik va tunnel pastki chetini bildiradi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "motorways", "order": 15, "new": true, "reference": "Rules 121–122",
+ "title": {"en": "Driving on motorways", "ru": "Движение по автомагистралям", "uz": "Avtomagistrallarda harakatlanish"},
+ "rule": {
+  "en": "A motorway, marked with sign 5.1, has separated carriageways and no level crossings with other roads, so it is built for steady, fast traffic. This chapter covers who may not use it, which manoeuvres are banned there and what to do after a breakdown.",
+  "ru": "Автомагистраль, обозначенная знаком 5.1, имеет разделённые проезжие части и не пересекается с другими дорогами в одном уровне, поэтому рассчитана на ровное быстрое движение. В главе разбирается, кому по ней ездить нельзя, какие манёвры там запрещены и что делать при поломке.",
+  "uz": "5.1 belgisi bilan belgilangan avtomagistral ajratilgan qatnov qismlariga ega va boshqa yo‘llar bilan bir sathda kesishmaydi, shuning uchun bir tekis tez harakat uchun mo‘ljallangan. Bu bobda undan kim foydalana olmasligi, u yerda qaysi manyovrlar taqiqlanganligi va buzilganda nima qilish kerakligi yoritilgan."
+ },
+ "example": {
+  "en": "You realise you have missed your exit on a motorway. Reversing along the shoulder and turning through a gap in the central reservation are both forbidden. You continue to the next exit, leave the motorway and come back on the other carriageway.",
+  "ru": "Вы поняли, что проехали нужный съезд на автомагистрали. Сдавать назад по обочине и разворачиваться через разрыв разделительной полосы запрещено. Вы едете до следующего съезда, покидаете магистраль и возвращаетесь по встречной проезжей части.",
+  "uz": "Avtomagistralda kerakli chiqishdan o‘tib ketganingizni angladingiz. Yo‘l yoqasidan orqaga yurish va ajratuvchi tasmadagi uzilish orqali qayrilish taqiqlangan. Keyingi chiqishgacha borib, magistraldan chiqasiz va qarama-qarshi qatnov qismi bo‘ylab qaytasiz."
+ },
+ "questionIds": ["15-shablon:3", "23-shablon:3", "19-shablon:0"],
+ "units": [
+  {
+   "id": "mw-prohibited", "pages": [78],
+   "title": {"en": "Who and what is banned", "ru": "Кому и что запрещено", "uz": "Kimga va nima taqiqlangan"},
+   "teaching": {
+    "en": "Rule 121 keeps slow and vulnerable users off motorways. Pedestrians, domestic animals, animal-drawn carts, bicycles, personal-mobility devices, scooters, mopeds, tractors and self-propelled machines are not allowed, and neither is any vehicle whose design or condition limits its speed to less than 40 km/h. This is also why driving instruction is prohibited on a motorway.\n\nThe same rule bans several manoeuvres. Goods vehicles may not travel in the far-left lane. Stopping is allowed only in special parking areas marked with sign 5.15 \"Parking\" or 6.11 \"Rest area\". U-turns are prohibited, and so is entering the maintenance gaps in the central reservation, even if a gap looks wide enough. Reversing is prohibited too.\n\nEnter a motorway along the acceleration lane, building up speed to match the traffic before merging and giving way to vehicles already on the carriageway. Outside the far-left lane rule, the general rules still apply: keep as far right as practical, do not use left lanes while right lanes are free, and observe the posted and general speed limits.",
+    "ru": "Пункт 121 не допускает на автомагистрали медленных и уязвимых участников. Запрещено движение пешеходов, домашних животных, гужевых повозок, велосипедов, средств индивидуальной мобильности, скутеров, мопедов, тракторов и самоходных машин, а также любого транспорта, скорость которого по технической характеристике или состоянию менее 40 км/ч. По той же причине на автомагистрали запрещена учебная езда.\n\nЭтот же пункт запрещает ряд манёвров. Грузовым автомобилям нельзя двигаться по крайней левой полосе. Остановка разрешена только на специальных площадках, обозначенных знаками 5.15 «Место стоянки» или 6.11 «Место отдыха». Запрещены разворот и въезд в технологические разрывы разделительной полосы, даже если разрыв кажется достаточно широким. Запрещено и движение задним ходом.\n\nВъезжайте на автомагистраль по полосе разгона, набирая скорость потока, и перестраивайтесь, уступая транспорту, уже движущемуся по проезжей части. Помимо запрета левой полосы для грузовиков действуют общие правила: держитесь как можно правее, не занимайте левые полосы при свободных правых и соблюдайте установленные ограничения скорости.",
+    "uz": "121-band avtomagistrallarga sekin va himoyasiz qatnashchilarni kiritmaydi. Piyodalar, uy hayvonlari, ot aravalar, velosipedlar, shaxsiy harakatlanish vositalari, skuterlar, mopedlar, traktorlar va o‘ziyurar mashinalar, shuningdek texnik tavsifi yoki holatiga ko‘ra tezligi 40 km/soatdan past bo‘lgan har qanday transportning harakati taqiqlanadi. Shu sababli avtomagistralda o‘quv haydash ham taqiqlangan.\n\nShu band bir qator manyovrlarni taqiqlaydi. Yuk avtomobillariga eng chap tasmada harakatlanish mumkin emas. To‘xtashga faqat 5.15 «To‘xtab turish joyi» yoki 6.11 «Dam olish joyi» belgilari bilan belgilangan maxsus maydonchalarda ruxsat beriladi. Qayrilib olish va ajratuvchi tasmadagi texnologik uzilishlarga kirish, uzilish yetarlicha keng ko‘rinsa ham, taqiqlanadi. Orqaga yurish ham taqiqlangan.\n\nAvtomagistralga tezlanish tasmasi orqali kiring, oqim tezligiga yetib, qatnov qismida harakatlanayotgan transportga yo‘l berib qayta tiziling. Yuk mashinalariga chap tasma taqiqidan tashqari umumiy qoidalar ham amal qiladi: imkon qadar o‘ngroqdan yuring, o‘ng tasmalar bo‘sh bo‘lsa chap tasmalarni egallamang va belgilangan tezlik cheklovlariga rioya qiling."
+   },
+   "example": {
+    "en": "A driver with a lorry on a three-lane motorway wants to pass a slow lorry in the right lane. The middle lane may be used for that, but the far-left lane is closed to goods vehicles here, so the lorry moves no further left than the middle lane.",
+    "ru": "Водитель грузовика на трёхполосной автомагистрали хочет опередить медленный грузовик в правой полосе. Для этого можно использовать среднюю полосу, но крайняя левая здесь для грузовиков закрыта, поэтому левее средней полосы он не выезжает.",
+    "uz": "Uch tasmali avtomagistraldagi yuk mashinasi haydovchisi o‘ng tasmadagi sekin yuk mashinasidan o‘zmoqchi. Buning uchun o‘rta tasmadan foydalanish mumkin, lekin bu yerda eng chap tasma yuk mashinalari uchun yopiq, shuning uchun u o‘rta tasmadan chapga chiqmaydi."
+   },
+   "mistake": {
+    "en": "Using a gap in the central reservation to turn back because it is \"only for a second\". Entering maintenance gaps and U-turns are always prohibited on motorways.",
+    "ru": "Развернуться через разрыв разделительной полосы, потому что это «на секунду». Въезд в технологические разрывы и разворот на автомагистрали запрещены всегда.",
+    "uz": "«Bir soniyaga» deb ajratuvchi tasmadagi uzilish orqali orqaga qayrilish. Texnologik uzilishlarga kirish va qayrilib olish avtomagistrallarda doimo taqiqlangan."
+   },
+   "takeaways": [
+    {"en": "No pedestrians, bicycles, mopeds or tractors.", "ru": "Без пешеходов, велосипедов, мопедов и тракторов.", "uz": "Piyoda, velosiped, moped va traktorlarsiz."},
+    {"en": "No U-turns, reversing or central gaps.", "ru": "Нельзя разворот, задний ход и разрывы.", "uz": "Qayrilish, orqaga yurish va uzilishlar yo‘q."},
+    {"en": "Lorries may not use the far-left lane.", "ru": "Грузовикам нельзя в крайнюю левую полосу.", "uz": "Yuk mashinalari eng chap tasmaga kirmaydi."}
+   ]
+  },
+  {
+   "id": "mw-stopping-breakdown", "pages": [78],
+   "title": {"en": "Stopping and breakdowns", "ru": "Остановка и поломка", "uz": "To‘xtash va buzilish"},
+   "teaching": {
+    "en": "On a motorway you may stop only in the special areas marked with sign 5.15 or 6.11. A stop for a phone call, a toilet break or to check the route anywhere else is prohibited, because a stationary car on a fast road is a serious danger.\n\nRule 122 covers a forced stop on the carriageway. Mark the vehicle as section VIII requires: switch on the hazard warning lights and place the warning triangle at least 30 m behind the vehicle, as motorways lie outside built-up areas, and further if the road curves or visibility is poor. At night or in poor visibility, put on the reflective vest before stepping out. Then take every possible measure to move the vehicle onto the strip intended for this, to the right of the line marking the edge of the carriageway.\n\nRemember that pedestrians are prohibited on motorways. After a breakdown, passengers should not walk along the carriageway; the safest place is usually beyond the barrier, away from the traffic, while you wait for a recovery vehicle. A broken-down vehicle is removed by a recovery vehicle or towed off to the nearest exit with all precautions.",
+    "ru": "На автомагистрали останавливаться можно только на специальных площадках со знаками 5.15 или 6.11. Остановка для звонка, туалета или проверки маршрута в любом другом месте запрещена: стоящий автомобиль на скоростной дороге очень опасен.\n\nПункт 122 касается вынужденной остановки на проезжей части. Обозначьте транспорт по разделу VIII: включите аварийную сигнализацию и выставьте знак аварийной остановки не ближе 30 м позади, поскольку автомагистраль находится вне населённых пунктов, а на изгибе дороги и при плохой видимости — дальше. Ночью или при плохой видимости наденьте светоотражающий жилет до выхода. Затем примите все меры, чтобы вывести транспорт на предназначенную для этого полосу правее линии, обозначающей край проезжей части.\n\nПомните: движение пешеходов по автомагистрали запрещено. После поломки пассажирам не следует ходить по проезжей части; самое безопасное место обычно за ограждением, подальше от потока, пока вы ждёте эвакуатор. Неисправный транспорт увозит эвакуатор или его буксируют до ближайшего съезда со всеми мерами предосторожности.",
+    "uz": "Avtomagistralda faqat 5.15 yoki 6.11 belgili maxsus maydonchalarda to‘xtash mumkin. Qo‘ng‘iroq, hojatxona yoki yo‘nalishni tekshirish uchun boshqa har qanday joyda to‘xtash taqiqlangan: tezyurar yo‘lda turgan avtomobil juda xavfli.\n\n122-band qatnov qismidagi majburiy to‘xtashga taalluqli. Transportni VIII bo‘limga muvofiq belgilang: avariya chirog‘ini yoqing va avariya to‘xtash belgisini orqada kamida 30 m masofaga qo‘ying, chunki avtomagistral aholi punktlaridan tashqarida, yo‘l egilgan yoki ko‘rinish yomon bo‘lsa, uzoqroqqa. Kechasi yoki yomon ko‘rinishda chiqishdan oldin nur qaytaruvchi nimcha kiying. So‘ng transportni qatnov qismi chetini bildiruvchi chiziqdan o‘ngdagi buning uchun mo‘ljallangan tasmaga olib chiqish uchun barcha choralarni ko‘ring.\n\nEsda tuting: avtomagistralda piyodalar harakati taqiqlangan. Buzilgandan keyin yo‘lovchilar qatnov qismida yurmasligi kerak; evakuatorni kutayotganda eng xavfsiz joy odatda to‘siq ortida, oqimdan uzoqda. Nosoz transportni evakuator olib ketadi yoki u barcha ehtiyot choralari bilan eng yaqin chiqishgacha shatakda olib boriladi."
+   },
+   "example": {
+    "en": "A tyre bursts in the middle lane. You switch on the hazard lights, steer gently onto the strip right of the edge line, put on the vest, set the triangle well over 30 m back and move your passengers behind the barrier before calling for help.",
+    "ru": "В средней полосе лопнула шина. Вы включаете аварийку, плавно уводите машину на полосу правее краевой линии, надеваете жилет, ставите знак значительно дальше 30 м и уводите пассажиров за ограждение, прежде чем вызвать помощь.",
+    "uz": "O‘rta tasmada shina yorilib ketdi. Siz avariya chirog‘ini yoqasiz, mashinani chekka chiziqdan o‘ngdagi tasmaga ohista olib chiqasiz, nimchani kiyasiz, belgini 30 m dan ancha uzoqroqqa qo‘yasiz va yordam chaqirishdan oldin yo‘lovchilarni to‘siq ortiga olib o‘tasiz."
+   },
+   "mistake": {
+    "en": "Leaving a broken-down car in a running lane while you wait. Rule 122 requires every possible effort to move it beyond the edge line first.",
+    "ru": "Оставить сломанную машину в полосе движения на время ожидания. Пункт 122 требует сначала приложить все усилия, чтобы убрать её за краевую линию.",
+    "uz": "Kutayotganda buzilgan mashinani harakat tasmasida qoldirish. 122-band avval uni chekka chiziqdan nariga olib chiqish uchun barcha kuchni sarflashni talab qiladi."
+   },
+   "takeaways": [
+    {"en": "Stop only at parking or rest areas (5.15, 6.11).", "ru": "Остановка — только на площадках 5.15 и 6.11.", "uz": "Faqat 5.15 va 6.11 maydonchalarida to‘xtang."},
+    {"en": "After a breakdown: hazard lights and triangle 30 m+.", "ru": "При поломке: аварийка и знак от 30 м.", "uz": "Buzilganda: avariya chirog‘i va 30 m+ belgi."},
+    {"en": "Move the car right of the edge line.", "ru": "Уведите машину правее краевой линии.", "uz": "Mashinani chekka chiziqdan o‘ngga oling."}
+   ]
+  }
+ ]
+}

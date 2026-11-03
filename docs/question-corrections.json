@@ -1,0 +1,1391 @@
+{
+  "2-shablon:2": {
+    "en": {
+      "q": "Which sign gives oncoming traffic priority?"
+    },
+    "reason": "English wording reversed the Russian and Uzbek meaning; the stored answer B is unchanged."
+  },
+  "29-shablon:19": {
+    "en": {
+      "opts": [
+        "Drivers with categories C and D and at least three years of category C driving experience.",
+        "Drivers holding a license for category \"C\" with three years of experience working with this particular vehicle."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Водителям с категориями C и D и стажем управления транспортом категории C не менее трёх лет.",
+        "Водителям, имющим удостоверение на право управление транспортным средством категории \"C\" с трехлетним стажем работы на данном автомобиле"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "C va D toifalari hamda C toifasidagi transportni boshqarishda kamida uch yillik tajribaga ega haydovchilarga.",
+        "\"C\" toifadagi transport vositasini boshqarish huquqiga ega bo'lgan va aynan shu avtomobilda uch yillik ish stajiga ega bo'lgan haydovchilarga."
+      ]
+    },
+    "reason": "Book p93 requires at least three years of category C experience, plus category D for over eight passengers."
+  },
+  "2-shablon:9": {
+    "en": {
+      "opts": [
+        "Does not extend beyond the vehicle's rear dimensions by more than 0.8 m from its extreme rear point",
+        "Does not sit higher than the level of the vehicle's sides",
+        "Does not create noise or dust and does not pollute the road or environment."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Не выступал за габариты транспортного средства сзади более чем на 0,8 м от крайнего заднего размера транспортного средства.",
+        "Не располагался выше уровня бортов.",
+        "Не производит шума, не поднимает пыль и не загрязняет дорогу и окружающую среду."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Transport vositasining orqa eng chekka nuqtasidan 0,8 metrdan ortiq chiqib turmasligi kerak",
+        "Bortlar sathidan baland bo'lmasligi kerak",
+        "Shovqin chiqarmaydi, chang ko'tarmaydi, yo'l va atrof-muhitni ifloslantirmaydi."
+      ]
+    },
+    "reason": "Removed blanket covering claim; book p96 imposes covering on specified cargo, not every load."
+  },
+  "16-shablon:6": {
+    "en": {
+      "q": "Under the ordinary stopping rule, where should you stop when the road has a usable right shoulder?",
+      "opts": [
+        "On the right shoulder.",
+        "On the carriageway, at a distance of 0.5 m from the shoulder",
+        "In the middle of the right traffic lane."
+      ]
+    },
+    "ru": {
+      "q": "Где следует остановиться по общему правилу при наличии пригодной правой обочины?",
+      "opts": [
+        "На правой обочине.",
+        "На проезжей части, на расстоянии 0,5 м от обочины",
+        "Посередине правой полосы движения."
+      ]
+    },
+    "uz": {
+      "q": "Yo'lda foydalanish mumkin bo'lgan o'ng yo'l yoqasi bo'lsa, umumiy qoida bo'yicha qayerda to'xtash kerak?",
+      "opts": [
+        "O'ng yo'l yoqasida.",
+        "Haydovchi qismida, yo'l yoqasidan 0,5 m masofada",
+        "O'ng harakat polosasining o'rtasida."
+      ]
+    },
+    "reason": "Removed overlapping shoulder choices; framed ordinary right-side stopping rule of book p63."
+  },
+  "41-shablon:11": {
+    "en": {
+      "opts": [
+        "Increase speed.",
+        "Reduce speed by sharply pressing the brake pedal.",
+        "Ease off the accelerator and slow gradually, keeping steering steady."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Увеличить скорость.",
+        "Снизить скорость резким нажатием на педаль тормоза.",
+        "Плавно отпустить акселератор и постепенно снизить скорость, сохраняя спокойное управление рулём."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tezlikni oshirishi kerak.",
+        "Tormoz pedalini keskin bosib tezlikni kamaytirishi kerak.",
+        "Akseleratorni ravon qo'yib yuborib, rulni barqaror ushlagan holda tezlikni asta kamaytirish."
+      ]
+    },
+    "reason": "Clarified aquaplaning recovery: ease accelerator, no abrupt downshift or braking."
+  },
+  "43-shablon:10": {
+    "en": {
+      "opts": [
+        "Increase speed.",
+        "Reduce speed by sharply pressing the brake pedal.",
+        "Ease off the accelerator and slow gradually, keeping steering steady."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Увеличить скорость.",
+        "Снизить скорость резким нажатием на педаль тормоза.",
+        "Плавно отпустить акселератор и постепенно снизить скорость, сохраняя спокойное управление рулём."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tezlikni oshirishi kerak.",
+        "Tormoz pedalini keskin bosib tezlikni pasaytirishi kerak.",
+        "Akseleratorni ravon qo'yib yuborib, rulni barqaror ushlagan holda tezlikni asta kamaytirish."
+      ]
+    },
+    "reason": "Clarified aquaplaning recovery: ease accelerator, no abrupt downshift or braking."
+  },
+  "42-shablon:13": {
+    "en": {
+      "q": "Which of these symptoms can occur after a traumatic brain injury?",
+      "opts": [
+        "Nausea or vomiting.",
+        "All of the above conditions",
+        "Loss of consciousness, even briefly.",
+        "Amnesia - memory loss associated with the injury sustained, in which some life events are erased from memory"
+      ]
+    },
+    "ru": {
+      "q": "Какие из этих симптомов возможны при черепно-мозговой травме?",
+      "opts": [
+        "Тошнота или рвота.",
+        "Все вышеперечисленные состояния",
+        "Потеря сознания, даже кратковременная.",
+        "Амнезия - потеря памяти, связана с полученной травмой и некоторые события жизни стираются из памяти"
+      ]
+    },
+    "uz": {
+      "q": "Bosh miya jarohatidan keyin ushbu belgilardan qaysilari bo'lishi mumkin?",
+      "opts": [
+        "Ko'ngil aynishi yoki qusish.",
+        "Yuqorida sanab o'tilgan barcha holatlar",
+        "Hatto qisqa vaqtga hushdan ketish.",
+        "Amneziya - olingan jarohat bilan bog'liq xotira yo'qolishi bo'lib, hayotdagi ba'zi voqealar xotiradan o'chib ketadi"
+      ]
+    },
+    "reason": "Removed arbitrary vomiting count; symptoms can occur independently and require assessment."
+  },
+  "52-shablon:6": {
+    "en": {
+      "q": "Carrying bicycle cargo is prohibited when it projects beyond the bicycle in length or width by more than:"
+    },
+    "ru": {
+      "q": "Перевозка груза на велосипеде запрещена, если он выступает за габариты по длине или ширине более чем на:"
+    },
+    "uz": {
+      "q": "Velosipeddagi yuk uzunligi yoki eni bo'yicha uning o'lchamidan qancha ortiq chiqib tursa, tashish taqiqlanadi?"
+    },
+    "reason": "Corrected height to length, matching bicycle cargo rule on book p98."
+  },
+  "35-shablon:0": {
+    "en": {
+      "opts": [
+        "At railway crossings",
+        "Where the vehicle blocks entry to or exit from a yard.",
+        "In all of the listed cases",
+        "In places where traffic obstructs the movement of pedestrians",
+        "On pedestrian crossings and within 10 m before them."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "На железнодорожных переездах",
+        "Там, где автомобиль перекрывает въезд во двор или выезд из него.",
+        "Во всех перечисленных случаях",
+        "В местах, где движение транспорта мешает движению пешеходов",
+        "На пешеходных переходах и ближе 10 м перед ними."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Temir yo'l kesishmalarida",
+        "Avtomobil hovliga kirish yoki undan chiqishni to'sib qo'yadigan joyda.",
+        "Barcha sanab o'tilgan hollarda",
+        "Transport harakati piyodalar harakatiga xalaqit beradigan joylarda",
+        "Piyodalar o'tish joyida va undan oldin 10 m dan yaqin masofada."
+      ]
+    },
+    "reason": "Corrected crossing buffer to 10 m before crossing and made exit obstruction explicit (book pp65-66)."
+  },
+  "51-shablon:10": {
+    "en": {
+      "q": "What is meant by passing a vehicle travelling in the same direction?"
+    },
+    "ru": {
+      "q": "Что называется опережением?"
+    },
+    "uz": {
+      "q": "Oldinlab ketish deb nimaga aytiladi?"
+    },
+    "reason": "Passing need not involve staying in the same lane; removed misleading English parenthesis."
+  },
+  "28-shablon:3": {
+    "en": {
+      "opts": [
+        "Permitted, if authorization has been obtained from the head of the railway track section.",
+        "In transport configuration, observing crossing rules and any required permission for very slow machinery.",
+        "Prohibited."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Разрешается, если получено разрешение начальника дистанции пути железной дороги.",
+        "В транспортном положении с соблюдением правил переезда и требуемого разрешения для особо тихоходной техники.",
+        "Запрещается."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Temir yo'l uchastkasi boshlig'idan ruxsat olingan bo'lsa, ruxsat etiladi.",
+        "Transport holatida, kesishma qoidalari va juda sekin texnika uchun zarur ruxsatga rioya qilgan holda.",
+        "Taqiqlanadi."
+      ]
+    },
+    "reason": "Removed blanket requirement to load every machine on another vehicle; transport configuration is required, with separate permission below 8 km/h."
+  },
+  "24-shablon:8": {
+    "en": {
+      "q": "How can gentle engine braking in a suitable gear, without abrupt downshifts, help a rear-wheel-drive car on a slippery road?"
+    },
+    "ru": {
+      "q": "Как плавное торможение двигателем на подходящей передаче, без резких переключений вниз, помогает заднеприводному автомобилю на скользкой дороге?"
+    },
+    "uz": {
+      "q": "Sirpanchiq yo'lda mos uzatmada, keskin pasaytirishsiz ravon dvigatel bilan sekinlashish orqa yetakchi avtomobilga qanday yordam beradi?"
+    },
+    "reason": "Qualified engine braking as gentle in an appropriate gear; abrupt downshifts can destabilize rear-wheel-drive cars."
+  },
+  "53-shablon:17": {
+    "en": {
+      "q": "Why do the Traffic Rules define basic concepts and terms?",
+      "opts": [
+        "So each driver can give them a personal meaning.",
+        "To replace road signs and traffic-controller signals.",
+        "To give a consistent meaning to the concepts used in the rules."
+      ]
+    },
+    "ru": {
+      "q": "Для чего в Правилах дорожного движения определены основные понятия и термины?",
+      "opts": [
+        "Чтобы каждый водитель мог понимать их по-своему.",
+        "Чтобы заменить дорожные знаки и сигналы регулировщика.",
+        "Чтобы обеспечить единое понимание используемых в Правилах понятий."
+      ]
+    },
+    "uz": {
+      "q": "Yo'l harakati qoidalarida asosiy tushuncha va atamalar nima uchun ta'riflangan?",
+      "opts": [
+        "Har bir haydovchi ularga o'z ma'nosini berishi uchun.",
+        "Yo'l belgilari va tartibga soluvchi ishoralarini almashtirish uchun.",
+        "Qoidalarda ishlatiladigan tushunchalarning bir xil tushunilishini ta'minlash uchun."
+      ]
+    },
+    "reason": "Replaced unsupported edition-dependent term count with a source-grounded question about the purpose of the Rules definitions."
+  },
+  "4-shablon:9": {
+    "en": {
+      "q": "May a cyclist ride along an ordinary pedestrian-only sidewalk?"
+    },
+    "ru": {
+      "q": "Разрешено ли велосипедисту ехать по обычному тротуару, предназначенному только для пешеходов?"
+    },
+    "uz": {
+      "q": "Velosipedchi faqat piyodalar uchun mo'ljallangan oddiy trotuar bo'ylab haydashi mumkinmi?"
+    },
+    "reason": "Clarified ordinary pedestrian-only sidewalk, excluding designated shared paths."
+  },
+  "31-shablon:0": {
+    "en": {
+      "q": "Which listed items are used to identify an authorized traffic controller or give traffic-control signals?"
+    },
+    "ru": {
+      "q": "Какие перечисленные средства используются для обозначения уполномоченного регулировщика или подачи им сигналов?"
+    },
+    "uz": {
+      "q": "Vakolatli tartibga soluvchini tanitish yoki ishora berish uchun sanalgan qaysi vositalar qo'llanadi?"
+    },
+    "reason": "Clarified listed identification and signalling means; they are not all simultaneously mandatory objects."
+  },
+  "49-shablon:18": {
+    "en": {
+      "opts": [
+        "If the victim is unconscious, regardless of whether breathing is present.",
+        "When the person is unresponsive and not breathing normally, or is only gasping.",
+        "If there is pain in the heart area and difficulty breathing."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "При отсутствии у пострадавшего сознания, независимо от наличия дыхания.",
+        "Если человек не реагирует и не дышит нормально либо только судорожно вздыхает.",
+        "При наличии болей в области сердца и затрудненного дыхания."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Jabrlanuvchi hushidan ketgan bo'lsa, nafas olish mavjudligidan qat'i nazar.",
+        "Odam javob bermasa va normal nafas olmasa yoki faqat uzilib-uzilib hansirasa.",
+        "Yurak sohasida og'riq va nafas olish qiyinlashgan bo'lsa."
+      ]
+    },
+    "reason": "Uses lay-rescuer cardiac-arrest recognition without delaying for a pulse check."
+  },
+  "44-shablon:15": {
+    "en": {
+      "opts": [
+        "Call emergency services, keep the person still in the position found and monitor breathing; move only for immediate safety or essential lifesaving care.",
+        "Calm the victim and cool the injured area by applying a cold compress or ice to reduce pain and bleeding",
+        "Lay the victim on their side, place a firm support under the neck, secure firmly, and take to a hospital"
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Вызвать скорую, сохранять найденное положение и контролировать дыхание; перемещать лишь ради немедленной безопасности или жизнеспасающей помощи.",
+        "Успокоение пострадавшего, охлаждение области ранения путём наложения холодного компресса, льда, на ослабление боли и уменьшение кровотечения",
+        "Уложив пострадавшего набок, под область шеи подложить твёрдую подушку, крепко связать и отправить в больницу"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tez yordam chaqirish, topilgan holatda qimirlatmaslik va nafasni kuzatish; faqat bevosita xavfsizlik yoki hayotni saqlovchi yordam uchun ko'chirish.",
+        "Jabrlanuvchini tinchlantirish, og'riqni kamaytirish va qon ketishini to'xtatish uchun jarohat sohasiga sovuq kompress yoki muz qo'yish",
+        "Jabrlanuvchini yonboshiga yotqizib, bo'yin sohasi ostiga qattiq yostiq qo'yish, mahkam bog'lash va shifoxonaga jo'natish"
+      ]
+    },
+    "reason": "Removed forced hard neck support and transport; suspected spinal injury should be kept still with emergency assessment."
+  },
+  "50-shablon:3": {
+    "en": {
+      "q": "Without a splint, what is the safest initial help for a suspected limb fracture?",
+      "opts": [
+        "The upper limb, bent at the elbow, is suspended on a scarf and bandaged to the body. The lower limbs are pressed tightly together and bandaged",
+        "Support the limb in the position found, use soft padding as needed, avoid forcing movement and obtain medical help.",
+        "The upper limb, extended along the body, is bandaged to the torso. The lower limbs are bandaged together, with soft cloth placed between them"
+      ]
+    },
+    "ru": {
+      "q": "Как безопаснее оказать первоначальную помощь при подозрении на перелом конечности без шины?",
+      "opts": [
+        "Верхнюю конечность, согнутую в локте, подвешивают на косынке и прибинтовывают к туловищу. Нижние конечности плотно прижимают друг к другу и прибинтовывают",
+        "Поддержать конечность в найденном положении, при необходимости мягко подложить ткань, не двигать силой и обратиться за помощью.",
+        "Верхнюю конечность, вытянутую вдоль тела, прибинтовывают к туловищу. Нижние конечности прибинтовывают друг к другу, проложив между ними мягкую ткань"
+      ]
+    },
+    "uz": {
+      "q": "Shina bo'lmaganda qo'l yoki oyoq sinishidan shubhada dastlab qanday xavfsiz yordam beriladi?",
+      "opts": [
+        "Tirsakdan bukilgan yuqori oyoq-qo'l ro'molcha bilan osib qo'yiladi va tanaga bog'lab qo'yiladi. Pastki oyoq-qo'llar bir-biriga zich bosilib bog'lanadi",
+        "Qo'l-oyoqni topilgan holatda qo'llab, kerak bo'lsa yumshoq mato qo'yish, majburan qimirlatmaslik va tibbiy yordam olish.",
+        "Tana bo'ylab cho'zilgan yuqori oyoq-qo'l tanaga bog'lab qo'yiladi. Pastki oyoq-qo'llar orasiga yumshoq mato qo'yilgan holda bir-biriga bog'lanadi"
+      ]
+    },
+    "reason": "Replaced forced limb bending with support in the position found, matching current fracture first aid."
+  },
+  "52-shablon:4": {
+    "en": {
+      "opts": [
+        "Children under 12 years old in the back seat of a car",
+        "People whose documented medical condition meets the Rule 9 seat-belt exemption.",
+        "Drivers driving in reverse",
+        "Both F1 and F2 are correct",
+        "In all of the listed cases"
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Детям до 12 лет на заднем сиденье автомобиля",
+        "Лицам с подтверждённым медицинским противопоказанием, соответствующим исключению пункта 9.",
+        "Водителям, едущим задним ходом",
+        "F1 и F2 ответы верны",
+        "Во всех перечисленных случаях"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Avtomobilning orqa o'rindig'ida o'tirgan 12 yoshgacha bo'lgan bolalarga",
+        "Tasdiqlangan tibbiy holati 9-banddagi xavfsizlik kamari istisnosiga mos shaxslarga.",
+        "Orqaga yurish bilan harakatlanayotgan haydovchilarga",
+        "F1 va F2 javoblari to'g'ri",
+        "Sanab o'tilgan barcha hollarda"
+      ]
+    },
+    "reason": "Made medical exemption conditions explicit rather than encouraging all pregnant people to remove belts."
+  },
+  "26-shablon:19": {
+    "en": {
+      "opts": [
+        "With the oversize-load marker and, additionally, a white light or reflector at the front and a red one at the rear.",
+        "Red at the rear, white flags at the front",
+        "Warning panels or flags (diagonally alternating red and white stripes)"
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Знаком «Крупногабаритный груз», дополнительно спереди белым, сзади красным фонарём или световозвращателем.",
+        "Сзади – красный, спереди – белые флажки",
+        "Предупреждающие щитки или флажки (диагонально чередующиеся красные и белые полосы)"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "«Katta o'lchamli yuk» belgisi hamda qo'shimcha oldinda oq, orqada qizil chiroq yoki nur qaytargich bilan.",
+        "Orqa tomondan – qizil, old tomondan – oq bayroqchalar",
+        "Ogohlantiruvchi taxtachalar yoki bayroqchalar (diagonal tarzda almashinuvchi qizil va oq chiziqlar)"
+      ]
+    },
+    "reason": "Specified mandatory oversize marker plus front/rear night identification; removed ambiguous side-light colour."
+  },
+  "21-shablon:9": {
+    "en": {
+      "opts": [
+        "Reduce speed, keep control with gentle steering and leave the rut only when safe; stop for help if traction is inadequate.",
+        "Start driving out of the rut as quickly as possible; first turn the steering wheel toward the exit, then in the opposite direction"
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Снизить скорость, управлять плавно и покидать колею только безопасно; при недостаточном сцеплении остановиться для помощи.",
+        "Начать выезжать из колеи как можно быстрее, сначала повернуть рулевое колесо в сторону выезда, а затем в противоположную"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tezlikni pasaytirish, rulni ravon boshqarish va izdan faqat xavfsiz chiqish; ilashish yetmasa yordam uchun to'xtash.",
+        "Izdan iloji boricha tezroq chiqishga harakat qilish, avval rulni chiqish tomoniga, so'ng qarama-qarshi tomonga burish kerak"
+      ]
+    },
+    "reason": "Replaced abrupt steering instruction with controlled low-speed rut exit."
+  },
+  "44-shablon:10": {
+    "en": {
+      "opts": [
+        "Abruptly release the accelerator and make a sharp steering correction.",
+        "Brake slightly and turn the steering wheel in the direction of the skid.",
+        "Look toward the safe path and smoothly steer into the rear skid, unwinding as grip returns; avoid abrupt pedal inputs.",
+        "Significantly increase the fuel supply without changing the steering wheel position."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Резко отпустить акселератор и резко скорректировать рулём.",
+        "Притормозите и повернете рулевое колесо в сторону заноса.",
+        "Смотреть в безопасном направлении, плавно рулить в сторону заноса задней части и выравнивать при восстановлении сцепления, избегая резких действий педалями.",
+        "Значительно увеличите подачу топлива, не меняя положения рулевого колеса."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Akseleratorni keskin qo'yib yuborib, rulni keskin tuzatish.",
+        "Sekin tormozlab, rul g'ildiragini zanoslash tomonga buring.",
+        "Xavfsiz yo'nalishga qarab, rulni orqa qism sirpanayotgan tomonga ravon burish va ilashish tiklanganda tekislash; pedallarni keskin ishlatmaslik.",
+        "Rul g'ildiragi holatini o'zgartirmasdan, yoqilg'i berishni sezilarli darajada oshiring."
+      ]
+    },
+    "reason": "Removed blanket acceleration advice for front-wheel-drive rear skid; use controlled correction and avoid abrupt inputs."
+  },
+  "47-shablon:13": {
+    "en": {
+      "opts": [
+        "Abruptly release the accelerator and make a sharp steering correction.",
+        "Brake slightly and turn the steering wheel in the direction of the skid.",
+        "Look toward the safe path and smoothly steer into the rear skid, unwinding as grip returns; avoid abrupt pedal inputs.",
+        "Significantly increase fuel supply without changing the position of the steering wheel."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Резко отпустить акселератор и резко скорректировать рулём.",
+        "Притормозите и повернете рулевое колесо в сторону заноса.",
+        "Смотреть в безопасном направлении, плавно рулить в сторону заноса задней части и выравнивать при восстановлении сцепления, избегая резких действий педалями.",
+        "Значительно увеличите подачу топлива, не меняя положения рулевого колеса."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Akseleratorni keskin qo'yib yuborib, rulni keskin tuzatish.",
+        "Sal tormozlab, rul g'ildiragini sirpanish tomoniga buring.",
+        "Xavfsiz yo'nalishga qarab, rulni orqa qism sirpanayotgan tomonga ravon burish va ilashish tiklanganda tekislash; pedallarni keskin ishlatmaslik.",
+        "Rul g'ildiragi holatini o'zgartirmasdan, yoqilg'i berilishini sezilarli darajada oshiring."
+      ]
+    },
+    "reason": "Removed blanket acceleration advice for front-wheel-drive rear skid; use controlled correction and avoid abrupt inputs."
+  },
+  "45-shablon:5": {
+    "en": {
+      "opts": [
+        "Brake and come to a complete stop.",
+        "Brake and smoothly steer the car back onto the roadway.",
+        "Hold a steady course, ease off the accelerator and return smoothly only when speed and traffic make it safe; avoid hard braking."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Затормозить и полностью остановиться.",
+        "Затормозить и плавно направить автомобиль на проезжую часть.",
+        "Удерживать направление, плавно сбросить газ и вернуться плавно лишь при безопасной скорости и обстановке; не тормозить резко."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tormozlab, to'liq to'xtash.",
+        "Tormozlab, avtomobilni ravon holda yo'l qismiga yo'naltirish.",
+        "Yo'nalishni barqaror saqlab, gazni asta kamaytirish va tezlik hamda vaziyat xavfsiz bo'lgandagina ravon qaytish; keskin tormozlamaslik."
+      ]
+    },
+    "reason": "Clarified gradual slowing and safe return, avoiding immediate steering from a wet shoulder."
+  },
+  "47-shablon:8": {
+    "en": {
+      "opts": [
+        "Brake and come to a complete stop.",
+        "Brake and smoothly steer the vehicle back onto the roadway.",
+        "Hold a steady course, ease off the accelerator and return smoothly only when speed and traffic make it safe; avoid hard braking."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Затормозить и полностью остановиться.",
+        "Затормозить и плавно направить автомобиль на проезжую часть.",
+        "Удерживать направление, плавно сбросить газ и вернуться плавно лишь при безопасной скорости и обстановке; не тормозить резко."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tormozlab, to'liq to'xtash.",
+        "Tormozlab, avtomobilni asta yo'l qatlamiga yo'naltirish.",
+        "Yo'nalishni barqaror saqlab, gazni asta kamaytirish va tezlik hamda vaziyat xavfsiz bo'lgandagina ravon qaytish; keskin tormozlamaslik."
+      ]
+    },
+    "reason": "Clarified gradual slowing and safe return, avoiding immediate steering from a wet shoulder."
+  },
+  "30-shablon:18": {
+    "reason": "Legacy phrasing needs current first-aid correction",
+    "correct": 2,
+    "en": {
+      "q": "After a tourniquet has stopped life-threatening leg bleeding in winter, what should a first aider do?",
+      "opts": [
+        "Remove it after two hours.",
+        "Loosen it after three hours.",
+        "Call emergency help, record application time and do not loosen or remove it yourself."
+      ]
+    },
+    "ru": {
+      "q": "Что делать оказывающему первую помощь после остановки опасного кровотечения из ноги жгутом зимой?",
+      "opts": [
+        "Снять через два часа.",
+        "Ослабить через три часа.",
+        "Вызвать помощь, записать время наложения и не ослаблять и не снимать самостоятельно."
+      ]
+    },
+    "uz": {
+      "q": "Qishda jgut oyoqdagi hayot uchun xavfli qonashni to‘xtatgach, birinchi yordam ko‘rsatuvchi nima qilishi kerak?",
+      "opts": [
+        "Ikki soatdan keyin yechish.",
+        "Uch soatdan keyin bo‘shatish.",
+        "Tez yordam chaqirish, qo‘yilgan vaqtni yozish va o‘zi bo‘shatmaslik yoki yechmaslik."
+      ]
+    }
+  },
+  "21-shablon:5": {
+    "reason": "Legacy phrasing needs current first-aid correction",
+    "correct": 1,
+    "en": {
+      "q": "How should you help a responsive person with a chest injury while awaiting emergency care?",
+      "opts": [
+        "Force them to lie flat on the back or stomach.",
+        "Let them choose a comfortable breathing position; avoid unnecessary movement if spinal injury is suspected.",
+        "Always put them on the uninjured side or force them upright."
+      ]
+    },
+    "ru": {
+      "q": "Как помочь человеку в сознании с травмой груди до приезда скорой помощи?",
+      "opts": [
+        "Принудительно уложить на спину или живот.",
+        "Разрешить удобное для дыхания положение; при подозрении на травму позвоночника избегать ненужных перемещений.",
+        "Всегда укладывать на здоровый бок или заставлять сидеть."
+      ]
+    },
+    "uz": {
+      "q": "Tez yordam kelguncha ko‘kragi jarohatlangan hushyor odamga qanday yordam beriladi?",
+      "opts": [
+        "Majburan chalqancha yoki qorin bilan yotqizish.",
+        "Nafasga qulay holatni tanlashga imkon berish; umurtqa shikastidan shubhada ortiqcha ko‘chirmaslik.",
+        "Har doim sog‘lom yoniga yotqizish yoki majburan o‘tqazish."
+      ]
+    }
+  },
+  "7-shablon:8": {
+    "reason": "Legacy phrasing needs current first-aid correction",
+    "correct": 2,
+    "en": {
+      "q": "What should you do for a suspected broken collarbone?",
+      "opts": [
+        "Apply a cold compress and bandage the fracture tightly.",
+        "Straighten the arm and bind it firmly to the body.",
+        "Support the arm comfortably without forcing it straight and obtain medical help."
+      ]
+    },
+    "ru": {
+      "q": "Что делать при подозрении на перелом ключицы?",
+      "opts": [
+        "Приложить холод и туго забинтовать перелом.",
+        "Выпрямить руку и крепко прибинтовать к туловищу.",
+        "Поддержать руку в удобном положении, не выпрямляя силой, и обратиться за медицинской помощью."
+      ]
+    },
+    "uz": {
+      "q": "O‘mrov suyagi singan deb gumon qilinganda nima qilish kerak?",
+      "opts": [
+        "Sovuq qo‘yib, siniqni qattiq bog‘lash.",
+        "Qo‘lni to‘g‘rilab tanaga mahkam bog‘lash.",
+        "Qo‘lni qulay holatda, majburan to‘g‘rilamay qo‘llab turish va tibbiy yordam olish."
+      ]
+    }
+  },
+  "25-shablon:18": {
+    "reason": "Legacy phrasing needs current first-aid correction",
+    "correct": 1,
+    "en": {
+      "q": "What compression-to-breath cycle should two trained rescuers use for adult CPR without an advanced airway?",
+      "opts": [
+        "One compression followed by one breath.",
+        "Thirty chest compressions followed by two rescue breaths.",
+        "Fifteen compressions after two or three breaths."
+      ]
+    },
+    "ru": {
+      "q": "Какой цикл нажатий и вдохов используют два обученных спасателя при СЛР взрослого без специального воздуховода?",
+      "opts": [
+        "Одно нажатие, затем один вдох.",
+        "Тридцать нажатий на грудную клетку, затем два вдоха.",
+        "Пятнадцать нажатий после двух-трех вдохов."
+      ]
+    },
+    "uz": {
+      "q": "Maxsus nafas yo‘li qurilmasisiz katta odamga O‘YURda ikki o‘rgatilgan yordamchi qanday bosish-nafas siklini qo‘llaydi?",
+      "opts": [
+        "Bir bosishdan so‘ng bir nafas.",
+        "Ko‘krakka o‘ttiz bosishdan so‘ng ikki sun’iy nafas.",
+        "Ikki yoki uch nafasdan keyin o‘n besh bosish."
+      ]
+    }
+  },
+  "41-shablon:14": {
+    "reason": "Loaded versus unladen parking-brake condition confused",
+    "correct": 1,
+    "en": {
+      "q": "On what gradient must the parking brake hold a fully loaded category N vehicle?"
+    },
+    "ru": {
+      "q": "На каком уклоне стояночный тормоз должен удерживать автомобиль категории N с полной нагрузкой?"
+    },
+    "uz": {
+      "q": "To‘liq yuklangan N toifali avtomobilni to‘xtab turish tormozi qanday qiyalikda ushlab turishi kerak?"
+    }
+  },
+  "8-shablon:18": {
+    "reason": "Option 0 must be replaced: forced frog-leg positioning is unsafe for suspected pelvic fracture.",
+    "correct": 0,
+    "en": {
+      "opts": [
+        "Call emergency medical services, keep the casualty still in the position found, and do not move or spread the legs.",
+        "Lay the victim on their back on a firm surface and apply a hot heating pad to the injured areas.",
+        "Apply a tight bandage to the injury site and place the victim in a semi-sitting position."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Вызвать скорую помощь, сохранять неподвижность пострадавшего в найденном положении, не двигать и не разводить ноги.",
+        "Пострадавшего уложить на спину на твердую поверхность, к местам повреждения приложить горячую грелку.",
+        "Наложить тугую повязку на место повреждения, пострадавшему придать полусидячее положение."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Tez yordam chaqirish, jabrlanuvchini topilgan holatda qimirlatmaslik, oyoqlarini siljitmaslik va ikki tomonga ochmaslik.",
+        "Jabrlanuvchini qattiq sirtga chalqancha yotqizib, shikastlangan joyga issiq isitgich (grelka) qo'yish kerak.",
+        "Shikastlangan joyga zich bog'lam qo'yib, jabrlanuvchiga yarim o'tirgan holat berish kerak."
+      ]
+    }
+  },
+  "28-shablon:19": {
+    "reason": "Key includes continuous yellow C despite current book1.4 exception only for authorized emergency/service vehicles, not blanket route-vehicle exemption.",
+    "correct": 0,
+    "en": {
+      "opts": [
+        "A and B",
+        "\"C\"",
+        "\"A\"",
+        "\"B\""
+      ]
+    },
+    "ru": {
+      "opts": [
+        "A и B",
+        "\"C\"",
+        "\"A\"",
+        "\"B\""
+      ]
+    },
+    "uz": {
+      "opts": [
+        "A va B",
+        "\"C\"",
+        "\"A\"",
+        "\"B\""
+      ]
+    }
+  },
+  "30-shablon:12": {
+    "reason": "Total mass and axle count alone cannot guarantee each axle below5t; qualify option0 with actual axle load.",
+    "correct": 0,
+    "en": {
+      "opts": [
+        "A three-axle truck with an actual total mass of 12 tonnes and no axle carrying more than 5 tonnes.",
+        "A two-axle truck with an actual mass of 12 t."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Трёхосному грузовому автомобилю фактической массой 12 т, если нагрузка ни на одну ось не превышает 5 т.",
+        "Двухосному грузовому автомобилю, фактическая масса которого составляет 12 т."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Haqiqiy umumiy vazni 12 tonna va hech bir o‘qiga 5 tonnadan ortiq yuk tushmaydigan uch o‘qli yuk avtomobiliga.",
+        "Haqiqiy massasi 12 tonna bo'lgan ikki o'qli yuk avtomobiliga."
+      ]
+    }
+  },
+  "31-shablon:18": {
+    "reason": "Replace outdated procedural chest wrapping question with current emergency response question; no safe current answer among original choices.",
+    "correct": 1,
+    "en": {
+      "q": "What should you do first for an extensive or open chest wound?",
+      "opts": [
+        "Tightly wrap the chest starting at its middle.",
+        "Call emergency medical services, monitor breathing and follow dispatcher instructions; do not tightly bind or improvise an airtight seal.",
+        "Tightly wrap the chest starting at the armpits."
+      ]
+    },
+    "ru": {
+      "q": "Как действовать прежде всего при обширной или открытой ране грудной клетки?",
+      "opts": [
+        "Туго забинтовать грудь, начиная с середины.",
+        "Вызвать скорую, наблюдать дыхание и выполнять указания диспетчера; не стягивать грудь и не делать самодельную герметичную повязку.",
+        "Туго забинтовать грудь, начиная от подмышек."
+      ]
+    },
+    "uz": {
+      "q": "Ko‘krak qafasining katta yoki ochiq yarasida avvalo nima qilish kerak?",
+      "opts": [
+        "Ko‘krakni o‘rtasidan boshlab qattiq bog‘lash.",
+        "Tez yordam chaqirish, nafasni kuzatish va dispetcherga amal qilish; ko‘krakni siqmaslik va havo o‘tkazmas bog‘lam yasamaslik.",
+        "Ko‘krakni qo‘ltiqdan boshlab qattiq bog‘lash."
+      ]
+    },
+    "img": null
+  },
+  "10-shablon:5": {
+    "reason": "Legacy choice instructs abrupt lowest-gear selection and arbitrary impact",
+    "correct": 0,
+    "en": {
+      "opts": [
+        "Downshift progressively, apply the parking brake gradually without locking wheels, and seek a safe escape route.",
+        "Disengage the clutch and apply the parking brake sharply."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Постепенно перейти на низшие передачи, плавно применить стояночный тормоз без блокировки колес и искать безопасный путь остановки.",
+        "Выключить сцепление и резко затормозить стояночным тормозом."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Past uzatmalarga bosqichma-bosqich o‘tish, g‘ildirakni qotirmay turish tormozini asta qo‘llash va xavfsiz to‘xtash yo‘lini izlash.",
+        "Ilashmani uzib, turish tormozini keskin qo‘llash."
+      ]
+    }
+  },
+  "53-shablon:11": {
+    "en": {
+      "q": "What traffic arrangement does this diagram illustrate?"
+    },
+    "ru": {
+      "q": "Какой порядок движения показывает эта схема?"
+    },
+    "uz": {
+      "q": "Bu chizma qanday harakat tartibini ko'rsatadi?"
+    },
+    "reason": "Identify illustrated merge technique without presenting an unverified pictogram as a numbered Uzbek road sign."
+  },
+  "57-shablon:14": {
+    "en": {
+      "q": "Which direction may the car take from its current far-left position without first changing lanes?"
+    },
+    "ru": {
+      "q": "В каком направлении может поехать автомобиль из показанного крайнего левого положения, предварительно не перестраиваясь?"
+    },
+    "uz": {
+      "q": "Avtomobil oldindan tasmasini o'zgartirmay, ko'rsatilgan chetki chap holatdan qaysi yo'nalishga yurishi mumkin?"
+    },
+    "reason": "Clarify permitted direction from pictured far-left approach at end of one-way road; repair Russian question left in Uzbek."
+  },
+  "22-shablon:1": {
+    "reason": "Asset has only3unlabelled signs and none gives intersecting-road priority; five numbered options/key4 are unsupported. Replace with valid STOP/Yield diagram already used45:13.",
+    "correct": 4,
+    "en": {
+      "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "B and D"
+      ]
+    },
+    "ru": {
+      "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "B и D"
+      ]
+    },
+    "uz": {
+      "opts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "B va D"
+      ]
+    },
+    "img": "assets/4efa6c04231edb6e11.webp"
+  },
+  "7-shablon:10": {
+    "en": {
+      "opts": [
+        "Rest the injured leg without forcing movement; apply a wrapped cold pack for up to 20 minutes and seek medical assessment.",
+        "Bandage the injured leg from bottom to top; apply a splint as for a fracture. Give a glass of tea with baking soda to drink. Send to the hospital.",
+        "Place the leg on a soft object."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Обеспечить покой ноги без принудительных движений, приложить холод через ткань максимум на 20 минут и обратиться за медицинской оценкой.",
+        "Перевязать поврежденную ногу снизу наверх; поставить шину – как при переломе. Дать выпить стакан чая с пищевой содой. Отправить в больницу.",
+        "Положить ногу на мягкий предмет."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Oyoqni majburan qimirlatmay tinch tutish, matoga o'ralgan sovuqni ko'pi bilan 20 daqiqa qo'yish va tibbiy ko'rikdan o'tish.",
+        "Shikastlangan oyoqni pastdan yuqoriga bog'lash; sinishdagi kabi shina qo'yish. Bir stakan sodali choy ichirish. Shifoxonaga yuborish.",
+        "Oyoqni yumshoq narsa ustiga qo'yish."
+      ]
+    },
+    "reason": "Replace tight wrapping/forced elevation with resting injury and protected cold pack."
+  },
+  "8-shablon:8": {
+    "en": {
+      "q": "What should a driver without splinting training do for a suspected thigh-bone fracture?",
+      "opts": [
+        "Tightly bandage the splint to the fracture site, applying it along the entire length of the thigh from the hip joint to the knee joint.",
+        "Call emergency medical services, keep the person still and do not straighten the leg; follow dispatcher instructions.",
+        "Apply two splints on both sides of the leg from the tip of the foot to the upper third of the thigh (15-20 cm above the fracture site)."
+      ]
+    },
+    "ru": {
+      "q": "Как должен действовать водитель без подготовки по шинированию при подозрении на перелом бедра?",
+      "opts": [
+        "Плотно прибинтовать шину к месту перелома, наложив ее на всю длину бедра от тазобедренного до коленного сустава.",
+        "Вызвать скорую, сохранять неподвижность пострадавшего, не выпрямлять ногу и выполнять указания диспетчера.",
+        "Наложить две шины с двух сторон ноги от конца стопы до верхней трети бедра (выше места перелома на 15-20 см)."
+      ]
+    },
+    "uz": {
+      "q": "Shinalashga o'qitilmagan haydovchi son suyagi sinishidan shubhalanganda nima qilishi kerak?",
+      "opts": [
+        "Shinani sinish joyiga zich bog'lab, uni son bo'ylab to'liq – son-chanoq bo'g'imidan tizza bo'g'imigacha qo'yish kerak.",
+        "Tez yordam chaqirish, jabrlanuvchini qimirlatmaslik, oyoqni to'g'rilamaslik va dispetcher ko'rsatmalariga amal qilish.",
+        "Oyoqning ikkala tomonidan, panja uchidan son suyagining yuqori uchdan bir qismigacha (sinish joyidan 15-20 sm yuqoriga) ikkita shina qo'yiladi."
+      ]
+    },
+    "reason": "Replace unsupervised femur-splint procedure with lay-responder safety while awaiting EMS."
+  },
+  "21-shablon:18": {
+    "en": {
+      "q": "How should you help a person with a closed abdominal injury while waiting for emergency medical services?",
+      "opts": [
+        "Lying on the side or back with a hot compress on the injury site.",
+        "Call emergency help; allow a comfortable position, on the back with knees bent if painless. Do not reposition if spinal injury is suspected.",
+        "In a half-sitting position with the knees drawn up as close as possible to the body."
+      ]
+    },
+    "ru": {
+      "q": "Как помочь пострадавшему с закрытой травмой живота до прибытия скорой помощи?",
+      "opts": [
+        "В лежачем положении на боку или спине с горячей грелкой на месте ушиба.",
+        "Вызвать скорую; обеспечить удобное положение, на спине с согнутыми коленями, если не больно. При подозрении на травму позвоночника не менять положение.",
+        "В положении полусидя, колени максимально приближены к туловищу."
+      ]
+    },
+    "uz": {
+      "q": "Tez yordam kelguncha qorin yopiq jarohati bo'lgan kishiga qanday yordam beriladi?",
+      "opts": [
+        "Jarohat joyiga issiq narsa qo'yib, yon tomonda yoki chalqancha yotgan holatda.",
+        "Tez yordam chaqirish; qulay holat, og'riq bo'lmasa chalqancha tizzalari bukilgan holda tutish. Umurtqa jarohati gumonida holatni o'zgartirmaslik.",
+        "Tizzalari tanaga imkon qadar yaqinlashtirilgan holda yarim o'tirgan holatda."
+      ]
+    },
+    "reason": "Replace self-transport and routine abdominal cooling with EMS and nonforced comfortable positioning."
+  },
+  "25-shablon:8": {
+    "en": {
+      "q": "After confirming that an adult is unresponsive and not breathing normally, what should you do?",
+      "opts": [
+        "Wait for emergency staff without starting CPR.",
+        "Give rescue breaths only and delay chest compressions.",
+        "Call emergency help and send someone for an AED if available; start CPR with chest compressions without delay, add breaths if trained, and follow AED prompts."
+      ]
+    },
+    "ru": {
+      "q": "Убедившись, что взрослый не реагирует и не дышит нормально, что нужно делать?",
+      "opts": [
+        "Ждать медиков, не начиная реанимацию.",
+        "Делать только искусственные вдохи и откладывать нажатия на грудную клетку.",
+        "Вызвать экстренную помощь и послать кого-нибудь за АНД, если доступен; без задержки начать СЛР с нажатий, добавлять вдохи при подготовке и следовать АНД."
+      ]
+    },
+    "uz": {
+      "q": "Katta odam javob bermayotgani va odatdagidek nafas olmayotgani aniqlansa, nima qilish kerak?",
+      "opts": [
+        "Reanimatsiyani boshlamay tibbiyot xodimlarini kutish.",
+        "Faqat sun'iy nafas berib, ko'krak bosishlarini kechiktirish.",
+        "Shoshilinch yordam chaqirish va imkon bo‘lsa birovni AEDga yuborish; YORni kechiktirmay ko‘krak bosishlaridan boshlash, o‘qitilgan bo‘lsa nafas berish va AEDga amal qilish."
+      ]
+    },
+    "reason": "Update adult CPR sequence to emergency activation, compressions-first, AED."
+  },
+  "29-shablon:18": {
+    "en": {
+      "opts": [
+        "Only an itchy skin rash, without any neurological or digestive effects.",
+        "Intoxication-like excitement, dizziness, headache, nausea or vomiting; severe exposure may cause convulsions or seizures."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Только зудящая сыпь без каких-либо нервных или пищеварительных проявлений.",
+        "Возбуждение подобное опьянению, головокружение, головная боль, тошнота, рвота. Судороги скелетных мышц."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Faqat qichishuvchi toshma, asab yoki hazm tizimiga hech qanday ta'sirsiz.",
+        "Mastlikka o'xshash qo'zg'aluvchanlik, bosh aylanishi, bosh og'rig'i, ko'ngil aynishi, qusish. Skelet mushaklarining tortishishi."
+      ]
+    },
+    "reason": "Replace overlapping shock-like alternative; both original clusters could occur in serious poisoning."
+  },
+  "41-shablon:10": {
+    "en": {
+      "q": "Which of these can be signs of a brain injury?",
+      "opts": [
+        "Loss of consciousness or a change in responsiveness.",
+        "Nausea or vomiting after the injury.",
+        "Amnesia - loss of memory related to the injury, with some life events erased from memory",
+        "All of the listed signs are possible."
+      ]
+    },
+    "ru": {
+      "q": "Что из перечисленного может быть признаком травмы головного мозга?",
+      "opts": [
+        "Потеря сознания или изменение реакции на обращение.",
+        "Тошнота или рвота после травмы.",
+        "Амнезия - потеря памяти, связанная с полученной травмой и некоторые события жизни стираются из памяти",
+        "Возможны все перечисленные признаки."
+      ]
+    },
+    "uz": {
+      "q": "Quyidagilarning qaysi biri bosh miya jarohati belgisi bo'lishi mumkin?",
+      "opts": [
+        "Hushni yo'qotish yoki murojaatga javobning o'zgarishi.",
+        "Jarohatdan keyingi ko'ngil aynishi yoki qusish.",
+        "Amneziya - olingan jarohat bilan bog'liq xotira yo'qolishi, hayotdagi ba'zi voqealar xotiradan o'chib ketadi",
+        "Sanalgan belgilarning barchasi bo'lishi mumkin."
+      ]
+    },
+    "reason": "Remove arbitrary vomiting count and clarify possible, not mandatory brain-injury symptoms."
+  },
+  "35-shablon:8": {
+    "en": {
+      "q": "How should you help a person with a closed abdominal injury while waiting for emergency medical services?",
+      "opts": [
+        "Lying on the side or back with a hot compress on the injury site.",
+        "Call emergency help; allow a comfortable position, on the back with knees bent if painless. Do not reposition if spinal injury is suspected.",
+        "In a half-sitting position with the knees drawn up as close as possible to the body."
+      ]
+    },
+    "ru": {
+      "q": "Как помочь пострадавшему с закрытой травмой живота до прибытия скорой помощи?",
+      "opts": [
+        "В лежачем положении на боку или спине с горячей грелкой на месте ушиба.",
+        "Вызвать скорую; обеспечить удобное положение, на спине с согнутыми коленями, если не больно. При подозрении на травму позвоночника не менять положение.",
+        "В положении полусидя, колени максимально приближены к туловищу."
+      ]
+    },
+    "uz": {
+      "q": "Tez yordam kelguncha qorin yopiq jarohati bo'lgan kishiga qanday yordam beriladi?",
+      "opts": [
+        "Jarohat joyiga issiq narsa qo'yib, yon tomonda yoki chalqancha yotgan holatda.",
+        "Tez yordam chaqirish; qulay holat, og'riq bo'lmasa chalqancha tizzalari bukilgan holda tutish. Umurtqa jarohati gumonida holatni o'zgartirmaslik.",
+        "Tizzalari tanaga imkon qadar yaqinlashtirilgan holda yarim o'tirgan holatda."
+      ]
+    },
+    "reason": "Replace self-transport and routine abdominal cooling with EMS and nonforced comfortable positioning."
+  },
+  "44-shablon:19": {
+    "reason": "Question omits the subject: these are front fog lamps. Clarify question without changing key.",
+    "correct": 2,
+    "en": {
+      "q": "When may front fog lamps be used at night on an unlit road?"
+    },
+    "ru": {
+      "q": "Как разрешается использовать передние противотуманные фары ночью на неосвещённой дороге?"
+    },
+    "uz": {
+      "q": "Yoritilmagan yo‘lda tunda old tumanga qarshi chiroqlardan qanday foydalanish mumkin?"
+    }
+  },
+  "46-shablon:6": {
+    "reason": "Correct option incorrectly names a sign; diagram has a second stop line at the second traffic light.",
+    "correct": 1,
+    "en": {
+      "opts": [
+        "May continue driving without stopping",
+        "Stop before the second stop line and wait for the signal permitting movement."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Можете продолжать движение без остановки",
+        "Остановиться перед второй стоп-линией и дождаться разрешающего сигнала."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "To'xtamasdan harakatni davom ettirishingiz mumkin",
+        "Ikkinchi stop-chiziq oldida to‘xtab, harakatga ruxsat beruvchi ishorani kutish."
+      ]
+    }
+  },
+  "7-shablon:15": {
+    "reason": "Original claims intermittent braking universally safe and omitsABS. Specify noABS and controlled braking; avoid advice to pumpABS.",
+    "correct": 1,
+    "en": {
+      "q": "How should a driver brake on a slippery road in a vehicle without ABS?",
+      "opts": [
+        "Press the brake pedal sharply and keep the wheels locked.",
+        "Apply controlled brake pressure; ease it if the wheels lock, then reapply smoothly.",
+        "Disengage the clutch and rely on that alone to prevent a skid."
+      ]
+    },
+    "ru": {
+      "q": "Как тормозить на скользкой дороге на автомобиле без ABS?",
+      "opts": [
+        "Резко нажать тормоз и удерживать колеса заблокированными.",
+        "Тормозить дозированно; при блокировке ослабить давление и затем плавно возобновить.",
+        "Выключить сцепление и только этим предотвращать занос."
+      ]
+    },
+    "uz": {
+      "q": "ABS siz avtomobilda sirpanchiq yo‘lda qanday tormozlash kerak?",
+      "opts": [
+        "Tormozni keskin bosib, g‘ildiraklarni bloklangan holda tutish.",
+        "Tormoz bosimini me’yorlash; g‘ildirak bloklansa kamaytirib, so‘ng silliq qayta bosish.",
+        "Ilashmani uzib, sirpanishni faqat shuning o‘zi bilan oldini olish."
+      ]
+    }
+  },
+  "34-shablon:0": {
+    "reason": "Original yes and yes-if-nohindrance overlap; originalstem also omits absence/unusable shoulders. Clarify fullfallbackconditions and nonoverlapping distractor.",
+    "correct": 2,
+    "en": {
+      "q": "If sidewalks, pedestrian/shared paths and shoulders are absent or unusable, may pedestrians use a bicycle path?",
+      "opts": [
+        "No, never.",
+        "Only if no bicycles are present anywhere on that path.",
+        "Yes, while observing the duty not to endanger or obstruct others."
+      ]
+    },
+    "ru": {
+      "q": "Если тротуары, пешеходные/совмещенные дорожки и обочины отсутствуют или непригодны, можно ли пешеходам идти по велосипедной дорожке?",
+      "opts": [
+        "Нет, никогда.",
+        "Только при полном отсутствии велосипедов на всей дорожке.",
+        "Да, соблюдая обязанность не создавать опасности и помех другим."
+      ]
+    },
+    "uz": {
+      "q": "Trotuarlar, piyoda/umumiy yo‘laklar va yo‘l yoqasi yo‘q yoki yaroqsiz bo‘lsa, piyoda veloyo‘lakda yurishi mumkinmi?",
+      "opts": [
+        "Yo‘q, hech qachon.",
+        "Faqat butun yo‘lakda hech qanday velosiped bo‘lmasa.",
+        "Ha, boshqalarga xavf yoki xalaqit yaratmaslik majburiyatini saqlab."
+      ]
+    }
+  },
+  "39-shablon:9": {
+    "reason": "Original blanket night/overcastalwaysslowerclaim is tooabsolute; primaryresearchshowsspatialcontrastcontextaffects direction. Retainpossibleunderestimationhazard without universalclaim.",
+    "correct": 1,
+    "en": {
+      "q": "Which dangerous speed-perception error can occur when low contrast makes an approaching vehicle hard to judge?",
+      "opts": [
+        "Assuming the approaching vehicle must always look faster than it is.",
+        "Underestimating its speed: it may look slower than it really is.",
+        "Assuming visibility and contrast never affect speed perception."
+      ]
+    },
+    "ru": {
+      "q": "Какая опасная ошибка оценки скорости возможна, когда из-за низкого контраста трудно оценить приближающийся автомобиль?",
+      "opts": [
+        "Считать, что приближающийся автомобиль всегда кажется быстрее реального.",
+        "Недооценить скорость: автомобиль может казаться медленнее реального.",
+        "Считать, что видимость и контраст никогда не влияют на оценку скорости."
+      ]
+    },
+    "uz": {
+      "q": "Past kontrast yaqinlashayotgan mashinani baholashni qiyinlashtirganda qanday xavfli tezlik bahosi xatosi yuz berishi mumkin?",
+      "opts": [
+        "Yaqinlashayotgan mashina doim aslidan tezroq ko‘rinishi shart deb hisoblash.",
+        "Tezligini past baholash: u aslidan sekinroq ko‘rinishi mumkin.",
+        "Ko‘rinish va kontrast tezlik bahosiga hech qachon ta’sir qilmaydi deb hisoblash."
+      ]
+    }
+  },
+  "15-shablon:11": {
+    "reason": "Make emergency beacon-and-siren condition explicit; sound cannot be inferred from a static image.",
+    "en": {
+      "q": "The driver of which vehicle is obliged to give way? Assume the emergency vehicle is on an urgent duty with both its flashing beacon and siren operating."
+    },
+    "ru": {
+      "q": "Водитель какого транспортного средства обязан уступить дорогу? Считайте, что спецмашина выполняет неотложное задание с включёнными проблесковым маячком и специальным звуковым сигналом."
+    },
+    "uz": {
+      "q": "Qaysi transport vositasi haydovchisi yo'l berishga majbur? Maxsus mashina shoshilinch vazifada, miltillovchi mayoqchasi va maxsus tovush ishorasi yoqilgan deb hisoblang."
+    }
+  },
+  "24-shablon:10": {
+    "reason": "Make emergency beacon-and-siren condition explicit; sound cannot be inferred from a static image.",
+    "en": {
+      "q": "The blue car will cross the intersection: Assume the emergency vehicle is on an urgent duty with both its flashing beacon and siren operating."
+    },
+    "ru": {
+      "q": "Синий автомобиль проедет перекресток: Считайте, что спецмашина выполняет неотложное задание с включёнными проблесковым маячком и специальным звуковым сигналом."
+    },
+    "uz": {
+      "q": "Ko'k avtomobil chorrahadan qanday tartibda o'tadi: Maxsus mashina shoshilinch vazifada, miltillovchi mayoqchasi va maxsus tovush ishorasi yoqilgan deb hisoblang."
+    }
+  },
+  "33-shablon:0": {
+    "reason": "Make emergency beacon-and-siren condition explicit; sound cannot be inferred from a static image.",
+    "en": {
+      "q": "The blue car will cross the intersection: Assume the emergency vehicle is on an urgent duty with both its flashing beacon and siren operating."
+    },
+    "ru": {
+      "q": "Синий автомобиль пересечет перекресток: Считайте, что спецмашина выполняет неотложное задание с включёнными проблесковым маячком и специальным звуковым сигналом."
+    },
+    "uz": {
+      "q": "Ko'k avtomobil chorrahadan qanday navbatda o'tadi: Maxsus mashina shoshilinch vazifada, miltillovchi mayoqchasi va maxsus tovush ishorasi yoqilgan deb hisoblang."
+    }
+  },
+  "15-shablon:10": {
+    "reason": "Make emergency beacon-and-siren condition explicit; sound cannot be inferred from a static image.",
+    "en": {
+      "q": "The driver of which vehicle is obliged to give way? Assume the emergency vehicle is on an urgent duty with both its flashing beacon and siren operating."
+    },
+    "ru": {
+      "q": "Водитель какого транспортного средства обязан уступить дорогу? Считайте, что спецмашина выполняет неотложное задание с включёнными проблесковым маячком и специальным звуковым сигналом."
+    },
+    "uz": {
+      "q": "Qaysi transport vositasi haydovchisi yo'l berishga majbur? Maxsus mashina shoshilinch vazifada, miltillovchi mayoqchasi va maxsus tovush ishorasi yoqilgan deb hisoblang."
+    }
+  },
+  "50-shablon:0": {
+    "reason": "Make emergency beacon-and-siren condition explicit; sound cannot be inferred from a static image.",
+    "en": {
+      "q": "Which car will pass through the intersection third? Assume the emergency vehicle is on an urgent duty with both its flashing beacon and siren operating."
+    },
+    "ru": {
+      "q": "Какой автомобиль проедет перекресток третьим? Считайте, что спецмашина выполняет неотложное задание с включёнными проблесковым маячком и специальным звуковым сигналом."
+    },
+    "uz": {
+      "q": "Chorrahadan uchinchi bo'lib qaysi avtomobil o'tadi? Maxsus mashina shoshilinch vazifada, miltillovchi mayoqchasi va maxsus tovush ishorasi yoqilgan deb hisoblang."
+    }
+  },
+  "7-shablon:6": {
+    "reason": "Question says passing/опережение, but railway rule and book p128 test ask overtaking. Image shows opposing carriageway separated by solid centre marking.",
+    "correct": 2,
+    "en": {
+      "q": "Is overtaking permitted in the situation shown?"
+    },
+    "ru": {
+      "q": "Разрешён ли обгон в показанной ситуации?"
+    },
+    "uz": {
+      "q": "Ko‘rsatilgan holatda quvib o‘tishga ruxsat beriladimi?"
+    }
+  },
+  "8-shablon:12": {
+    "reason": "Continuous yellow marking1.4 prohibits ordinary stopping; no blanket route exemption. Narrow question to ordinary drop-off, excluding service/emergency cases.",
+    "correct": 0,
+    "en": {
+      "q": "May an ordinary vehicle stop to drop off passengers beside this continuous yellow kerb line and no-stopping sign? Exclude emergency or special service exceptions.",
+      "opts": [
+        "No ordinary vehicle in this scenario may stop here.",
+        "Permitted only for route (public transport) vehicles",
+        "Permitted for all vehicles",
+        "Permitted in the absence of route (public transport) vehicles"
+      ]
+    },
+    "ru": {
+      "q": "Можно ли обычному транспортному средству высадить пассажиров у сплошной жёлтой линии и знака «Остановка запрещена»? Аварийные и специальные служебные исключения не рассматриваются.",
+      "opts": [
+        "Обычным транспортным средствам в этой ситуации остановка запрещена.",
+        "Разрешается только маршрутным транспортным средствам",
+        "Разрешается всем транспортным средствам",
+        "Разрешается в отсутствии маршрутных транспортных средств"
+      ]
+    },
+    "uz": {
+      "q": "Oddiy transport uzluksiz sariq bordyur chizig‘i va to‘xtash taqiqi belgisi yonida yo‘lovchi tushirishi mumkinmi? Favqulodda va maxsus xizmat istisnolari hisobga olinmaydi.",
+      "opts": [
+        "Bu holatdagi oddiy transportga bu yerda to‘xtash taqiqlangan.",
+        "Faqat marshrut transport vositalariga ruxsat etiladi",
+        "Barcha transport vositalariga ruxsat etiladi",
+        "Marshrut transport vositalari bo'lmagan taqdirda ruxsat etiladi"
+      ]
+    }
+  },
+  "10-shablon:8": {
+    "reason": "Key specifies10–15cm above wound; requires modern tourniquet-placement correction, not below/on wound.",
+    "correct": 0,
+    "en": {
+      "opts": [
+        "Above the wound, about 5–7 cm toward the torso, not over a joint; follow the device instructions.",
+        "10-15 cm below the wound.",
+        "Directly on the wound."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Выше раны примерно на 5–7 см в сторону туловища, не на суставе; согласно инструкции изделия.",
+        "Ниже раны на 10 – 15 см.",
+        "Непосредственно на рану."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Jarohatdan tanaga tomon taxminan 5–7 sm yuqorida, bo‘g‘im ustida emas; moslama ko‘rsatmasiga muvofiq.",
+        "Jarohatdan 10-15 sm pastroqqa.",
+        "Bevosita jarohat ustiga."
+      ]
+    }
+  },
+  "28-shablon:12": {
+    "reason": "Vehicle plate7.4.3 includes goods vehicles<=3.5t as well as passenger cars; keyonlycars incomplete.",
+    "correct": 2,
+    "en": {
+      "opts": [
+        "Only to passenger cars and motorcycles",
+        "Only to trucks",
+        "Passenger cars and goods vehicles with maximum permissible mass up to 3.5 t."
+      ]
+    },
+    "ru": {
+      "opts": [
+        "Только на легковые автомобили и мотоциклы",
+        "Только на грузовые автомобили",
+        "Легковые автомобили и грузовые автомобили с разрешённой максимальной массой до 3,5 т."
+      ]
+    },
+    "uz": {
+      "opts": [
+        "Faqat yengil avtomobillar va mototsikllarga",
+        "Faqat yuk avtomobillariga",
+        "Yengil avtomobillar va ruxsat etilgan eng katta vazni 3,5 t gacha yuk avtomobillari."
+      ]
+    }
+  },
+  "33-shablon:4": {
+    "reason": "Root independently confirmed: green does not override mandatory straight-only sign; correct0prohibited.",
+    "correct": 0,
+    "en": {},
+    "ru": {},
+    "uz": {}
+  },
+  "29-shablon:2": {
+    "reason": "Same continuous-yellow1.4 conflict as8:12; none of original ordinary-vehicle exemptions correct. Replace option0withnoordinaryvehicles, preserve index0.",
+    "correct": 0,
+    "en": {
+      "q": "Which ordinary vehicles may stop beside a continuous yellow line combined with a no-stopping sign? Exclude emergency or special service exceptions.",
+      "opts": [
+        "None of the ordinary vehicles in this scenario.",
+        "For all vehicles dropping off passengers",
+        "For buses and trolleybuses",
+        "For buses, trolleybuses, and automobiles"
+      ]
+    },
+    "ru": {
+      "q": "Каким обычным транспортным средствам разрешена остановка у сплошной жёлтой линии со знаком запрета остановки? Аварийные и специальные служебные исключения не рассматриваются.",
+      "opts": [
+        "Никаким обычным транспортным средствам в этой ситуации.",
+        "Всем транспортным средствам, производящим высадку пассажиров",
+        "Автобусам и троллейбусам",
+        "Автобусам, троллейбусам и автомобилям"
+      ]
+    },
+    "uz": {
+      "q": "Uzluksiz sariq chiziq va to‘xtash taqiqi yonida qaysi oddiy transport to‘xtashi mumkin? Favqulodda va maxsus xizmat istisnolari hisobga olinmaydi.",
+      "opts": [
+        "Bu holatdagi hech qanday oddiy transportga.",
+        "Yo'lovchi tushiradigan barcha transport vositalariga",
+        "Avtobus va trolleybuslarga",
+        "Avtobus, trolleybus va avtomobillarga"
+      ]
+    }
+  },
+  "14-shablon:10": {
+    "reason": "Priority needs siren as well as visible beacon; static picture cannot prove sound. Clarify question.",
+    "correct": 3,
+    "en": {
+      "q": "The red fire engine has its blue beacon and special siren switched on. In what order may it pass once other drivers have yielded?"
+    },
+    "ru": {
+      "q": "У красной пожарной машины включены синий маячок и специальная сирена. В какой очереди она проедет, убедившись, что другие уступают?"
+    },
+    "uz": {
+      "q": "Qizil o‘t o‘chirish mashinasining ko‘k mayog‘i va maxsus sirenasi yoqilgan. Boshqalar yo‘l berganiga ishonch hosil qilgach, u nechanchi o‘tadi?"
+    }
+  },
+  "50-shablon:9": {
+    "reason": "Circular yielding requires staging; green not unconditionally first. Root agreed clarify completion after red enters left-turn waiting position.",
+    "correct": 1,
+    "en": {
+      "q": "The red car has entered to wait for its left turn and is not obstructing the green car. Which car completes passage first?"
+    },
+    "ru": {
+      "q": "Красный автомобиль въехал для ожидания левого поворота и не перекрывает путь зелёному. Кто первым завершит проезд?"
+    },
+    "uz": {
+      "q": "Qizil mashina chapga burilishni kutish uchun kirgan va yashil yo‘lini to‘smayapti. Qaysi mashina o‘tishni birinchi tugatadi?"
+    }
+  },
+  "57-shablon:0": {
+    "reason": "40disc is a speed maximum, not proof of actualspeedbelow40. Clarify slow-vehicle condition.",
+    "correct": 0,
+    "en": {
+      "q": "The tractor is actually travelling below 40 km/h and the opposing lane and return space are clear. May the yellow car overtake here?"
+    },
+    "ru": {
+      "q": "Трактор фактически движется медленнее 40 км/ч, встречная полоса и место возврата свободны. Можно ли жёлтому автомобилю выполнить обгон?"
+    },
+    "uz": {
+      "q": "Traktor haqiqatan 40 km/soatdan sekin yuribdi, qarshi tasma va qaytish joyi bo‘sh. Sariq mashina bu yerda quvib o‘tishi mumkinmi?"
+    }
+  }
+}

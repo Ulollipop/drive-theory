@@ -1,0 +1,26 @@
+# build artifacts (regenerable)
+outputs/driving-theory/dist/
+**/node_modules/
+android-app/www/
+android-app/android/
+# signing secrets — NEVER commit
+android-app/drive-theory-release.keystore
+android-app/keystore.properties
+*.keystore
+keystore.properties
+# misc
+*.log
+.DS_Store
+Thumbs.db
+
+# backend connection config (keep private)
+outputs/driving-theory/public-config.js
+
+# third-party media — NOT redistributed in the public repo
+outputs/driving-theory/assets/
+outputs/driving-theory/books/*.pdf
+outputs/driving-theory/books/*.docx
+outputs/driving-theory/books/scans/
+outputs/driving-theory/books/figures/
+outputs/driving-theory/books/reader-data.json
+outputs/driving-theory/books/figure-manifest.json

@@ -1,0 +1,7 @@
+{
+  "name": "drive-theory-apk",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": { "@capacitor/cli": "^6" },
+  "dependencies": { "@capacitor/core": "^6", "@capacitor/android": "^6" }
+}

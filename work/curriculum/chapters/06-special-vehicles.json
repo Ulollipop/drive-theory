@@ -1,0 +1,65 @@
+{
+ "id": "special-vehicles", "order": 6, "new": true, "reference": "Rules 25–29",
+ "title": {"en": "Emergency and special vehicles", "ru": "Оперативный и специальный транспорт", "uz": "Tezkor va maxsus transport"},
+ "rule": {
+  "en": "Blue or red beacons with a siren give an emergency vehicle priority; yellow or orange beacons only warn. This chapter explains when you must give way, how to behave near a stopped emergency vehicle and what a yellow beacon allows its driver to do.",
+  "ru": "Синие или красные маячки вместе с сиреной дают оперативному транспорту приоритет; жёлтые или оранжевые лишь предупреждают. В главе разбирается, когда нужно уступить, как вести себя возле стоящего оперативного автомобиля и что жёлтый маячок разрешает его водителю.",
+  "uz": "Ko‘k yoki qizil chiroq sirena bilan birga tezkor transportga ustunlik beradi; sariq yoki to‘q sariq chiroq faqat ogohlantiradi. Bu bobda qachon yo‘l berish kerakligi, to‘xtab turgan tezkor avtomobil yonida qanday harakat qilish va sariq chiroq uning haydovchisiga nimaga ruxsat berishi tushuntiriladi."
+ },
+ "example": {
+  "en": "At an uncontrolled crossroads you have priority from the right, but an ambulance with blue beacons and a siren approaches from the left. You let it cross first. The other drivers then resolve the junction by the normal rules among themselves.",
+  "ru": "На нерегулируемом перекрёстке у вас преимущество как у «помехи справа», но слева приближается скорая с синими маячками и сиреной. Вы пропускаете её первой. Остальные водители затем разъезжаются между собой по обычным правилам.",
+  "uz": "Tartibga solinmagan chorrahada «o‘ngdagi to‘siq» sifatida ustunlik sizda, ammo chapdan ko‘k chiroq va sirenali tez yordam yaqinlashmoqda. Siz uni birinchi o‘tkazasiz. Qolgan haydovchilar keyin o‘zaro odatiy qoidalar bo‘yicha o‘tadi."
+ },
+ "questionIds": ["11-shablon:0", "56-shablon:0", "1-shablon:10"],
+ "units": [
+  {
+   "id": "sv-blue-red", "pages": [32, 33],
+   "title": {"en": "Blue and red beacons with a siren", "ru": "Синие и красные маячки с сиреной", "uz": "Sirenali ko‘k va qizil chiroqlar"},
+   "teaching": {
+    "en": "Drivers of emergency and special-service vehicles on an urgent assignment may depart from many sections of the Rules, including signs and markings, but never from a traffic controller's signals, and only while keeping traffic safe. To claim priority they must switch on both the flashing blue or red beacon (or both colours) and the special audible signal, and they may use it only after seeing that others are giving way. Vehicles they escort, running with dipped headlights, have the same priority.\n\nRule 26: when such a vehicle approaches with beacon and siren on, every driver must give way to it and to the vehicles it escorts. Overtaking these vehicles is prohibited. Giving way means not obstructing: drivers ahead move aside so the lane is free, and an oncoming driver keeps moving without creating an obstruction rather than stopping abruptly in the road. Pedestrians must not start crossing, and those already on the carriageway clear it.\n\nRule 27: when you approach a stationary emergency vehicle with its blue or red beacon and siren on, reduce speed so that you can stop immediately if needed — people may step out from behind it.",
+    "ru": "Водители оперативных и специальных служб при выполнении неотложного задания могут отступать от многих разделов Правил, включая знаки и разметку, но никогда — от сигналов регулировщика, и только обеспечивая безопасность. Чтобы получить приоритет, они включают и проблесковый маячок синего или красного цвета (или обоих), и специальный звуковой сигнал, а пользоваться приоритетом могут, лишь убедившись, что им уступают. Сопровождаемый ими транспорт с ближним светом фар имеет тот же приоритет.\n\nПункт 26: при приближении такого транспорта с маячком и сиреной все водители обязаны уступить дорогу ему и сопровождаемым им машинам. Обгон таких транспортных средств запрещён. Уступить — значит не создавать помех: впереди идущие освобождают полосу, а встречный водитель продолжает движение, не создавая помех, а не останавливается резко посреди дороги. Пешеходы не должны начинать переход, а находящиеся на проезжей части освобождают её.\n\nПункт 27: приближаясь к стоящему оперативному автомобилю с включёнными маячком и сиреной, снизьте скорость так, чтобы при необходимости немедленно остановиться: из-за него могут выйти люди.",
+    "uz": "Tezkor va maxsus xizmat haydovchilari kechiktirib bo‘lmaydigan topshiriqni bajarayotganda Qoidalarning ko‘p bo‘limlaridan, jumladan belgilar va chiziqlardan chetga chiqishi mumkin, lekin hech qachon tartibga soluvchi ishoralaridan emas va faqat xavfsizlikni ta’minlagan holda. Ustunlik olish uchun ular ko‘k yoki qizil (yoki ikkala rangdagi) yalt-yalt etuvchi chiroqni ham, maxsus tovush signalini ham yoqadi va o‘zlariga yo‘l berilayotganiga ishonch hosil qilgandagina undan foydalanadi. Ular kuzatib borayotgan, yaqin yorug‘lik farasi yoqilgan transport ham shunday ustunlikka ega.\n\n26-band: bunday transport chiroq va sirena bilan yaqinlashganda barcha haydovchilar unga va u kuzatayotgan mashinalarga yo‘l berishi shart. Bunday transportni quvib o‘tish taqiqlanadi. Yo‘l berish — xalaqit bermaslik: oldindagilar tasmani bo‘shatadi, qarama-qarshi haydovchi esa yo‘l o‘rtasida keskin to‘xtamay, xalaqit bermasdan harakatni davom ettiradi. Piyodalar o‘tishni boshlamasligi, qatnov qismidagilar esa uni bo‘shatishi kerak.\n\n27-band: chirog‘i va sirenasi yoqilgan, to‘xtab turgan tezkor avtomobilga yaqinlashganda, kerak bo‘lsa darhol to‘xtay oladigan darajada tezlikni pasaytiring: uning ortidan odamlar chiqishi mumkin."
+   },
+   "example": {
+    "en": "A fire engine with blue beacons and siren comes up behind you in the left lane. You signal and move right as soon as it is safe, leaving the lane clear, and you do not pull out to overtake it after it has passed.",
+    "ru": "Пожарная машина с синими маячками и сиреной догоняет вас в левой полосе. Вы включаете указатель и при первой безопасной возможности перестраиваетесь вправо, освобождая полосу, а после её проезда не выезжаете её обгонять.",
+    "uz": "Ko‘k chiroq va sirenali o‘t o‘chirish mashinasi chap tasmada sizga orqadan yetib kelmoqda. Ishora berib, xavfsiz bo‘lishi bilan o‘ngga o‘tasiz va tasmani bo‘shatasiz, u o‘tib ketgach esa uni quvib o‘tishga chiqmaysiz."
+   },
+   "mistake": {
+    "en": "Braking hard to a stop in your lane, including when the vehicle comes towards you. That can block it; giving way means keeping its path clear without creating an obstruction.",
+    "ru": "Резко останавливаться в своей полосе, в том числе когда автомобиль едет навстречу. Это может ему помешать; уступить — значит держать его путь свободным, не создавая помех.",
+    "uz": "O‘z tasmangizda, jumladan avtomobil qarshidan kelayotganda, keskin to‘xtash. Bu unga xalaqit berishi mumkin; yo‘l berish — xalaqit bermay, uning yo‘lini bo‘sh qoldirish."
+   },
+   "takeaways": [
+    {"en": "Priority needs the beacon and the siren together.", "ru": "Для приоритета нужны маячок и сирена вместе.", "uz": "Ustunlik uchun chiroq va sirena birga kerak."},
+    {"en": "Never overtake an emergency vehicle using its signals.", "ru": "Не обгоняйте оперативный транспорт с сигналами.", "uz": "Signalli tezkor transportni quvib o‘tmang."},
+    {"en": "Slow down near a stationary emergency vehicle.", "ru": "У стоящего оперативного авто снизьте скорость.", "uz": "To‘xtagan tezkor avtomobil yonida sekinlang."}
+   ]
+  },
+  {
+   "id": "sv-yellow-orange", "pages": [33, 34],
+   "title": {"en": "Yellow and orange beacons", "ru": "Жёлтые и оранжевые маячки", "uz": "Sariq va to‘q sariq chiroqlar"},
+   "teaching": {
+    "en": "Rule 28 requires a flashing yellow or orange beacon on vehicles doing road construction, repair or maintenance; on recovery vehicles loading or carrying damaged or broken-down vehicles; on vehicles wider, longer or higher than the limits in rule 164 and on cars escorting oversized, heavy or dangerous loads; on vehicles carrying explosives, highly flammable, radioactive or highly toxic substances; and when escorting an organised group of cyclists.\n\nA yellow or orange beacon does not give priority. It only warns other road users of a hazard, so the normal rules of priority still apply to everyone, including the vehicle with the beacon.\n\nRule 29 gives these drivers limited freedom while working. Road-maintenance and recovery vehicles may depart from road signs, except key priority and prohibition signs such as 2.2, 2.4–2.6 and 3.11–3.14, and from markings and certain driving rules, provided safety is ensured. Oversized vehicles and their escorts with the beacon on may depart only from markings.",
+    "ru": "Пункт 28 требует включать проблесковый маячок жёлтого или оранжевого цвета на транспорте, выполняющем строительство, ремонт или содержание дорог; на эвакуаторах при погрузке и перевозке повреждённых или неисправных машин; на транспорте, габариты которого превышают пределы пункта 164, и на машинах сопровождения крупногабаритных, тяжеловесных и опасных грузов; при перевозке взрывчатых, легковоспламеняющихся, радиоактивных и высокотоксичных веществ; а также при сопровождении организованной группы велосипедистов.\n\nЖёлтый или оранжевый маячок не даёт преимущества. Он лишь предупреждает других участников об опасности, поэтому обычные правила очерёдности действуют для всех, в том числе для машины с маячком.\n\nПункт 29 даёт таким водителям ограниченную свободу во время работы. Дорожная техника и эвакуаторы могут отступать от знаков, кроме ключевых знаков приоритета и запрета, например 2.2, 2.4–2.6 и 3.11–3.14, а также от разметки и некоторых правил движения при условии безопасности. Крупногабаритный транспорт и сопровождение с включённым маячком могут отступать только от разметки.",
+    "uz": "28-band yo‘l qurish, ta’mirlash yoki saqlash ishlarini bajarayotgan transportda; shikastlangan yoki nosoz mashinalarni ortayotgan va tashiyotgan evakuatorlarda; o‘lchamlari 164-band chegaralaridan oshgan transportda va katta o‘lchamli, og‘ir va xavfli yuklarni kuzatib boruvchi mashinalarda; portlovchi, oson yonuvchi, radioaktiv va o‘ta zaharli moddalarni tashishda; shuningdek uyushgan velosipedchilar guruhini kuzatib borishda sariq yoki to‘q sariq yalt-yalt etuvchi chiroqni yoqishni talab qiladi.\n\nSariq yoki to‘q sariq chiroq ustunlik bermaydi. U faqat boshqa qatnashchilarni xavf haqida ogohlantiradi, shuning uchun odatiy navbat qoidalari hammaga, jumladan chiroqli mashinaga ham amal qiladi.\n\n29-band bunday haydovchilarga ish vaqtida cheklangan erkinlik beradi. Yo‘l texnikasi va evakuatorlar xavfsizlik ta’minlansa, 2.2, 2.4–2.6 va 3.11–3.14 kabi asosiy ustunlik va taqiq belgilaridan tashqari belgilardan, shuningdek chiziqlar va ayrim harakat qoidalaridan chetga chiqishi mumkin. Katta o‘lchamli transport va chirog‘i yoqilgan kuzatuvchi mashinalar faqat chiziqlardan chetga chiqishi mumkin."
+   },
+   "example": {
+    "en": "A road-sweeper with an orange beacon approaches an equal crossroads from your left while you arrive from its right. The beacon gives it no priority, so it must give way to you. You still watch it closely, because it may move slowly or stop unexpectedly.",
+    "ru": "Подметальная машина с оранжевым маячком подъезжает к равнозначному перекрёстку слева от вас, а вы находитесь справа от неё. Маячок не даёт ей преимущества, поэтому уступить должна она. Вы всё равно внимательно следите за ней: она может ехать медленно или неожиданно остановиться.",
+    "uz": "To‘q sariq chiroqli supuruvchi mashina teng ahamiyatli chorrahaga sizning chap tomoningizdan yaqinlashmoqda, siz esa uning o‘ng tomonidasiz. Chiroq unga ustunlik bermaydi, shuning uchun u yo‘l berishi kerak. Siz baribir uni diqqat bilan kuzatasiz: u sekin yurishi yoki kutilmaganda to‘xtashi mumkin."
+   },
+   "mistake": {
+    "en": "Giving way to a yellow or orange beacon as if it were a blue one. It is a warning light only; slow down and take care, but priority follows the normal rules.",
+    "ru": "Уступать жёлтому или оранжевому маячку как синему. Это только предупреждение: снизьте скорость и будьте внимательны, но очерёдность — по обычным правилам.",
+    "uz": "Sariq yoki to‘q sariq chiroqqa ko‘k chiroq kabi yo‘l berish. Bu faqat ogohlantirish: sekinlang va ehtiyot bo‘ling, lekin navbat odatiy qoidalarga ko‘ra."
+   },
+   "takeaways": [
+    {"en": "Yellow or orange beacons give no priority.", "ru": "Жёлтый или оранжевый маячок не даёт приоритета.", "uz": "Sariq yoki to‘q sariq chiroq ustunlik bermaydi."},
+    {"en": "They mark road work, recovery and dangerous loads.", "ru": "Они обозначают дорожные работы, эвакуацию, опасные грузы.", "uz": "Ular yo‘l ishlari, evakuatsiya va xavfli yukni bildiradi."},
+    {"en": "Oversized vehicles may depart only from markings.", "ru": "Крупногабаритным можно отступать только от разметки.", "uz": "Katta o‘lchamlilar faqat chiziqlardan chetga chiqa oladi."}
+   ]
+  }
+ ]
+}

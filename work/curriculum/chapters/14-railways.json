@@ -1,0 +1,93 @@
+{
+ "id": "railways",
+ "order": 14,
+ "units": [
+  {
+   "id": "rw-approach",
+   "pages": [
+    75,
+    76
+   ],
+   "title": {
+    "en": "Approaching and crossing",
+    "ru": "Подъезд к переезду и проезд",
+    "uz": "Kesishmaga yaqinlashish va o‘tish"
+   },
+   "teaching": {
+    "en": "Rule 116: vehicles may cross railway tracks only at level crossings, and they always give way to a train, locomotive or trolley. Rule 117: approaching a crossing, obey the signs, markings, lights, barrier position and the attendant, and make sure no train is coming.\n\nRule 118: entering is prohibited when the barrier is closed or starting to close, or the rising road barrier is up or rising, whatever the lights show; when the light prohibits movement, whatever the barrier does or even if there is none; when the attendant faces you or has their back to you with a baton, red lamp or flag raised overhead, or with arms extended sideways; when a queue beyond the crossing would make you stop on it; and when a train is approaching within sight. You must not overtake waiting vehicles by using the oncoming lane, open a barrier yourself, carry machinery that is not in its transport position, or cross with machines slower than 8 km/h without the railway's permission.\n\nWhere you must stop, do so at the stop line, sign 2.5 or the light; without them, at least 5 m from the barrier, or at least 10 m from the nearest rail if there is no barrier. Overtaking is banned on the crossing and within 100 m before it, and parking within 50 m of it on either side.",
+    "ru": "Пункт 116: пересекать железнодорожные пути можно только по переездам, всегда уступая дорогу поезду, локомотиву или дрезине. Пункт 117: подъезжая к переезду, выполняйте требования знаков, разметки, светофоров, положения шлагбаума и дежурного и убедитесь, что поезд не приближается.\n\nПункт 118: выезжать на переезд запрещено при закрытом или начинающем закрываться шлагбауме, при поднятом или поднимающемся устройстве заграждения — независимо от сигнала светофора; при запрещающем сигнале светофора — независимо от шлагбаума и даже при его отсутствии; при запрещающем сигнале дежурного, стоящего к вам грудью или спиной с поднятым над головой жезлом, красным фонарём или флажком либо с вытянутыми в стороны руками; если затор за переездом заставит остановиться на нём; и если в пределах видимости приближается поезд. Нельзя объезжать стоящих перед переездом с выездом на встречную полосу, самовольно открывать шлагбаум, провозить технику не в транспортном положении и без разрешения железной дороги переезжать на машинах со скоростью менее 8 км/ч.\n\nОстанавливаться нужно у стоп-линии, знака 2.5 или светофора; при их отсутствии — не ближе 5 м от шлагбаума, а без шлагбаума — не ближе 10 м до ближайшего рельса. Обгон запрещён на переезде и ближе 100 м перед ним, стоянка — ближе 50 м с обеих сторон.",
+    "uz": "116-band: temir yo‘l yo‘llarini faqat kesishmalardan, doimo poyezd, lokomotiv yoki drezinaga yo‘l berib kesib o‘tish mumkin. 117-band: kesishmaga yaqinlashganda belgilar, chiziqlar, svetoforlar, shlagbaum holati va navbatchi talablariga amal qiling va poyezd yaqinlashmayotganiga ishonch hosil qiling.\n\n118-band: shlagbaum yopiq yoki yopila boshlagan bo‘lsa, to‘sish moslamasi ko‘tarilgan yoki ko‘tarilayotgan bo‘lsa — svetofor ishorasidan qat’i nazar; svetofor taqiqlovchi ishora ko‘rsatsa — shlagbaumdan qat’i nazar va u bo‘lmasa ham; navbatchi sizga ko‘kragi yoki orqasi bilan, boshidan yuqori ko‘tarilgan tayoqcha, qizil fonar yoki bayroqcha bilan yoki qo‘llarini yonga uzatib taqiqlovchi ishora bersa; kesishmadan keyingi tirbandlik sizni unda to‘xtashga majbur qilsa; va ko‘rinish masofasida poyezd yaqinlashayotgan bo‘lsa kesishmaga kirish taqiqlanadi. Kesishma oldida turganlarni qarama-qarshi tasmaga chiqib aylanib o‘tish, shlagbaumni o‘zboshimchalik bilan ochish, texnikani transport holatida bo‘lmagan holda olib o‘tish va temir yo‘l ruxsatisiz tezligi 8 km/soatdan past mashinalarda o‘tish mumkin emas.\n\nTo‘xtash kerak bo‘lsa, to‘xtash chizig‘i, 2.5 belgisi yoki svetofor oldida to‘xtang; ular bo‘lmasa — shlagbaumdan kamida 5 m, shlagbaum bo‘lmasa — eng yaqin relsdan kamida 10 m masofada. Kesishmada va undan 100 m oldin quvib o‘tish, ikkala tomonda 50 m dan yaqinda to‘xtab turish taqiqlanadi."
+   },
+   "example": {
+    "en": "At an unguarded crossing with no barrier and no lights, you stop 10 m from the nearest rail, switch off the radio, open the window and look both ways. A freight train is visible far away; you wait, because a train approaching within sight already prohibits entry.",
+    "ru": "У неохраняемого переезда без шлагбаума и светофора вы останавливаетесь в 10 м от ближайшего рельса, выключаете радио, открываете окно и смотрите в обе стороны. Вдали виден товарный поезд; вы ждёте, потому что поезд в пределах видимости уже запрещает выезд.",
+    "uz": "Shlagbaumsiz va svetoforsiz qo‘riqlanmaydigan kesishmada siz eng yaqin relsdan 10 m uzoqlikda to‘xtaysiz, radioni o‘chirasiz, oynani ochasiz va ikki tomonga qaraysiz. Uzoqda yuk poyezdi ko‘rinmoqda; siz kutasiz, chunki ko‘rinish masofasidagi poyezd allaqachon kirishni taqiqlaydi."
+   },
+   "mistake": {
+    "en": "Driving round a half-closed barrier because the train still looks far away. A closing barrier prohibits entry whatever you judge the train's distance to be.",
+    "ru": "Объехать наполовину закрытый шлагбаум, потому что поезд вроде бы далеко. Закрывающийся шлагбаум запрещает выезд, как бы вы ни оценивали расстояние до поезда.",
+    "uz": "Poyezd uzoqdek tuyulgani uchun yarim yopilgan shlagbaumni aylanib o‘tish. Yopilayotgan shlagbaum siz poyezdgacha masofani qanday baholashingizdan qat’i nazar kirishni taqiqlaydi."
+   },
+   "takeaways": [
+    {
+     "en": "A closing barrier or red light means no entry.",
+     "ru": "Закрывающийся шлагбаум или красный — въезд запрещён.",
+     "uz": "Yopilayotgan shlagbaum yoki qizil — kirish taqiq."
+    },
+    {
+     "en": "Stop 5 m from the barrier or 10 m from the rail.",
+     "ru": "Стоп — 5 м до шлагбаума или 10 м до рельса.",
+     "uz": "Shlagbaumgacha 5 m yoki relsgacha 10 m."
+    },
+    {
+     "en": "Never enter if you might stop on the tracks.",
+     "ru": "Не въезжайте, если можете остановиться на путях.",
+     "uz": "Yo‘lda to‘xtab qolishingiz mumkin bo‘lsa, kirmang."
+    }
+   ]
+  },
+  {
+   "id": "rw-stuck",
+   "pages": [
+    76
+   ],
+   "title": {
+    "en": "Stuck on a crossing",
+    "ru": "Вынужденная остановка на переезде",
+    "uz": "Kesishmada majburiy to‘xtash"
+   },
+   "teaching": {
+    "en": "Rule 120: if your vehicle is forced to stop on a level crossing, get everyone out immediately and take measures to clear the crossing, for example by pushing the vehicle off the tracks.\n\nAt the same time, if possible, send two people along the track in opposite directions for 1,000 m. If only one person can go, send them in the direction where visibility along the track is worse. Explain to them how to give the stop signal to a train driver. The driver stays next to the vehicle and gives the general alarm signal, and when a train appears, runs towards it giving the stop signal.\n\nThe stop signal is a circular movement of the arm: by day holding a piece of brightly coloured cloth or another clearly visible object, at night a torch or lantern. The general alarm signal is a repeated series of one long and three short sounds on the horn. People's lives come first; never stay inside a vehicle on the tracks to try to save it.",
+    "ru": "Пункт 120: при вынужденной остановке на переезде немедленно высадите всех и примите меры к освобождению переезда, например откатите транспорт с путей.\n\nОдновременно, если возможно, направьте двух человек вдоль путей в обе стороны на 1000 м. Если можно послать только одного, направьте его в сторону худшей видимости пути. Объясните им, как подать сигнал остановки машинисту. Водитель остаётся у транспорта и подаёт сигналы общей тревоги, а при появлении поезда бежит ему навстречу, подавая сигнал остановки.\n\nСигнал остановки — круговое движение руки: днём с лоскутом яркой материи или другим хорошо заметным предметом, ночью с факелом или фонарём. Сигнал общей тревоги — повторяющиеся серии из одного длинного и трёх коротких звуковых сигналов. Жизнь людей прежде всего: никогда не оставайтесь в машине на путях, пытаясь её спасти.",
+    "uz": "120-band: kesishmada majburan to‘xtab qolsangiz, darhol hammani tushiring va kesishmani bo‘shatish choralarini ko‘ring, masalan transportni yo‘ldan itarib chiqaring.\n\nShu bilan birga, iloji bo‘lsa, ikki kishini yo‘l bo‘ylab qarama-qarshi tomonlarga 1000 m ga yuboring. Faqat bittasini yuborish mumkin bo‘lsa, uni yo‘l yomonroq ko‘rinadigan tomonga yuboring. Ularga poyezd mashinistiga to‘xtash ishorasini qanday berishni tushuntiring. Haydovchi transport yonida qolib, umumiy xavotir ishorasini beradi, poyezd ko‘ringanda esa to‘xtash ishorasini berib, unga qarab yuguradi.\n\nTo‘xtash ishorasi — qo‘lni aylana harakatlantirish: kunduzi yorqin rangli mato yoki boshqa yaxshi ko‘rinadigan narsa bilan, kechasi mash’al yoki fonar bilan. Umumiy xavotir ishorasi — bitta uzun va uchta qisqa tovush signalining takrorlanuvchi seriyalari. Odamlar hayoti birinchi o‘rinda: mashinani saqlab qolish uchun yo‘lda uning ichida hech qachon qolmang."
+   },
+   "example": {
+    "en": "Your engine dies on the rails with two passengers. You get them out at once and send one towards the bend, where the line cannot be seen, while the other helps you push. You sound one long and three short blasts until the car is clear.",
+    "ru": "Двигатель заглох на рельсах, в машине двое пассажиров. Вы сразу высаживаете их, одного отправляете к повороту, откуда путь не просматривается, а второй помогает толкать. Вы подаёте один длинный и три коротких сигнала, пока машина не освободит переезд.",
+    "uz": "Dvigatel relslar ustida o‘chib qoldi, mashinada ikki yo‘lovchi bor. Ularni darhol tushirasiz, birini yo‘l ko‘rinmaydigan burilish tomonga yuborasiz, ikkinchisi itarishga yordam beradi. Mashina kesishmani bo‘shatguncha bitta uzun va uchta qisqa signal berasiz."
+   },
+   "mistake": {
+    "en": "Keeping passengers in the car while you try to restart it. Everyone leaves the vehicle first; restarting attempts come after.",
+    "ru": "Оставлять пассажиров в машине, пока пытаетесь её завести. Сначала все выходят, попытки завести — потом.",
+    "uz": "Mashinani o‘t oldirishga urinayotganda yo‘lovchilarni ichida qoldirish. Avval hamma chiqadi, o‘t oldirishga urinish — keyin."
+   },
+   "takeaways": [
+    {
+     "en": "Get everyone out first.",
+     "ru": "Сначала высадите всех.",
+     "uz": "Avval hammani tushiring."
+    },
+    {
+     "en": "Send lookouts 1,000 m each way along the track.",
+     "ru": "Пошлите людей на 1000 м в обе стороны.",
+     "uz": "Odamlarni ikki tomonga 1000 m yuboring."
+    },
+    {
+     "en": "Alarm: one long and three short sounds.",
+     "ru": "Тревога: один длинный и три коротких.",
+     "uz": "Xavotir: bitta uzun va uchta qisqa."
+    }
+   ]
+  }
+ ]
+}

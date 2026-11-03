@@ -1,0 +1,65 @@
+{
+ "id": "route-vehicles", "order": 17, "new": true, "reference": "Rules 114, 131–133",
+ "title": {"en": "Trams, buses and route vehicles", "ru": "Трамваи, автобусы и маршрутный транспорт", "uz": "Tramvay, avtobus va yo‘nalishli transport"},
+ "rule": {
+  "en": "Route vehicles carry many passengers on fixed routes, so the Rules give them special protection: trams have priority where their tracks cross the road, dedicated lanes are reserved for them and buses pulling away from stops must be let out. This chapter shows how to share the road with them and their passengers.",
+  "ru": "Маршрутный транспорт перевозит много пассажиров по постоянным маршрутам, поэтому Правила особо его защищают: трамвай имеет приоритет там, где его пути пересекают дорогу, выделенные полосы отданы ему, а автобусу, отъезжающему от остановки, нужно дать выехать. В главе показано, как делить дорогу с ним и его пассажирами.",
+  "uz": "Yo‘nalishli transport doimiy yo‘nalishlarda ko‘p yo‘lovchi tashiydi, shuning uchun Qoidalar uni alohida himoya qiladi: tramvay yo‘llari yo‘lni kesib o‘tadigan joyda u ustun, ajratilgan tasmalar unga berilgan, bekatdan jo‘nayotgan avtobusga esa chiqishga imkon berish kerak. Bu bobda u va uning yo‘lovchilari bilan yo‘lni qanday baham ko‘rish ko‘rsatilgan."
+ },
+ "example": {
+  "en": "In town a bus at a stop on your right signals left to pull away. You let it out even though you were moving in the lane, then follow it. The bus driver, in turn, pulled out only after seeing that you were giving way.",
+  "ru": "В городе автобус на остановке справа включил левый указатель, чтобы отъехать. Вы выпускаете его, хотя двигались по полосе, и следуете за ним. Водитель автобуса, в свою очередь, начал движение, только убедившись, что вы уступаете.",
+  "uz": "Shaharda o‘ng tomondagi bekatda turgan avtobus jo‘nash uchun chapga ishora berdi. Siz tasmada harakatlanayotgan bo‘lsangiz ham uni chiqarib yuborasiz va ortidan borasiz. Avtobus haydovchisi esa siz yo‘l berayotganingizga ishonch hosil qilgachgina harakatni boshladi."
+ },
+ "questionIds": ["13-shablon:0", "9-shablon:13", "1-shablon:15"],
+ "units": [
+  {
+   "id": "rv-trams-lanes", "pages": [83],
+   "title": {"en": "Tram priority and bus lanes", "ru": "Приоритет трамвая и выделенные полосы", "uz": "Tramvay ustunligi va ajratilgan tasmalar"},
+   "teaching": {
+    "en": "Rule 131: outside junctions, where tram tracks cross the carriageway, a tram has priority over non-rail vehicles. The one exception is a tram leaving its depot, which gives way. Inside junctions the junction rules apply, under which a tram generally has priority over non-rail vehicles on a road of equal standing and when it moves on the same permitting signal.\n\nRule 132: other vehicles may not drive or stop in a lane reserved for route vehicles with signs 5.9 or 5.10.1–5.10.3. If a lane marked with sign 5.9 is separated from the rest of the carriageway by a broken line, you must move into it before turning right, as you would into any outermost lane. You may also enter it when joining the road and to pick up or drop off passengers at the right edge, as long as you do not obstruct route vehicles. Where the line is solid, stay out.\n\nTram tracks for your direction may be used only in the cases rule 69 allows, and never block a tram: a tram cannot steer around your car.",
+    "ru": "Пункт 131: вне перекрёстков, где трамвайные пути пересекают проезжую часть, трамвай имеет приоритет перед безрельсовым транспортом. Единственное исключение — трамвай, выезжающий из депо: он уступает. На перекрёстках действуют правила проезда перекрёстков, по которым трамвай, как правило, имеет приоритет перед безрельсовым транспортом на равнозначной дороге и при одновременном разрешающем сигнале.\n\nПункт 132: другому транспорту запрещено двигаться и останавливаться на полосе для маршрутных транспортных средств, обозначенной знаками 5.9 или 5.10.1–5.10.3. Если полоса со знаком 5.9 отделена от остальной проезжей части прерывистой линией, перед поворотом направо нужно перестроиться на неё, как на любую крайнюю полосу. На неё также можно заезжать при въезде на дорогу и для посадки или высадки пассажиров у правого края, если это не мешает маршрутному транспорту. Если линия сплошная, на полосу не заезжайте.\n\nТрамвайными путями попутного направления можно пользоваться только в случаях пункта 69, и никогда не мешайте трамваю: он не может объехать ваш автомобиль.",
+    "uz": "131-band: chorrahalardan tashqarida, tramvay yo‘llari qatnov qismini kesib o‘tadigan joyda tramvay relssiz transportdan ustun. Yagona istisno — depodan chiqayotgan tramvay: u yo‘l beradi. Chorrahalarda chorrahadan o‘tish qoidalari amal qiladi, ularga ko‘ra tramvay odatda teng ahamiyatli yo‘lda va bir vaqtdagi ruxsat beruvchi ishorada relssiz transportdan ustun.\n\n132-band: 5.9 yoki 5.10.1–5.10.3 belgilari bilan belgilangan yo‘nalishli transport tasmasida boshqa transportga harakatlanish va to‘xtash taqiqlanadi. 5.9 belgili tasma qatnov qismining qolgan qismidan uzuq chiziq bilan ajratilgan bo‘lsa, o‘ngga burilishdan oldin unga har qanday chekka tasmaga kabi o‘tish kerak. Yo‘nalishli transportga xalaqit bermasa, yo‘lga chiqishda va o‘ng chetda yo‘lovchi chiqarish yoki tushirish uchun ham unga kirish mumkin. Chiziq yaxlit bo‘lsa, tasmaga kirmang.\n\nYo‘ldosh yo‘nalishdagi tramvay yo‘llaridan faqat 69-bandda ruxsat etilgan hollarda foydalanish mumkin va hech qachon tramvayga xalaqit bermang: u avtomobilingizni aylanib o‘ta olmaydi."
+   },
+   "example": {
+    "en": "You need to turn right where a bus lane with sign 5.9 runs along the kerb, separated by a broken line. You signal, check for buses and move into the bus lane shortly before the junction, then turn from it. Turning across it from the next lane would be wrong.",
+    "ru": "Вам нужно повернуть направо там, где вдоль бордюра идёт автобусная полоса со знаком 5.9, отделённая прерывистой линией. Вы включаете указатель, проверяете, нет ли автобусов, и незадолго до перекрёстка перестраиваетесь на неё, а затем поворачиваете с неё. Поворот через неё из соседней полосы был бы ошибкой.",
+    "uz": "Bordyur bo‘ylab uzuq chiziq bilan ajratilgan 5.9 belgili avtobus tasmasi o‘tgan joyda o‘ngga burilishingiz kerak. Ishora berib, avtobus yo‘qligini tekshirasiz va chorrahadan sal oldin unga o‘tasiz, so‘ng undan burilasiz. Qo‘shni tasmadan uning ustidan burilish xato bo‘lardi."
+   },
+   "mistake": {
+    "en": "Driving along a bus lane to skip a queue. Except to turn, join the road or briefly drop passengers where the line is broken, other vehicles may not use it.",
+    "ru": "Ехать по автобусной полосе, чтобы объехать очередь. Кроме поворота, въезда на дорогу или краткой высадки пассажиров при прерывистой линии, другим транспортным средствам пользоваться ею нельзя.",
+    "uz": "Navbatni aylanib o‘tish uchun avtobus tasmasida yurish. Uzuq chiziqda burilish, yo‘lga chiqish yoki yo‘lovchini qisqa tushirishdan tashqari, boshqa transport undan foydalana olmaydi."
+   },
+   "takeaways": [
+    {"en": "Trams have priority at track crossings, not from depots.", "ru": "У трамвая приоритет на путях, кроме выезда из депо.", "uz": "Tramvay yo‘llarda ustun, depodan chiqishda emas."},
+    {"en": "Do not drive or stop in a bus lane.", "ru": "Не ездите и не стойте на автобусной полосе.", "uz": "Avtobus tasmasida yurmang va to‘xtamang."},
+    {"en": "Behind a broken line, turn right from the bus lane.", "ru": "При прерывистой — направо из автобусной полосы.", "uz": "Uzuq chiziqda o‘ngga avtobus tasmasidan."}
+   ]
+  },
+  {
+   "id": "rv-stops-passengers", "pages": [73, 83, 30],
+   "title": {"en": "Stops, buses pulling out and passengers", "ru": "Остановки, отъезд автобуса, пассажиры", "uz": "Bekatlar, avtobus jo‘nashi va yo‘lovchilar"},
+   "teaching": {
+    "en": "Rule 133: in built-up areas, drivers must give way to buses and trolleybuses moving off from a stop. The bus driver may move off only after making sure that others are giving way — the priority is shared responsibility, not a licence to cut out. Route vehicles may pick up and set down passengers only at stops.\n\nRule 114: give way to pedestrians walking to or from the doors of a route vehicle at a stop when boarding and alighting happen from the carriageway or from a platform on it. This matters most at tram stops in the middle of the road: you pass a stopped tram only after letting its passengers cross, and you stop before them if needed.\n\nPassengers have duties too. They wait for public transport on raised platforms, or else on the pavement or shoulder. At stops without raised platforms, they step onto the carriageway to board only after the vehicle has stopped, and leave the carriageway without delay after getting off. Stopping private cars within 15 m of a stop is prohibited, except briefly to drop off passengers without obstructing route vehicles.",
+    "ru": "Пункт 133: в населённых пунктах водители обязаны уступать автобусам и троллейбусам, начинающим движение от остановки. Водитель автобуса может начать движение, только убедившись, что ему уступают: преимущество — общая ответственность, а не право резко выезжать. Маршрутный транспорт может брать и высаживать пассажиров только на остановках.\n\nПункт 114: уступите пешеходам, идущим к дверям или от дверей маршрутного транспорта на остановке, если посадка и высадка идут с проезжей части или с расположенной на ней площадки. Особенно это важно у трамвайных остановок посередине дороги: проезжать стоящий трамвай можно, только пропустив его пассажиров, а при необходимости — остановившись перед ними.\n\nУ пассажиров есть свои обязанности. Они ожидают транспорт на приподнятых площадках, а при их отсутствии — на тротуаре или обочине. На остановках без приподнятых площадок выходить на проезжую часть для посадки можно только после остановки транспорта, а после высадки нужно без задержки освободить проезжую часть. Легковым автомобилям останавливаться ближе 15 м от остановки запрещено, кроме кратковременной высадки пассажиров без помех маршрутному транспорту.",
+    "uz": "133-band: aholi punktlarida haydovchilar bekatdan harakatni boshlayotgan avtobus va trolleybuslarga yo‘l berishi shart. Avtobus haydovchisi esa o‘ziga yo‘l berilayotganiga ishonch hosil qilgachgina harakatni boshlashi mumkin: ustunlik — umumiy mas’uliyat, keskin chiqish huquqi emas. Yo‘nalishli transport yo‘lovchilarni faqat bekatlarda chiqaradi va tushiradi.\n\n114-band: chiqish va tushish qatnov qismidan yoki undagi maydonchadan amalga oshirilsa, bekatdagi yo‘nalishli transport eshiklariga borayotgan yoki undan kelayotgan piyodalarga yo‘l bering. Bu ayniqsa yo‘l o‘rtasidagi tramvay bekatlarida muhim: to‘xtagan tramvay yonidan faqat uning yo‘lovchilarini o‘tkazgandan keyin, kerak bo‘lsa ular oldida to‘xtab o‘tish mumkin.\n\nYo‘lovchilarning ham majburiyatlari bor. Ular transportni ko‘tarilgan maydonchalarda, ular bo‘lmasa yo‘lka yoki yo‘l yoqasida kutadi. Ko‘tarilgan maydonchasi bo‘lmagan bekatlarda chiqish uchun qatnov qismiga faqat transport to‘xtagandan keyin chiqiladi, tushgandan keyin esa qatnov qismi kechiktirmasdan bo‘shatiladi. Yengil avtomobillarga bekatdan 15 m dan yaqinda to‘xtash taqiqlanadi, yo‘nalishli transportga xalaqit bermay yo‘lovchini qisqa tushirishdan tashqari."
+   },
+   "example": {
+    "en": "A tram stops at a stop in the middle of the road, and people step off its doors to walk to the pavement across your lane. You stop and wait until they reach the pavement, then pass the tram carefully.",
+    "ru": "Трамвай остановился на остановке посередине дороги, и люди выходят из его дверей и идут к тротуару через вашу полосу. Вы останавливаетесь и ждёте, пока они дойдут до тротуара, затем осторожно проезжаете трамвай.",
+    "uz": "Tramvay yo‘l o‘rtasidagi bekatda to‘xtadi, odamlar uning eshiklaridan tushib, sizning tasmangiz orqali yo‘lkaga ketmoqda. Siz to‘xtab, ular yo‘lkaga yetguncha kutasiz, so‘ng tramvay yonidan ehtiyotkorlik bilan o‘tasiz."
+   },
+   "mistake": {
+    "en": "Passing a stopped tram at speed because your lane is free. Its passengers cross your lane to reach the pavement and have priority.",
+    "ru": "Проезжать стоящий трамвай на скорости, потому что ваша полоса свободна. Его пассажиры пересекают вашу полосу к тротуару и имеют преимущество.",
+    "uz": "Tasmangiz bo‘sh deb to‘xtagan tramvay yonidan tez o‘tish. Uning yo‘lovchilari yo‘lkaga borish uchun sizning tasmangizni kesib o‘tadi va ustunlikka ega."
+   },
+   "takeaways": [
+    {"en": "In towns, let buses pull away from stops.", "ru": "В городе выпускайте автобусы от остановок.", "uz": "Shaharda avtobusni bekatdan chiqarib yuboring."},
+    {"en": "Give way to people walking to or from a tram.", "ru": "Пропустите идущих к трамваю или от него.", "uz": "Tramvayga borayotgan va kelayotganlarni o‘tkazing."},
+    {"en": "Board only after the vehicle has stopped.", "ru": "Посадка — только после остановки транспорта.", "uz": "Transport to‘xtagandan keyingina chiqing."}
+   ]
+  }
+ ]
+}

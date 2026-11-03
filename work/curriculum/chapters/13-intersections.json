@@ -1,0 +1,180 @@
+{
+ "id": "intersections",
+ "order": 13,
+ "units": [
+  {
+   "id": "in-general",
+   "pages": [
+    68
+   ],
+   "title": {
+    "en": "Rules for every junction",
+    "ru": "Общие правила проезда перекрёстков",
+    "uz": "Barcha chorrahalar uchun qoidalar"
+   },
+   "teaching": {
+    "en": "Rule 96 applies at every junction: when turning right or left, give way to pedestrians crossing the carriageway of the road you are turning into, and to cyclists and mobility-device users crossing it on a cycle track. The green light or your priority on the main road does not change this — the people you turn across go first.\n\nRule 97: if a queue ahead would make you stop inside the junction or the intersection of carriageways, do not enter it when that would block vehicles moving across your path. Wait before the junction until there is room on the far side.\n\nRule 98 decides which set of rules applies. A junction controlled by traffic lights or a traffic controller is a controlled junction. When the lights flash yellow, are switched off, or there is no controller, the junction is uncontrolled: use the rules for uncontrolled junctions and the priority signs placed there. At a roundabout marked with sign 4.3 and no other priority signs, vehicles already travelling around the circle have priority over vehicles entering it.",
+    "ru": "Пункт 96 действует на любом перекрёстке: поворачивая направо или налево, уступите пешеходам, переходящим проезжую часть дороги, на которую вы поворачиваете, а также велосипедистам и пользователям средств мобильности, пересекающим её по велодорожке. Зелёный сигнал или ваше преимущество на главной дороге этого не меняют: те, чей путь вы пересекаете при повороте, идут первыми.\n\nПункт 97: если затор впереди заставит вас остановиться на перекрёстке или пересечении проезжих частей, не въезжайте, когда это создаст препятствие транспорту, движущемуся в поперечном направлении. Ждите перед перекрёстком, пока за ним не освободится место.\n\nПункт 98 определяет, какие правила применять. Перекрёсток, где очерёдность определяется светофором или регулировщиком, — регулируемый. При мигающем жёлтом, выключенных светофорах или отсутствии регулировщика перекрёсток нерегулируемый: применяйте правила нерегулируемых перекрёстков и установленные знаки приоритета. На перекрёстке с круговым движением, обозначенном знаком 4.3, без других знаков приоритета транспорт, уже движущийся по кругу, имеет приоритет перед въезжающим.",
+    "uz": "96-band har qanday chorrahada amal qiladi: o‘ngga yoki chapga burilganda, siz burilayotgan yo‘lning qatnov qismini kesib o‘tayotgan piyodalarga, shuningdek uni velosiped yo‘lkasi bo‘ylab kesib o‘tayotgan velosipedchilar va harakatlanish vositasi foydalanuvchilariga yo‘l bering. Yashil chiroq yoki asosiy yo‘ldagi ustunligingiz buni o‘zgartirmaydi: burilishda yo‘lini kesib o‘tadiganlar birinchi o‘tadi.\n\n97-band: oldindagi tirbandlik sizni chorrahada yoki qatnov qismlari kesishmasida to‘xtashga majbur qilsa, bu ko‘ndalang yo‘nalishda harakatlanayotgan transportga to‘siq yaratadigan bo‘lsa, kirmang. Chorrahaning narigi tomonida joy bo‘shaguncha chorraha oldida kuting.\n\n98-band qaysi qoidalar qo‘llanishini belgilaydi. Navbat svetofor yoki tartibga soluvchi tomonidan belgilanadigan chorraha tartibga solingan hisoblanadi. Miltillovchi sariqda, svetoforlar o‘chiq bo‘lsa yoki tartibga soluvchi bo‘lmasa, chorraha tartibga solinmagan: tartibga solinmagan chorrahalar qoidalari va o‘rnatilgan ustunlik belgilariga amal qiling. 4.3 belgisi bilan belgilangan, boshqa ustunlik belgilari bo‘lmagan aylanma harakatli chorrahada aylana bo‘ylab harakatlanayotgan transport kirayotgan transportdan ustun."
+   },
+   "example": {
+    "en": "The light is green and you turn right. A pedestrian has just stepped onto the crossing of the street you are entering, also on green. You stop and let the pedestrian cross; your green light allows you to turn, not to cut across someone already crossing.",
+    "ru": "Горит зелёный, вы поворачиваете направо. На переход улицы, на которую вы въезжаете, только что ступил пешеход — тоже на зелёный. Вы останавливаетесь и пропускаете его: ваш зелёный разрешает поворот, но не пересечение пути переходящего.",
+    "uz": "Yashil chiroq yonmoqda, siz o‘ngga burilyapsiz. Siz kirayotgan ko‘chaning o‘tish joyiga hozirgina piyoda ham yashilda qadam qo‘ydi. Siz to‘xtab, uni o‘tkazasiz: yashil sizga burilishga ruxsat beradi, o‘tayotgan kishining yo‘lini kesishga emas."
+   },
+   "mistake": {
+    "en": "Following the car ahead into a junction on green although the exit is jammed. If you would stop inside and block the crossing traffic, you must wait before the junction.",
+    "ru": "Въехать на перекрёсток за впереди идущим на зелёный, хотя выезд забит. Если вы остановитесь внутри и помешаете поперечному движению, нужно ждать перед перекрёстком.",
+    "uz": "Chiqish tiqilib qolgan bo‘lsa ham yashilda oldingi mashina ortidan chorrahaga kirish. Ichkarida to‘xtab, ko‘ndalang harakatga xalaqit bersangiz, chorraha oldida kutishingiz kerak."
+   },
+   "takeaways": [
+    {
+     "en": "Turning: pedestrians and cyclists you cross go first.",
+     "ru": "При повороте — пропустите пешеходов и велосипедистов.",
+     "uz": "Burilishda piyoda va velosipedchilarni o‘tkazing."
+    },
+    {
+     "en": "Never enter a junction you cannot clear.",
+     "ru": "Не въезжайте на перекрёсток, если не сможете выехать.",
+     "uz": "Chiqa olmaydigan chorrahaga kirmang."
+    },
+    {
+     "en": "Flashing yellow or dark lights: uncontrolled.",
+     "ru": "Мигающий жёлтый или выключенный светофор — нерегулируемый.",
+     "uz": "Miltillovchi sariq yoki o‘chiq — tartibga solinmagan."
+    }
+   ]
+  },
+  {
+   "id": "in-controlled",
+   "pages": [
+    69,
+    70
+   ],
+   "title": {
+    "en": "Controlled junctions",
+    "ru": "Регулируемые перекрёстки",
+    "uz": "Tartibga solingan chorrahalar"
+   },
+   "teaching": {
+    "en": "Rule 99: turning left or making a U-turn on a green light, the driver of a non-rail vehicle gives way to vehicles coming from the opposite direction that go straight on or turn right. Tram drivers apply the same rule among themselves. Rule 100: when you move in the direction of a green arrow in an additional section while the main light is yellow or red, give way to vehicles coming from all other directions.\n\nRule 101: if the lights or controller allow a tram and non-rail vehicles to move at the same time, the tram has priority whatever its direction — unless it is moving on an additional-section arrow shown with a yellow or red light, in which case the tram gives way. Rule 102: once you enter a junction on a permitting signal, you leave in your intended direction regardless of the lights at the exit; but if there are stop lines or sign 5.33 in front of lights along your route inside the junction, obey each of those lights.\n\nRule 103: when your light turns green, first give way to vehicles still completing their passage through the junction and to pedestrians who have not finished crossing in that direction.",
+    "ru": "Пункт 99: поворачивая налево или разворачиваясь на зелёный, водитель безрельсового транспорта уступает встречным транспортным средствам, движущимся прямо или направо. Так же между собой поступают водители трамваев. Пункт 100: двигаясь в направлении зелёной стрелки дополнительной секции, включённой одновременно с жёлтым или красным сигналом, уступите транспорту всех других направлений.\n\nПункт 101: если светофор или регулировщик одновременно разрешают движение трамваю и безрельсовому транспорту, у трамвая приоритет независимо от направления — кроме случая, когда он движется по стрелке дополнительной секции при жёлтом или красном, тогда уступает трамвай. Пункт 102: въехав на перекрёсток на разрешающий сигнал, выезжайте в намеченном направлении независимо от сигналов на выезде; но если на пути внутри перекрёстка перед светофорами есть стоп-линии или знак 5.33, выполняйте сигналы каждого светофора.\n\nПункт 103: при включении зелёного сначала уступите транспорту, завершающему проезд перекрёстка, и пешеходам, не закончившим переход в этом направлении.",
+    "uz": "99-band: yashil chiroqda chapga burilish yoki qayrilib olishda relssiz transport haydovchisi qarama-qarshi yo‘nalishdan to‘g‘riga yoki o‘ngga harakatlanayotgan transportga yo‘l beradi. Tramvay haydovchilari ham o‘zaro shunday qiladi. 100-band: sariq yoki qizil chiroq bilan bir vaqtda yongan qo‘shimcha seksiyadagi yashil strelka yo‘nalishida harakatlanganda boshqa barcha yo‘nalishlardagi transportga yo‘l bering.\n\n101-band: svetofor yoki tartibga soluvchi tramvay va relssiz transportga bir vaqtda harakatga ruxsat bersa, yo‘nalishidan qat’i nazar tramvay ustun — u sariq yoki qizil chiroq bilan qo‘shimcha seksiya strelkasi bo‘yicha harakatlanayotgan holatdan tashqari, bunda tramvay yo‘l beradi. 102-band: ruxsat beruvchi ishorada chorrahaga kirgach, chiqishdagi ishoralardan qat’i nazar mo‘ljallangan yo‘nalishda chiqing; lekin chorraha ichidagi yo‘lingizda svetoforlar oldida to‘xtash chiziqlari yoki 5.33 belgisi bo‘lsa, har bir svetofor ishorasiga amal qiling.\n\n103-band: yashil yonganda avval chorrahadan o‘tishni tugatayotgan transportga va shu yo‘nalishda o‘tishni tugatmagan piyodalarga yo‘l bering."
+   },
+   "example": {
+    "en": "On green you wait in the junction to turn left while an oncoming car goes straight and another turns right towards the same street. Both have priority over you. You complete your turn only when the oncoming flow is clear or the light changes and the junction has emptied.",
+    "ru": "На зелёный вы ждёте на перекрёстке, чтобы повернуть налево, а встречный автомобиль едет прямо, другой поворачивает направо на ту же улицу. Оба имеют преимущество перед вами. Вы завершаете поворот, только когда встречный поток свободен или сигнал сменился и перекрёсток освободился.",
+    "uz": "Yashilda siz chapga burilish uchun chorrahada kutyapsiz, qarshidan kelayotgan avtomobil to‘g‘riga yuradi, boshqasi esa o‘sha ko‘chaga o‘ngga burilmoqda. Ikkalasi sizdan ustun. Qarshi oqim bo‘shaganda yoki ishora almashib, chorraha bo‘shaganda burilishni tugatasiz."
+   },
+   "mistake": {
+    "en": "Assuming a green arrow in the extra section gives you priority. It allows the move, but you must give way to traffic from all other directions.",
+    "ru": "Считать, что зелёная стрелка дополнительной секции даёт преимущество. Она разрешает движение, но вы обязаны уступить транспорту всех других направлений.",
+    "uz": "Qo‘shimcha seksiyadagi yashil strelka ustunlik beradi deb o‘ylash. U harakatga ruxsat beradi, lekin boshqa barcha yo‘nalishlardagi transportga yo‘l berishingiz shart."
+   },
+   "takeaways": [
+    {
+     "en": "Left on green: yield to oncoming straight and right.",
+     "ru": "Налево на зелёный — уступить встречным прямо и направо.",
+     "uz": "Yashilda chapga — qarshidagi to‘g‘ri va o‘ngga yo‘l."
+    },
+    {
+     "en": "A green extra arrow means give way to all others.",
+     "ru": "Зелёная доп. стрелка — уступить всем остальным.",
+     "uz": "Qo‘shimcha yashil strelka — boshqalarga yo‘l bering."
+    },
+    {
+     "en": "On green, let the junction clear first.",
+     "ru": "На зелёный — сначала дайте перекрёстку освободиться.",
+     "uz": "Yashilda avval chorraha bo‘shashini kuting."
+    }
+   ]
+  },
+  {
+   "id": "in-unequal",
+   "pages": [
+    70,
+    71
+   ],
+   "title": {
+    "en": "Main and minor roads",
+    "ru": "Главная и второстепенная дороги",
+    "uz": "Asosiy va ikkinchi darajali yo‘llar"
+   },
+   "teaching": {
+    "en": "Rule 104: at a junction of unequal roads, a driver on the minor road gives way to vehicles approaching on the main road, whatever direction they will take. The main road is identified by signs 2.1, 2.3.1–2.3.3 and 5.1, by a paved surface against an unpaved one, and always against an exit from an adjoining area. On the minor road you meet signs 2.4 \"Give way\" or 2.5 \"Stop\" — at 2.5 you must stop at the stop line, or at the edge of the crossing carriageway, even if the road is clear.\n\nRule 106: if the main road turns at the junction, shown by plate 7.13 under the sign, drivers on the main road apply the right-hand rule among themselves, as if the roads were equal; drivers on the minor roads do the same among themselves. Main-road drivers still go before minor-road drivers.\n\nRule 108: if you cannot tell whether your road is paved because of darkness, mud or snow, and there are no priority signs, assume that you are on the minor road. On a road of equal priority, a tram has priority over non-rail vehicles travelling in the same or opposite direction.",
+    "ru": "Пункт 104: на перекрёстке неравнозначных дорог водитель на второстепенной дороге уступает транспорту, приближающемуся по главной, независимо от направления его дальнейшего движения. Главную дорогу обозначают знаки 2.1, 2.3.1–2.3.3 и 5.1, твёрдое покрытие по отношению к грунтовой дороге и всегда — по отношению к выезду с прилегающей территории. На второстепенной стоят знаки 2.4 «Уступите дорогу» или 2.5 «Движение без остановки запрещено»: у знака 2.5 нужно остановиться у стоп-линии или края пересекаемой проезжей части, даже если дорога свободна.\n\nПункт 106: если главная дорога на перекрёстке меняет направление, что показывает табличка 7.13 под знаком, водители на главной дороге руководствуются между собой правилом «помехи справа», как на равнозначных; водители на второстепенных — также между собой. Едущие по главной всё равно проезжают раньше едущих по второстепенным.\n\nПункт 108: если из-за темноты, грязи или снега нельзя определить, есть ли покрытие, а знаков приоритета нет, считайте, что вы на второстепенной дороге. На равнозначной дороге трамвай имеет приоритет перед безрельсовым транспортом, движущимся в попутном или встречном направлении.",
+    "uz": "104-band: teng ahamiyatli bo‘lmagan yo‘llar chorrahasida ikkinchi darajali yo‘ldagi haydovchi asosiy yo‘l bo‘ylab yaqinlashayotgan transportga, uning keyingi yo‘nalishidan qat’i nazar, yo‘l beradi. Asosiy yo‘lni 2.1, 2.3.1–2.3.3 va 5.1 belgilari, tuproq yo‘lga nisbatan qattiq qoplama va doimo tutash hududdan chiqishga nisbatan belgilaydi. Ikkinchi darajali yo‘lda 2.4 «Yo‘l bering» yoki 2.5 «To‘xtamasdan harakatlanish taqiqlangan» belgilari bo‘ladi: 2.5 belgisida yo‘l bo‘sh bo‘lsa ham to‘xtash chizig‘ida yoki kesib o‘tiladigan qatnov qismi chetida to‘xtash shart.\n\n106-band: asosiy yo‘l chorrahada yo‘nalishini o‘zgartirsa, bu belgi ostidagi 7.13 lavhasida ko‘rsatiladi, asosiy yo‘ldagi haydovchilar o‘zaro teng ahamiyatli yo‘llardagi kabi «o‘ngdagi to‘siq» qoidasiga amal qiladi; ikkinchi darajali yo‘llardagilar ham o‘zaro shunday qiladi. Asosiy yo‘ldagilar baribir ikkinchi darajalilardan oldin o‘tadi.\n\n108-band: qorong‘ilik, loy yoki qor sababli qoplama borligini aniqlab bo‘lmasa va ustunlik belgilari bo‘lmasa, o‘zingizni ikkinchi darajali yo‘lda deb hisoblang. Teng ahamiyatli yo‘lda tramvay yo‘ldosh yoki qarama-qarshi yo‘nalishdagi relssiz transportdan ustun."
+   },
+   "example": {
+    "en": "The main road bends left at a junction, shown by plate 7.13. You are on the main road going straight, which takes you onto a minor road, and an oncoming main-road driver follows the bend. Between you two the right-hand rule applies, and the minor-road driver waiting at the stop sign goes after both of you.",
+    "ru": "Главная дорога на перекрёстке поворачивает налево, что показывает табличка 7.13. Вы едете по главной прямо, то есть съезжаете на второстепенную, а встречный по главной следует её изгибу. Между вами действует правило «помехи справа», а водитель на второстепенной у знака «Стоп» проезжает после вас обоих.",
+    "uz": "Asosiy yo‘l chorrahada chapga buriladi, buni 7.13 lavhasi ko‘rsatadi. Siz asosiy yo‘lda to‘g‘riga ketyapsiz, ya’ni ikkinchi darajali yo‘lga chiqasiz, qarshidagi asosiy yo‘l haydovchisi esa uning burilishi bo‘ylab yuradi. Ikkalangiz o‘rtasida «o‘ngdagi to‘siq» qoidasi amal qiladi, «To‘xtash» belgisi oldidagi ikkinchi darajali yo‘l haydovchisi esa ikkalangizdan keyin o‘tadi."
+   },
+   "mistake": {
+    "en": "Rolling through a Stop sign when the main road looks empty. Sign 2.5 requires a full stop every time, then give way.",
+    "ru": "Проехать знак «Стоп» без остановки, когда главная кажется пустой. Знак 2.5 требует полной остановки каждый раз, затем — уступить.",
+    "uz": "Asosiy yo‘l bo‘sh ko‘ringanda «To‘xtash» belgisidan to‘xtamay o‘tish. 2.5 belgisi har safar to‘liq to‘xtashni, keyin yo‘l berishni talab qiladi."
+   },
+   "takeaways": [
+    {
+     "en": "Minor road yields to the main road in all directions.",
+     "ru": "Второстепенная уступает главной в любом направлении.",
+     "uz": "Ikkinchi darajali asosiyga har yo‘nalishda yo‘l beradi."
+    },
+    {
+     "en": "Sign 2.5 always means a full stop.",
+     "ru": "Знак 2.5 — всегда полная остановка.",
+     "uz": "2.5 belgisi — doimo to‘liq to‘xtash."
+    },
+    {
+     "en": "Unsure of the surface? Treat your road as minor.",
+     "ru": "Не видно покрытия — считайте дорогу второстепенной.",
+     "uz": "Qoplama noaniq — yo‘lingizni ikkinchi darajali deb biling."
+    }
+   ]
+  },
+  {
+   "id": "in-equal",
+   "pages": [
+    71
+   ],
+   "title": {
+    "en": "Equal roads and trams",
+    "ru": "Равнозначные дороги и трамвай",
+    "uz": "Teng ahamiyatli yo‘llar va tramvay"
+   },
+   "teaching": {
+    "en": "Rule 105: at a junction of equal roads, a driver of a non-rail vehicle gives way to vehicles approaching from the right. This is the right-hand rule. Tram drivers apply it among themselves, but towards cars and other non-rail vehicles a tram has priority whatever its direction. So the order is usually: trams first, then cars by the right-hand rule.\n\nRule 107: turning left or making a U-turn, a driver gives way to vehicles on the equal road that come from the opposite direction and go straight on or turn right. Combine rules 105 and 107 to solve the test diagrams: first remove any tram, then check who has whom on the right, then let oncoming straight and right-turning traffic go before left-turners.\n\nIf four cars arrive from all four sides at once, everyone has someone on the right and the right-hand rule cannot settle it. The drivers must agree among themselves; usually one driver, often the one turning left, signals and waits so that another can go first.",
+    "ru": "Пункт 105: на перекрёстке равнозначных дорог водитель безрельсового транспорта уступает транспорту, приближающемуся справа. Это правило «помехи справа». Водители трамваев применяют его между собой, но по отношению к автомобилям и другому безрельсовому транспорту трамвай имеет приоритет независимо от направления. Поэтому порядок обычно такой: сначала трамвай, затем автомобили по правилу «помехи справа».\n\nПункт 107: поворачивая налево или разворачиваясь, водитель уступает транспорту, движущемуся по равнозначной дороге со встречного направления прямо или направо. Сочетайте пункты 105 и 107 при решении тестовых схем: сначала исключите трамвай, затем определите, у кого кто справа, затем пропустите встречных, едущих прямо и направо, раньше поворачивающих налево.\n\nЕсли четыре автомобиля одновременно подъехали со всех сторон, у каждого кто-то справа, и правило «помехи справа» не решает ситуацию. Водители должны договориться; обычно один из них, часто поворачивающий налево, подаёт знак и ждёт, пропуская другого.",
+    "uz": "105-band: teng ahamiyatli yo‘llar chorrahasida relssiz transport haydovchisi o‘ng tomondan yaqinlashayotgan transportga yo‘l beradi. Bu «o‘ngdagi to‘siq» qoidasi. Tramvay haydovchilari uni o‘zaro qo‘llaydi, ammo avtomobillar va boshqa relssiz transportga nisbatan tramvay yo‘nalishidan qat’i nazar ustun. Shuning uchun tartib odatda shunday: avval tramvay, keyin avtomobillar «o‘ngdagi to‘siq» qoidasi bo‘yicha.\n\n107-band: chapga burilish yoki qayrilib olishda haydovchi teng ahamiyatli yo‘l bo‘ylab qarama-qarshi yo‘nalishdan to‘g‘riga yoki o‘ngga harakatlanayotgan transportga yo‘l beradi. Test chizmalarini yechishda 105 va 107-bandlarni birlashtiring: avval tramvayni chiqarib tashlang, keyin kimning o‘ng tomonida kim borligini aniqlang, so‘ng to‘g‘riga va o‘ngga ketayotgan qarshidagilarni chapga burilayotganlardan oldin o‘tkazing.\n\nTo‘rtta avtomobil bir vaqtda to‘rt tomondan kelsa, har birining o‘ng tomonida kimdir bor va «o‘ngdagi to‘siq» qoidasi vaziyatni hal qilmaydi. Haydovchilar o‘zaro kelishishi kerak; odatda ulardan biri, ko‘pincha chapga burilayotgani, ishora berib, boshqasini o‘tkazib kutadi."
+   },
+   "example": {
+    "en": "At an equal crossroads a tram arrives from your left, and a car approaches from your right. The tram goes first regardless of direction. Then the car on your right goes, because it is on your right. You go last.",
+    "ru": "На равнозначном перекрёстке слева от вас подходит трамвай, а справа — автомобиль. Трамвай проезжает первым независимо от направления. Затем едет автомобиль справа, потому что он справа от вас. Вы — последним.",
+    "uz": "Teng ahamiyatli chorrahada chap tomoningizdan tramvay, o‘ng tomoningizdan avtomobil kelmoqda. Tramvay yo‘nalishidan qat’i nazar birinchi o‘tadi. Keyin o‘ngdagi avtomobil o‘tadi, chunki u sizning o‘ngingizda. Siz oxirgi o‘tasiz."
+   },
+   "mistake": {
+    "en": "Applying the right-hand rule to a tram on your left. Towards non-rail vehicles at an equal junction, a tram has priority from any side.",
+    "ru": "Применять «помеху справа» к трамваю слева. На равнозначном перекрёстке трамвай имеет приоритет перед безрельсовым транспортом с любой стороны.",
+    "uz": "Chapdagi tramvayga «o‘ngdagi to‘siq» qoidasini qo‘llash. Teng ahamiyatli chorrahada tramvay relssiz transportdan har qanday tomondan ustun."
+   },
+   "takeaways": [
+    {
+     "en": "Equal roads: give way to the vehicle on your right.",
+     "ru": "Равнозначные — уступите тому, кто справа.",
+     "uz": "Teng yo‘llarda o‘ngdagiga yo‘l bering."
+    },
+    {
+     "en": "A tram goes before cars on equal roads.",
+     "ru": "На равнозначных трамвай едет раньше машин.",
+     "uz": "Teng yo‘llarda tramvay mashinalardan oldin o‘tadi."
+    },
+    {
+     "en": "Left-turners wait for oncoming straight and right.",
+     "ru": "Налево — после встречных прямо и направо.",
+     "uz": "Chapga — qarshidagi to‘g‘ri va o‘ngdan keyin."
+    }
+   ]
+  }
+ ]
+}

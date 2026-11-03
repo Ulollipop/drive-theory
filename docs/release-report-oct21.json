@@ -1,0 +1,19 @@
+{
+  "total": 1127,
+  "publishedBaseline": 143,
+  "reviewedCoverage": 1127,
+  "remaining": 0,
+  "errors": [],
+  "bankVersion": "2026.10.21",
+  "questionCorrections": 64,
+  "verification": [
+    "All 1127 render in practice explanation renderer, results, mistakes and history",
+    "EN/RU/UZ/EN-RU/EN-UZ rationales",
+    "Legacy scores, wording and images retained; updated diagrams shown beside corrected explanations",
+    "Isolated browser practice, completion, mistakes, persisted history, 390px review and expansion controls",
+    "Supabase old and new 1127-key versions hash-verified; live validator accepts corrected answers"
+  ],
+  "productionUrl": "https://drive-theory-practice.vercel.app/",
+  "deploymentId": "dpl_39bH2S5mfmFgi9k1qMpqRWmL1DMP",
+  "liveVerification": "Browser flow passed on production with isolated local test storage; six deployed assets byte-matched local sources."
+}

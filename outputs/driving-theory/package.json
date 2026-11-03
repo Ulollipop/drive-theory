@@ -1,0 +1,1 @@
+{"name":"drive-theory","version":"1.0.0","private":true,"description":"Multilingual driving theory practice with local student history","scripts":{"build":"node build.cjs","start":"python3 -m http.server 4173 --bind 127.0.0.1"}}

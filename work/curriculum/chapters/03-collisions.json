@@ -1,0 +1,65 @@
+{
+ "id": "collisions", "order": 3, "new": true, "reference": "Rule 13",
+ "title": {"en": "After a road traffic accident", "ru": "Действия после ДТП", "uz": "YTHdan keyingi harakatlar"},
+ "rule": {
+  "en": "Rule 13 sets a fixed order for drivers involved in an accident: secure the scene, help the injured, record and preserve the evidence, then report and wait. This chapter walks through that order and the insurance steps that follow.",
+  "ru": "Пункт 13 устанавливает чёткий порядок для водителей — участников ДТП: обезопасить место, помочь пострадавшим, зафиксировать и сохранить следы, затем сообщить и ждать. В главе разбирается этот порядок и последующие действия по страховке.",
+  "uz": "13-band YTH ishtirokchisi bo‘lgan haydovchilar uchun aniq tartib belgilaydi: joyni xavfsiz qilish, jabrlanganlarga yordam berish, izlarni qayd etish va saqlash, keyin xabar berish va kutish. Bu bobda ana shu tartib va keyingi sug‘urta harakatlari ko‘rib chiqiladi."
+ },
+ "example": {
+  "en": "Two cars touch bumpers at a junction; nobody is hurt and the cars block a lane. Both drivers switch on hazard lights and set out triangles, photograph the cars' positions and marks, chalk the wheel positions with witnesses present, move aside, call the internal-affairs authorities and their insurers, and admit nothing until the case is examined.",
+  "ru": "Два автомобиля задели друг друга бамперами на перекрёстке; никто не пострадал, но машины перекрыли полосу. Оба водителя включают аварийку и выставляют знаки, фотографируют расположение машин и следы, при свидетелях отмечают мелом положение колёс, освобождают полосу, сообщают в органы внутренних дел и страховщикам и не признают вину до рассмотрения дела.",
+  "uz": "Chorrahada ikki avtomobil bamperlari bilan tegishdi; hech kim jarohatlanmadi, lekin mashinalar tasmani to‘sib qo‘ydi. Ikkala haydovchi avariya chirog‘ini yoqib, belgilarni qo‘yadi, mashinalar joylashuvi va izlarni suratga oladi, guvohlar oldida g‘ildiraklar o‘rnini bo‘r bilan belgilaydi, tasmani bo‘shatadi, ichki ishlar organlari va sug‘urtachilarga xabar beradi va ish ko‘rib chiqilguncha aybni tan olmaydi."
+ },
+ "questionIds": ["38-shablon:9", "10-shablon:0"],
+ "units": [
+  {
+   "id": "col-secure-help", "pages": [23, 24],
+   "title": {"en": "Secure the scene and help the injured", "ru": "Обезопасить место и помочь", "uz": "Joyni xavfsiz qilish va yordam"},
+   "teaching": {
+    "en": "A driver involved in an accident must stop immediately, switch on the hazard warning lights and place the warning triangle as rule 51 requires. Objects connected with the accident must not be moved at this stage, because they are evidence.\n\nNext comes the people. Take steps to give first aid and call the emergency ambulance service. In an emergency, send an injured person to the nearest medical institution in a passing vehicle. Only if that is impossible do you take them in your own car; at the hospital you give your surname and the registration number, show your licence or other identification and the registration document, and then return to the scene.\n\nThe flowchart in the book follows the same logic: first decide whether anyone is injured. If yes, the injured come first; if no, assess the material damage and whether the drivers can agree on what happened.",
+    "ru": "Водитель — участник ДТП должен немедленно остановиться, включить аварийную сигнализацию и выставить знак аварийной остановки по пункту 51. Предметы, связанные с происшествием, на этом этапе перемещать нельзя: это доказательства.\n\nДалее — люди. Примите меры для оказания первой помощи и вызовите скорую. В неотложном случае отправьте пострадавшего в ближайшее медицинское учреждение на попутном транспорте. Только если это невозможно, отвезите его на своей машине; в больнице назовите фамилию и номер автомобиля, предъявите удостоверение или другой документ и регистрационный документ, а затем вернитесь на место.\n\nСхема в книге построена так же: сначала определите, есть ли пострадавшие. Если да — сначала люди; если нет — оцените материальный ущерб и сможете ли вы договориться о случившемся.",
+    "uz": "YTH ishtirokchisi bo‘lgan haydovchi darhol to‘xtashi, avariya chirog‘ini yoqishi va 51-bandga muvofiq avariya to‘xtash belgisini qo‘yishi kerak. Hodisaga aloqador narsalarni bu bosqichda joyidan siljitish mumkin emas: ular dalil hisoblanadi.\n\nKeyin odamlar. Birinchi yordam ko‘rsatish choralarini ko‘ring va tez yordam chaqiring. Shoshilinch holatda jabrlanganni yo‘ldosh transportda eng yaqin tibbiyot muassasasiga jo‘nating. Faqat buning iloji bo‘lmasa, uni o‘z mashinangizda olib boring; shifoxonada familiyangiz va avtomobil raqamini ayting, guvohnoma yoki boshqa hujjat hamda ro‘yxat hujjatini ko‘rsating, so‘ng voqea joyiga qayting.\n\nKitobdagi chizma ham shu mantiqqa asoslangan: avval jabrlanganlar bor-yo‘qligini aniqlang. Bo‘lsa — avval odamlar; bo‘lmasa — moddiy zararni va voqea bo‘yicha kelisha olishingizni baholang."
+   },
+   "example": {
+    "en": "After a collision a passenger in the other car is bleeding and an ambulance cannot be reached. A taxi heading towards the hospital stops to help, so you send the passenger in the taxi rather than leaving the scene yourself.",
+    "ru": "После столкновения пассажир другой машины истекает кровью, а дозвониться до скорой не удаётся. Такси, едущее к больнице, останавливается помочь, и вы отправляете пострадавшего на нём, а не уезжаете с места сами.",
+    "uz": "To‘qnashuvdan keyin boshqa mashinadagi yo‘lovchidan qon ketmoqda, tez yordamga qo‘ng‘iroq qilib bo‘lmayapti. Shifoxona tomon ketayotgan taksi yordamga to‘xtaydi va siz voqea joyidan o‘zingiz ketmay, jabrlanganni taksida jo‘natasiz."
+   },
+   "mistake": {
+    "en": "Driving the injured person away yourself as the first option. Your own vehicle is used only when no ambulance or passing vehicle can take them, and you must come back.",
+    "ru": "Сразу везти пострадавшего самому. Свой транспорт используется, только если нет скорой и попутной машины, и после этого нужно вернуться.",
+    "uz": "Jabrlanganni darhol o‘zingiz olib ketish. O‘z transportingiz faqat tez yordam ham, yo‘ldosh mashina ham bo‘lmaganda ishlatiladi va keyin qaytish shart."
+   },
+   "takeaways": [
+    {"en": "Stop, hazard lights, warning triangle.", "ru": "Остановка, аварийка, знак аварийной остановки.", "uz": "To‘xtash, avariya chirog‘i, ogohlantirish belgisi."},
+    {"en": "Do not move objects linked to the accident.", "ru": "Не перемещайте предметы, связанные с ДТП.", "uz": "YTHga aloqador narsalarni siljitmang."},
+    {"en": "Injured people come before damage and paperwork.", "ru": "Пострадавшие важнее ущерба и бумаг.", "uz": "Jabrlanganlar zarar va hujjatlardan muhimroq."}
+   ]
+  },
+  {
+   "id": "col-record-report", "pages": [23, 24, 25],
+   "title": {"en": "Record, report and insure", "ru": "Фиксация, сообщение, страховка", "uz": "Qayd etish, xabar va sug‘urta"},
+   "teaching": {
+    "en": "If the vehicles block traffic, the carriageway must be cleared, but only after the evidence is recorded. In the presence of witnesses, photograph or film the positions of the vehicles relative to each other and to the road, along with traces and objects from the accident. Mark the positions on the surface with chalk or a sharp object so they can be reconstructed, keep the evidence safe and arrange for traffic to pass the scene.\n\nThen report the accident to the internal-affairs authorities, write down the surnames and addresses of eyewitnesses and wait for officers to arrive. When nobody is injured and the drivers agree on what happened, the book's flowchart allows them to draw and sign a diagram and go to the nearest road-patrol post.\n\nFor insurance, call your insurer at once using the number on the policy. If you are unsure whether you broke the Rules, do not admit fault before the inquiry or court has finished. Complete the application and explanation carefully, and send the original to the insurer, usually within 72 hours.",
+    "ru": "Если машины мешают движению, проезжую часть нужно освободить, но только после фиксации обстановки. При свидетелях сфотографируйте или снимите на видео положение автомобилей относительно друг друга и дороги, следы и предметы, относящиеся к ДТП. Отметьте положение на покрытии мелом или острым предметом, чтобы его можно было восстановить, сохраните следы и организуйте объезд.\n\nЗатем сообщите о ДТП в органы внутренних дел, запишите фамилии и адреса очевидцев и ждите прибытия сотрудников. Если пострадавших нет и водители согласны в оценке случившегося, схема в книге позволяет составить и подписать схему ДТП и проехать на ближайший пост.\n\nДля страховки сразу позвоните страховщику по номеру из полиса. Если не уверены, нарушили ли вы Правила, не признавайте вину до окончания проверки или суда. Аккуратно заполните заявление и объяснение и направьте оригинал страховщику, обычно в течение 72 часов.",
+    "uz": "Mashinalar harakatga xalaqit bersa, qatnov qismini bo‘shatish kerak, ammo faqat vaziyat qayd etilgandan keyin. Guvohlar ishtirokida avtomobillarning bir-biriga va yo‘lga nisbatan joylashuvini, YTHga oid izlar va narsalarni suratga yoki videoga oling. Qayta tiklash mumkin bo‘lishi uchun joylashuvni qoplamada bo‘r yoki o‘tkir narsa bilan belgilang, izlarni saqlang va aylanib o‘tishni tashkil qiling.\n\nSo‘ng YTH haqida ichki ishlar organlariga xabar bering, guvohlarning familiyasi va manzilini yozib oling va xodimlar kelishini kuting. Jabrlanganlar bo‘lmasa va haydovchilar voqeani bir xil baholasa, kitobdagi chizmaga ko‘ra YTH sxemasini tuzib, imzolab, eng yaqin postga borish mumkin.\n\nSug‘urta uchun darhol polisdagi raqam orqali sug‘urtachiga qo‘ng‘iroq qiling. Qoidalarni buzganingizga ishonchingiz komil bo‘lmasa, tekshiruv yoki sud tugaguncha aybni tan olmang. Ariza va tushuntirishni diqqat bilan to‘ldiring va asl nusxasini sug‘urtachiga odatda 72 soat ichida yuboring."
+   },
+   "example": {
+    "en": "Your car and another stand across a busy lane after a minor crash. You photograph both cars, the debris and skid marks, chalk the four wheel positions while a pedestrian watches, note the witness's name and address, then move the cars to the shoulder and call the authorities.",
+    "ru": "После лёгкого столкновения ваш и другой автомобиль стоят поперёк оживлённой полосы. Вы фотографируете обе машины, осколки и следы торможения, при прохожем отмечаете мелом положение колёс, записываете имя и адрес свидетеля, затем убираете машины на обочину и звоните в органы.",
+    "uz": "Yengil to‘qnashuvdan keyin sizning va boshqa avtomobil gavjum tasmada ko‘ndalang turibdi. Ikkala mashinani, siniqlar va tormoz izlarini suratga olasiz, yo‘lovchi oldida g‘ildiraklar o‘rnini bo‘r bilan belgilaysiz, guvohning ismi va manzilini yozasiz, keyin mashinalarni yo‘l yoqasiga olib, organlarga qo‘ng‘iroq qilasiz."
+   },
+   "mistake": {
+    "en": "Moving the cars out of the lane before anything is recorded. Clearing the road is required, but only after positions and traces are fixed.",
+    "ru": "Убрать машины с полосы до какой-либо фиксации. Освободить дорогу нужно, но только после того, как положение и следы зафиксированы.",
+    "uz": "Hech narsa qayd etilmasdan mashinalarni tasmadan olib chiqish. Yo‘lni bo‘shatish shart, lekin faqat joylashuv va izlar qayd etilgandan keyin."
+   },
+   "takeaways": [
+    {"en": "Photograph and mark positions before clearing the road.", "ru": "Сначала фото и разметка, затем освободить дорогу.", "uz": "Avval surat va belgi, keyin yo‘lni bo‘shatish."},
+    {"en": "Record witnesses and wait for the officers.", "ru": "Запишите свидетелей и ждите сотрудников.", "uz": "Guvohlarni yozing va xodimlarni kuting."},
+    {"en": "Do not admit fault before the case is decided.", "ru": "Не признавайте вину до решения по делу.", "uz": "Ish hal bo‘lguncha aybni tan olmang."}
+   ]
+  }
+ ]
+}
