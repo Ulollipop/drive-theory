@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;overflow:hidden;background:#eef1ee;font-family:var(--font-body,Inter),sans-serif}
+    #s2-stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    #s2-stack{position:relative;width:640px;height:560px}
+    #s2-stack .page{position:absolute;left:170px;top:120px;width:300px;height:400px;background:#fff;border:1px solid #d7ddd6;border-radius:8px;box-shadow:0 22px 50px rgba(20,40,30,.16);padding:26px 24px}
+    #s2-stack .page .ln{height:9px;background:#e5e9e3;border-radius:5px;margin-bottom:13px}
+    #s2-stack .page .ln.s{width:60%}
+    #s2-title{position:absolute;left:0;right:0;bottom:118px;text-align:center}
+    #s2-title .l1{font-family:var(--font-display,Outfit);font-weight:800;color:#1c2b25;font-size:66px;letter-spacing:-2px;line-height:1.05}
+    #s2-title .l1 em{font-style:normal;color:#b23b35}
+  </style>
+  <div data-hf-id="hf-u16y" id="root" data-composition-id="s2" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-9m58" class="clip" id="s2-main" data-start="0" data-duration="3">
+      <div data-hf-id="hf-pmtr" id="s2-stage">
+        <div data-hf-id="hf-prbp" id="s2-stack">
+          <div data-hf-id="hf-vigx" class="page" id="s2-p0"><div data-hf-id="hf-gmyq" class="ln"></div><div data-hf-id="hf-ru7a" class="ln"></div><div data-hf-id="hf-n0j5" class="ln s"></div><div data-hf-id="hf-s8ib" class="ln"></div><div data-hf-id="hf-q1r9" class="ln s"></div><div data-hf-id="hf-smtc" class="ln"></div></div>
+          <div data-hf-id="hf-uqt4" class="page" id="s2-p1"><div data-hf-id="hf-puo5" class="ln"></div><div data-hf-id="hf-r8oc" class="ln s"></div><div data-hf-id="hf-q8z6" class="ln"></div><div data-hf-id="hf-qna7" class="ln"></div><div data-hf-id="hf-qudb" class="ln s"></div></div>
+          <div data-hf-id="hf-3eoz" class="page" id="s2-p2"><div data-hf-id="hf-r1l8" class="ln"></div><div data-hf-id="hf-o9g1" class="ln"></div><div data-hf-id="hf-w39i" class="ln s"></div><div data-hf-id="hf-onr2" class="ln"></div></div>
+          <div data-hf-id="hf-zgky" class="page" id="s2-p3"><div data-hf-id="hf-rmzd" class="ln s"></div><div data-hf-id="hf-9fs2" class="ln"></div><div data-hf-id="hf-91h1" class="ln"></div><div data-hf-id="hf-wvvk" class="ln s"></div><div data-hf-id="hf-a8e4" class="ln"></div></div>
+          <div data-hf-id="hf-gov9" class="page" id="s2-p4"><div data-hf-id="hf-9u33" class="ln"></div><div data-hf-id="hf-b106" class="ln"></div><div data-hf-id="hf-whkj" class="ln s"></div></div>
+        </div>
+      </div>
+      <div data-hf-id="hf-kz03" id="s2-title"><div data-hf-id="hf-c9go" class="l1">The whole rulebook.<br data-hf-id="hf-x5px"><em data-hf-id="hf-23ly">7 days left.</em></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const fan = [[-26,-150,-60],[-13,-76,-30],[0,0,0],[13,76,30],[26,152,60]];
+    ["#s2-p0","#s2-p1","#s2-p2","#s2-p3","#s2-p4"].forEach((s,i)=>{
+      const [rot,dx,dy]=fan[i];
+      tl.fromTo(s,{rotation:0,x:0,y:40,opacity:0},{rotation:rot,x:dx,y:dy,opacity:1,duration:0.5,ease:"power3.out"},0.05+i*0.08);
+    });
+    tl.fromTo("#s2-title .l1",{opacity:0,filter:"blur(8px)"},{opacity:1,filter:"blur(0px)",duration:0.5,ease:"power3.out"},0.9);
+    tl.to("#s2-stack",{opacity:0,filter:"blur(10px)",duration:0.4,ease:"power2.in"},2.55);
+    window.__timelines["s2"] = tl;
+  </script>
+</template>

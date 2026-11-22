@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;overflow:hidden;font-family:var(--font-body,Inter),sans-serif;
+      background:radial-gradient(120% 90% at 50% 36%, #1d4a3c 0%, var(--color-ground,#163d32) 60%, #112f27 100%)}
+    #s1-stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    #s1-phone{width:440px;height:884px;border-radius:56px;background:#0f1a16;position:relative;overflow:hidden;
+      box-shadow:0 44px 100px rgba(0,0,0,.5), inset 0 0 0 2px #2a3d35}
+    #s1-phone .wall{position:absolute;inset:9px;border-radius:48px;background:linear-gradient(180deg,#15362c,#0f2a22)}
+    #s1-kick{position:absolute;left:0;right:0;top:96px;text-align:center;color:#bcd6c9;font-size:21px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+    #s1-phone .time{position:absolute;top:150px;left:0;right:0;text-align:center;color:#eaf3ee;font-family:var(--font-display,Outfit);font-weight:800}
+    #s1-phone .time .hh{font-size:108px;letter-spacing:-3px;line-height:1}
+    #s1-phone .time .dd{font-size:25px;color:#a9c3b7;margin-top:10px;font-family:var(--font-body,Inter);font-weight:400}
+    #s1-notif{position:absolute;top:338px;left:26px;right:26px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);border-radius:22px;padding:18px;display:flex;gap:14px;align-items:center}
+    #s1-notif .ic{width:54px;height:54px;border-radius:15px;background:var(--color-accent,#dcf38c);display:flex;align-items:center;justify-content:center;color:#163d32;font-family:var(--font-display,Outfit);font-weight:800;font-size:31px;flex:0 0 auto}
+    #s1-notif .tx b{color:#fff;font-size:22px;font-weight:700}
+    #s1-notif .tx span{display:block;font-size:19px;color:#dfeee6;margin-top:3px}
+    #s1-notif .tx span em{color:var(--color-accent,#dcf38c);font-style:normal;font-weight:700}
+    #s1-dock{position:absolute;bottom:42px;left:0;right:0;display:flex;justify-content:center;gap:36px}
+    #s1-dock .appic{width:86px;height:86px;border-radius:23px;background:#1f4c3e}
+    #s1-dock .drive{background:var(--color-accent,#dcf38c);color:#163d32;font-family:var(--font-display,Outfit);font-weight:800;font-size:48px;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(0,0,0,.4)}
+  </style>
+  <div data-hf-id="hf-3pu3" id="root" data-composition-id="s1" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-64e2" class="clip" id="s1-main" data-start="0" data-duration="4.2">
+      <div data-hf-id="hf-swk8" id="s1-stage">
+        <div data-hf-id="hf-mnde" id="s1-phone">
+          <div data-hf-id="hf-a9vw" class="wall"></div>
+          <div data-hf-id="hf-ze74" id="s1-kick">7 days to your theory exam</div>
+          <div data-hf-id="hf-repv" class="time"><div data-hf-id="hf-r0wc" class="hh">06:40</div><div data-hf-id="hf-zhnd" class="dd">Tuesday &middot; 3 June</div></div>
+          <div data-hf-id="hf-3kko" id="s1-notif">
+            <div data-hf-id="hf-mmnv" class="ic">A</div>
+            <div data-hf-id="hf-xias" class="tx"><b data-hf-id="hf-ki50">Drive &middot; Theory practice</b><span data-hf-id="hf-k1gs">Your theory exam is <em data-hf-id="hf-ffzw">in 7 days</em>. Ready?</span></div>
+          </div>
+          <div data-hf-id="hf-2thv" id="s1-dock"><div data-hf-id="hf-zrnx" class="appic"></div><div data-hf-id="hf-sku8" class="drive" id="s1-drive">A</div><div data-hf-id="hf-9xxd" class="appic"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s1-phone", { y: 26 }, { y: 0, duration: 0.7, ease: "expo.out" }, 0);
+    tl.fromTo("#s1-kick", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 0.5);
+    tl.fromTo("#s1-notif", { y: -74, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power4.out" }, 0.95);
+    tl.fromTo("#s1-drive", { scale: 1 }, { scale: 1.16, duration: 0.16, ease: "power2.out" }, 2.75);
+    tl.to("#s1-drive", { scale: 1, duration: 0.18, ease: "power2.inOut" }, 2.91);
+    tl.to("#s1-stage", { scale: 1.25, opacity: 0, duration: 0.55, ease: "power3.in" }, 3.55);
+    window.__timelines["s1"] = tl;
+  </script>
+</template>

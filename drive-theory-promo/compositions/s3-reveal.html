@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;overflow:hidden;font-family:var(--font-body,Inter),sans-serif;
+      background:radial-gradient(120% 90% at 50% 42%, #1d4a3c 0%, var(--color-ground,#163d32) 62%, #112f27 100%)}
+    #s3-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    #s3-mark{font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:150px;letter-spacing:-5px;line-height:1}
+    #s3-mark span{color:var(--color-accent,#dcf38c)}
+    #s3-sub{color:#c6ddd1;font-size:28px;letter-spacing:5px;text-transform:uppercase;margin-top:8px;font-weight:700}
+    #s3-pills{display:flex;gap:26px;margin-top:52px}
+    #s3-pills .pill{width:176px;height:76px;display:flex;align-items:center;justify-content:center;border:2px solid rgba(255,255,255,.3);border-radius:16px;color:#eaf3ee;font-size:32px;font-weight:800;font-family:var(--font-display,Outfit);background:rgba(255,255,255,0)}
+    #s3-title{margin-top:56px;font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:62px;letter-spacing:-2px}
+  </style>
+  <div data-hf-id="hf-3xc5" id="root" data-composition-id="s3" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-wnbg" class="clip" id="s3-main" data-start="0" data-duration="4">
+      <div data-hf-id="hf-a77g" id="s3-wrap">
+        <div data-hf-id="hf-bjj5" id="s3-mark">Drive<span data-hf-id="hf-iyzh">.</span></div>
+        <div data-hf-id="hf-jam0" id="s3-sub">Theory practice</div>
+        <div data-hf-id="hf-z2a8" id="s3-pills">
+          <div data-hf-id="hf-1x2w" class="pill" id="s3-en">EN</div>
+          <div data-hf-id="hf-3jz0" class="pill" id="s3-ru">RU</div>
+          <div data-hf-id="hf-56lk" class="pill" id="s3-uz">UZ</div>
+        </div>
+        <div data-hf-id="hf-7o5n" id="s3-title">Learn it in your language.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const SEL = { backgroundColor: "#dcf38c", color: "#163d32", borderColor: "#dcf38c", duration: 0.3, ease: "power2.out" };
+    const OFF = { backgroundColor: "rgba(255,255,255,0)", color: "#eaf3ee", borderColor: "rgba(255,255,255,0.3)", duration: 0.3, ease: "power2.inOut" };
+    tl.fromTo("#s3-mark", { opacity: 0, filter: "blur(10px)", y: 10 }, { opacity: 1, filter: "blur(0px)", y: 0, duration: 0.5, ease: "power3.out" }, 0.1);
+    tl.fromTo("#s3-sub", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 0.45);
+    tl.fromTo(["#s3-en","#s3-ru","#s3-uz"], { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", stagger: 0.08 }, 0.7);
+    tl.to("#s3-en", SEL, 1.15);
+    tl.to("#s3-en", OFF, 1.75); tl.to("#s3-ru", SEL, 1.8);
+    tl.to("#s3-ru", OFF, 2.3);  tl.to("#s3-uz", SEL, 2.35);
+    tl.fromTo("#s3-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, 2.45);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>

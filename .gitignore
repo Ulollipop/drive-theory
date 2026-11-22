@@ -24,3 +24,6 @@ outputs/driving-theory/books/scans/
 outputs/driving-theory/books/figures/
 outputs/driving-theory/books/reader-data.json
 outputs/driving-theory/books/figure-manifest.json
+
+# hyperframes local preview/render state
+drive-theory-promo/.hyperframes/

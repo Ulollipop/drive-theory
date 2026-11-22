@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;overflow:hidden;font-family:var(--font-body,Inter),sans-serif;
+      background:radial-gradient(120% 90% at 50% 42%, #1d4a3c 0%, var(--color-ground,#163d32) 62%, #112f27 100%)}
+    #s7-score,#s7-claim,#s7-end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    #s7-ringbox{position:relative;width:360px;height:360px}
+    #s7-ringbox svg{width:360px;height:360px;transform:rotate(-90deg)}
+    #s7-pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:96px;letter-spacing:-3px}
+    #s7-passed{margin-top:34px;border:4px solid var(--color-accent,#dcf38c);color:var(--color-accent,#dcf38c);font-family:var(--font-display,Outfit);font-weight:800;font-size:54px;letter-spacing:4px;padding:12px 34px;border-radius:14px}
+    #s7-claim .t{font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:92px;letter-spacing:-2.5px}
+    #s7-end .mk{font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:150px;letter-spacing:-5px;line-height:1}
+    #s7-end .mk span{color:var(--color-accent,#dcf38c)}
+    #s7-end .sub{color:#c6ddd1;font-size:28px;letter-spacing:6px;text-transform:uppercase;font-weight:700;margin-top:12px}
+  </style>
+  <div data-hf-id="hf-6yl5" id="root" data-composition-id="s7" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-c3nm" class="clip" id="s7-main" data-start="0" data-duration="8.8">
+      <div data-hf-id="hf-4ima" id="s7-score">
+        <div data-hf-id="hf-3obt" id="s7-ringbox">
+          <svg data-hf-id="hf-90b9" viewBox="0 0 360 360">
+            <circle data-hf-id="hf-dox4" cx="180" cy="180" r="150" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="22"/>
+            <circle data-hf-id="hf-edq3" id="s7-ring" cx="180" cy="180" r="150" fill="none" stroke="var(--color-accent,#dcf38c)" stroke-width="22" stroke-linecap="round" style="stroke-dasharray:942; stroke-dashoffset:942"/>
+          </svg>
+          <div data-hf-id="hf-3aje" id="s7-pct">0%</div>
+        </div>
+        <div data-hf-id="hf-282k" id="s7-passed">PASSED</div>
+      </div>
+      <div data-hf-id="hf-pbx4" id="s7-claim"><div data-hf-id="hf-g16f" class="t">Ready for the road.</div></div>
+      <div data-hf-id="hf-2f6b" id="s7-end">
+        <div data-hf-id="hf-9mn8" class="mk">Drive<span data-hf-id="hf-iyzh">.</span></div>
+        <div data-hf-id="hf-0utq" class="sub">Theory practice &middot; EN &middot; RU &middot; UZ</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s7-ringbox", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo("#s7-ring", { strokeDashoffset: 942 }, { strokeDashoffset: 0, duration: 1.9, ease: "power2.out" }, 0.6);
+    const pc = { v: 0 };
+    tl.to(pc, { v: 100, duration: 1.9, ease: "power2.out", onUpdate: () => {
+      const el = document.querySelector("#s7-pct"); if (el) el.textContent = Math.round(pc.v) + "%";
+    } }, 0.6);
+    tl.fromTo("#s7-passed", { scale: 0.7, opacity: 0, rotation: -6 }, { scale: 1, opacity: 1, rotation: -4, duration: 0.5, ease: "back.out(1.7)" }, 2.1);
+    tl.to("#s7-score", { opacity: 0, scale: 0.94, duration: 0.45, ease: "power2.in" }, 4.0);
+    tl.fromTo("#s7-claim .t", { opacity: 0, filter: "blur(9px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.55, ease: "power3.out" }, 4.4);
+    tl.to("#s7-claim .t", { opacity: 0, filter: "blur(9px)", duration: 0.4, ease: "power2.in" }, 6.1);
+    tl.fromTo("#s7-end .mk", { opacity: 0, y: 18, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.6, ease: "power3.out" }, 6.3);
+    tl.fromTo("#s7-end .sub", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.out" }, 6.6);
+    window.__timelines["s7"] = tl;
+  </script>
+</template>

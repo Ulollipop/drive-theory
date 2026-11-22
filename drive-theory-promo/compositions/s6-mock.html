@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root{position:absolute;inset:0;overflow:hidden;font-family:var(--font-body,Inter),sans-serif;
+      background:radial-gradient(120% 90% at 50% 40%, #1d4a3c 0%, var(--color-ground,#163d32) 62%, #112f27 100%)}
+    #s6-wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    #s6-card{width:760px;background:#fff;border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.4);padding:46px 56px 50px;text-align:center}
+    #s6-card .lab{color:#5b6f66;font-size:28px;letter-spacing:4px;text-transform:uppercase;font-weight:700}
+    #s6-timer{font-family:var(--font-display,Outfit);font-weight:800;color:#163d32;font-size:150px;letter-spacing:-4px;line-height:1.05;font-variant-numeric:tabular-nums}
+    #s6-count{color:#5b6f66;font-size:28px;font-weight:600;margin-top:2px}
+    #s6-dots{display:flex;gap:14px;justify-content:center;margin-top:30px}
+    #s6-dots .dot{width:34px;height:14px;border-radius:7px;background:#dde5de}
+    #s6-title{margin-top:52px;font-family:var(--font-display,Outfit);font-weight:800;color:#fff;font-size:52px;letter-spacing:-1.5px;text-align:center;max-width:1200px}
+    #s6-title em{font-style:normal;color:var(--color-accent,#dcf38c)}
+  </style>
+  <div data-hf-id="hf-7obi" id="root" data-composition-id="s6" data-width="1920" data-height="1080">
+    <div data-hf-id="hf-86xy" class="clip" id="s6-main" data-start="0" data-duration="5">
+      <div data-hf-id="hf-0cv7" id="s6-wrap">
+        <div data-hf-id="hf-j1hd" id="s6-card">
+          <div data-hf-id="hf-qrau" class="lab">Mock exam</div>
+          <div data-hf-id="hf-wtbb" id="s6-timer">25:00</div>
+          <div data-hf-id="hf-48hi" id="s6-count">Question 7 / 20</div>
+          <div data-hf-id="hf-ixon" id="s6-dots">
+            <div data-hf-id="hf-u25x" class="dot" id="s6-d0"></div><div data-hf-id="hf-tai4" class="dot" id="s6-d1"></div><div data-hf-id="hf-1ydz" class="dot" id="s6-d2"></div><div data-hf-id="hf-y09y" class="dot" id="s6-d3"></div><div data-hf-id="hf-6o5t" class="dot" id="s6-d4"></div><div data-hf-id="hf-5wi0" class="dot" id="s6-d5"></div><div data-hf-id="hf-grzn" class="dot" id="s6-d6"></div><div data-hf-id="hf-ctvm" class="dot" id="s6-d7"></div><div data-hf-id="hf-2mkd" class="dot" id="s6-d8"></div><div data-hf-id="hf-1uwk" class="dot" id="s6-d9"></div><div data-hf-id="hf-ao5o" class="dot" id="s6-d10"></div><div data-hf-id="hf-dnf9" class="dot" id="s6-d11"></div>
+          </div>
+        </div>
+        <div data-hf-id="hf-qice" id="s6-title">Then test yourself &mdash; <em data-hf-id="hf-5zdj">25 minutes</em>, like the real exam.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s6-card", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "expo.out" }, 0.1);
+    const clk = { v: 1500 };
+    tl.to(clk, { v: 1182, duration: 3.6, ease: "none", onUpdate: () => {
+      const m = Math.floor(clk.v / 60), s = Math.floor(clk.v % 60);
+      const el = document.querySelector("#s6-timer");
+      if (el) el.textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    } }, 0.7);
+    const dots = Array.from({length:7}, (_,i)=>"#s6-d"+i);
+    tl.to(dots, { backgroundColor: "#dcf38c", duration: 0.2, ease: "power1.out", stagger: 0.12 }, 0.9);
+    tl.fromTo("#s6-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, 1.0);
+    window.__timelines["s6"] = tl;
+  </script>
+</template>

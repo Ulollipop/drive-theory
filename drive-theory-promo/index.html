@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[
+  {"id":"color-ground","type":"color","label":"Brand background","default":"#163d32"},
+  {"id":"color-ink","type":"color","label":"Text on brand","default":"#ffffff"},
+  {"id":"color-accent","type":"color","label":"Accent","default":"#dcf38c"},
+  {"id":"font-display","type":"string","label":"Display font","default":"Outfit"}
+]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      :root{
+        --color-ground:#163d32; --color-ink:#ffffff; --color-accent:#dcf38c;
+        --surface:#ffffff; --ink-dark:#182e28; --muted:#5b6f66; --line:#dbe3de;
+        --ok:#2e7d57; --bad:#c2453c; --app-bg:#f5f7f6;
+        --font-display:Outfit; --font-body:Inter;
+      }
+      *{margin:0;padding:0;box-sizing:border-box}
+      html,body{width:1920px;height:1080px;overflow:hidden;background:var(--color-ground);font-family:var(--font-body),sans-serif}
+    </style>
+  </head>
+  <body>
+    <div data-hf-id="hf-u6xb" id="root" data-composition-id="main" data-start="0" data-duration="38" data-width="1920" data-height="1080">
+      <div data-hf-id="hf-gerz" id="s1" data-composition-id="s1" data-composition-src="compositions/s1-hook.html"     data-start="0"    data-duration="4.2" data-track-kind="graphics" data-track-index="1" data-width="1920" data-height="1080" style="z-index:1"></div>
+      <div data-hf-id="hf-s2x8" id="s2" data-composition-id="s2" data-composition-src="compositions/s2-tension.html"  data-start="4.2"  data-duration="3"   data-track-kind="graphics" data-track-index="2" data-width="1920" data-height="1080" style="z-index:2"></div>
+      <div data-hf-id="hf-a2lg" id="s3" data-composition-id="s3" data-composition-src="compositions/s3-reveal.html"   data-start="7.2"  data-duration="4"   data-track-kind="graphics" data-track-index="3" data-width="1920" data-height="1080" style="z-index:3"></div>
+      <div data-hf-id="hf-vgqx" id="s4" data-composition-id="s4" data-composition-src="compositions/s4-learn.html"    data-start="11.2" data-duration="6"   data-track-kind="graphics" data-track-index="4" data-width="1920" data-height="1080" style="z-index:4"></div>
+      <div data-hf-id="hf-nv2a" id="s5" data-composition-id="s5" data-composition-src="compositions/s5-practice.html" data-start="17.2" data-duration="7"   data-track-kind="graphics" data-track-index="5" data-width="1920" data-height="1080" style="z-index:5"></div>
+      <div data-hf-id="hf-88ys" id="s6" data-composition-id="s6" data-composition-src="compositions/s6-mock.html"     data-start="24.2" data-duration="5"   data-track-kind="graphics" data-track-index="6" data-width="1920" data-height="1080" style="z-index:6"></div>
+      <div data-hf-id="hf-cvha" id="s7" data-composition-id="s7" data-composition-src="compositions/s7-payoff.html"   data-start="29.2" data-duration="8.8" data-track-kind="graphics" data-track-index="7" data-width="1920" data-height="1080" style="z-index:7"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
