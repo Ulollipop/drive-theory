@@ -27,3 +27,10 @@ outputs/driving-theory/books/figure-manifest.json
 
 # hyperframes local preview/render state
 drive-theory-promo/.hyperframes/
+
+# 3D image-replacement pipeline — large binaries, not part of the app build
+3d-assets/
+renders/
+
+# Capacitor iOS build output (generated in CI / on a Mac)
+android-app/ios/

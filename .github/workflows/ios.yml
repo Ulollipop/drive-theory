@@ -1,0 +1,67 @@
+name: Build iOS IPA (unsigned)
+
+# Builds an UNSIGNED .ipa of Drive Theory on a cloud macOS runner and uploads it as
+# an artifact. Unsigned = install it with Sideloadly/AltStore + your own Apple ID
+# (re-signs on your machine). No Apple secrets are needed for this workflow.
+#
+# Run it manually: GitHub -> Actions -> "Build iOS IPA (unsigned)" -> Run workflow.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch hosted assets + public config
+        run: node android-app/fetch-assets.mjs
+
+      - name: Build web bundle (www)
+        run: |
+          cd android-app
+          bash make-www.sh
+
+      - name: Install Capacitor and add iOS platform
+        run: |
+          cd android-app
+          npm install
+          npx cap add ios
+          npx cap sync ios
+
+      - name: CocoaPods install
+        run: |
+          cd android-app/ios/App
+          pod install
+
+      - name: Build unsigned .app
+        run: |
+          cd android-app/ios/App
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" DEVELOPMENT_TEAM=""
+
+      - name: Package into .ipa
+        run: |
+          cd android-app/ios/App/build/Build/Products/Release-iphoneos
+          rm -rf Payload && mkdir Payload
+          cp -R App.app Payload/App.app
+          zip -qry DriveTheory-unsigned.ipa Payload
+          ls -lh DriveTheory-unsigned.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DriveTheory-unsigned-ipa
+          path: android-app/ios/App/build/Build/Products/Release-iphoneos/DriveTheory-unsigned.ipa
+          if-no-files-found: error
