@@ -9,6 +9,12 @@ HOST="https://drive-theory-practice.vercel.app"
 ( cd "$APP" && npm run build )
 rm -rf "$HERE/www"; mkdir "$HERE/www"; cp -r "$APP/dist/"* "$HERE/www/"
 ( cd "$HERE/www/books" && rm -f driving-manual-*.pdf driving-manual-*.docx reader-data.json figure-manifest.json reader.html reader.js reader.css && rm -rf scans )
-sed -i "s#books/driving-manual#$HOST/books/driving-manual#g; s#books/reader.html#$HOST/books/reader.html#g" "$HERE/www/books.js"
-grep -rl "books/reader.html" "$HERE/www" --include=*.js | xargs -r sed -i "s#books/reader.html#$HOST/books/reader.html#g"
+# Portable in-place edit (GNU sed -i and BSD/macOS sed -i differ), so rewrite via temp file.
+rewrite() { # rewrite <sed-script> <file>
+  sed "$1" "$2" > "$2.tmp" && mv "$2.tmp" "$2"
+}
+rewrite "s#books/driving-manual#$HOST/books/driving-manual#g; s#books/reader.html#$HOST/books/reader.html#g" "$HERE/www/books.js"
+while IFS= read -r f; do
+  [ -n "$f" ] && rewrite "s#books/reader.html#$HOST/books/reader.html#g" "$f"
+done < <(grep -rl "books/reader.html" "$HERE/www" --include=*.js || true)
 echo "www ready: $(du -sh "$HERE/www" | cut -f1)"
