@@ -1,6 +1,7 @@
-// Pull the files that the public repo intentionally excludes (question images +
-// the public Supabase config) from the LIVE site, so a clean CI clone can build a
-// complete offline bundle. Personal-use only. No deps; Node 18+ (global fetch).
+// Pull the files that the public repo intentionally excludes (question images, the
+// learning-content book figures, and the public Supabase config) from the LIVE site,
+// so a clean CI clone can build a complete offline bundle. Personal-use only.
+// No deps; Node 18+ (global fetch).
 import fs from "node:fs";
 import path from "node:path";
 
@@ -18,6 +19,22 @@ async function get(url, dest) {
   return "ok";
 }
 
+// Download a de-duplicated list of site-relative paths, logging progress.
+async function getMany(label, relPaths) {
+  console.log(`${label}: ${relPaths.length} referenced`);
+  let ok = 0, skip = 0, fail = 0;
+  for (let i = 0; i < relPaths.length; i++) {
+    const rel = relPaths[i];
+    try {
+      const r = await get(`${HOST}/${rel}`, path.join(APP, rel));
+      r === "ok" ? ok++ : skip++;
+    } catch (e) { fail++; console.error("  FAIL", rel, String(e)); }
+    if ((i + 1) % 100 === 0) console.log(`  ...${i + 1}/${relPaths.length}`);
+  }
+  console.log(`${label}: downloaded ${ok}, already present ${skip}, failed ${fail}`);
+  return fail;
+}
+
 // 1) public-config.js (safe publishable Supabase config, served by the site)
 const cfg = path.join(APP, "public-config.js");
 if (!fs.existsSync(cfg)) {
@@ -27,19 +44,29 @@ if (!fs.existsSync(cfg)) {
   console.log("public-config.js: present");
 }
 
-// 2) question images referenced by data.js
-const data = fs.readFileSync(path.join(APP, "data.js"), "utf8");
-const files = [...new Set([...data.matchAll(/assets\/([A-Za-z0-9._-]+\.(?:webp|png|jpg|jpeg))/g)].map(m => m[1]))];
-console.log(`assets referenced: ${files.length}`);
+// Read every app script once so we can scan for referenced media paths.
+const jsText = fs.readdirSync(APP)
+  .filter(f => f.endsWith(".js"))
+  .map(f => { try { return fs.readFileSync(path.join(APP, f), "utf8"); } catch { return ""; } })
+  .join("\n");
+
+let totalFail = 0;
+
+// 2) question images referenced by data.js (and any other script)
+const assetFiles = [...new Set([...jsText.matchAll(/assets\/([A-Za-z0-9._-]+\.(?:webp|png|jpg|jpeg))/g)].map(m => `assets/${m[1]}`))];
 fs.mkdirSync(ASSETS, { recursive: true });
-let ok = 0, skip = 0, fail = 0;
-for (let i = 0; i < files.length; i++) {
-  const f = files[i];
+totalFail += await getMany("assets", assetFiles);
+
+// 3) learning-content book figures (books/figures/*) required by verify-learning-content.cjs
+const figureFiles = [...new Set([...jsText.matchAll(/books\/figures\/[A-Za-z0-9._/-]+\.(?:webp|png|jpg|jpeg)/g)].map(m => m[0]))];
+totalFail += await getMany("book figures", figureFiles);
+
+// 4) book reader metadata (small JSON the reader + figures use offline); best-effort
+for (const rel of ["books/reader-data.json", "books/figure-manifest.json"]) {
   try {
-    const r = await get(`${HOST}/assets/${f}`, path.join(ASSETS, f));
-    r === "ok" ? ok++ : skip++;
-  } catch (e) { fail++; console.error("  FAIL", f, String(e)); }
-  if ((i + 1) % 100 === 0) console.log(`  ...${i + 1}/${files.length}`);
+    const r = await get(`${HOST}/${rel}`, path.join(APP, rel));
+    console.log(`${rel}: ${r === "ok" ? "downloaded" : "present"}`);
+  } catch (e) { console.warn(`${rel}: skipped (${String(e)})`); }
 }
-console.log(`assets: downloaded ${ok}, already present ${skip}, failed ${fail}`);
-if (fail) process.exit(1);
+
+if (totalFail) process.exit(1);
