@@ -17,7 +17,14 @@ Thumbs.db
 outputs/driving-theory/public-config.js
 
 # third-party media — NOT redistributed in the public repo
-outputs/driving-theory/assets/
+# (the question pictures in assets/*.webp are our own and are tracked; these are not ours)
+outputs/driving-theory/assets/*
+!outputs/driving-theory/assets/*.webp
+outputs/driving-theory/assets/d2deac4d973294269b.webp
+drive-theory-image-recreation.zip
+question-images/
+outputs/driving-theory/assets-recreated/
+outputs/driving-theory/review-recreations.html
 outputs/driving-theory/books/*.pdf
 outputs/driving-theory/books/*.docx
 outputs/driving-theory/books/scans/
