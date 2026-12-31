@@ -50,6 +50,6 @@ These use local fixtures and do not write to the live database. The bundled rele
 
 ## Included content
 
-The question pictures in `outputs/driving-theory/assets/` are original drawings and 3D renders made for this project. Third-party models used in them are listed in [CREDITS.md](CREDITS.md) and on the Credits page in the app. One picture (test 57, question 12) and the book scans, figures and PDFs are third-party material and are not included in this repository.
+The question pictures in `outputs/driving-theory/assets/` are original drawings and 3D renders made for this project. Third-party models used in them are listed in [CREDITS.md](CREDITS.md) and on the Credits page in the app. The book scans, figures and PDFs are third-party material and are not included in this repository.
 
 Question text comes from the supplied materials. Translations and explanatory content are study aids. Preserve source references and applicable third-party licenses when redistributing the package. Vendor licenses are included.
