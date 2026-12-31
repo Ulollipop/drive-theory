@@ -20,6 +20,7 @@ outputs/driving-theory/public-config.js
 # (the question pictures in assets/*.webp are our own and are tracked; these are not ours)
 outputs/driving-theory/assets/*
 !outputs/driving-theory/assets/*.webp
+!outputs/driving-theory/assets/lessons/
 drive-theory-image-recreation.zip
 question-images/
 outputs/driving-theory/assets-recreated/

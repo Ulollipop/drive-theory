@@ -1,6 +1,6 @@
 # Credits
 
-The question pictures were made for this project. They use the following work, which was changed for the app.
+The question and lesson pictures were made for this project. They use the following work, which was changed for the app.
 
 ## 3D car models
 
